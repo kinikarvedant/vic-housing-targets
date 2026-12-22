@@ -53,6 +53,9 @@ class Arithmetic(unittest.TestCase):
         done = self.way([1000] * len(self.months), [0] * len(self.months), "2023", "12 months", "catch-up", "gross")
         self.assertEqual((done["needed"], done["ahead"]), (0, True))
 
+    def test_just_short_of_the_pace_is_never_shown_as_100(self):
+        self.assertEqual([build.percent(Fraction(n), Fraction(10000)) for n in (9999, 10000, 10001)], [99.9, 100.0, 100.0])
+
     def test_labels(self):
         self.assertEqual([build.label(n) for n in (24, 23, 1, 0)], ["Ahead every way", "Depends how you measure", "Depends how you measure", "Behind every way"])
         self.assertEqual(len(set(build.WAYS)), 24)

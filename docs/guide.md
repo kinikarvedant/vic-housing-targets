@@ -197,7 +197,7 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 
 ## Step 10. Update it every month
 
-**What we did.** A scheduled job on GitHub (`.github/workflows/refresh.yml`) looks for new figures every day from the 8th to the 22nd of the month. If it finds any, it rebuilds everything, runs every test, saves the new data and publishes the page. If it doesn't, it stops.
+**What we did.** A scheduled job on GitHub (`.github/workflows/refresh.yml`) looks for new figures every day from the 8th to the 22nd of the month. If it finds any, it rebuilds everything, runs every test, saves the new data and publishes the page. If it doesn't, nothing is saved. Either way it publishes the page again, so a failed upload fixes itself the next day.
 
 **Why those dates.** The ABS publishes council figures about a week after its main monthly release. For the next five issues that is 18 January, 10 February, 9 March, 12 April and 11 May 2027.
 

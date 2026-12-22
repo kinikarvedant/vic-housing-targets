@@ -1,7 +1,8 @@
 name: Monthly update
 
 # The ABS publishes council approvals once a month, on a day that moves around. This looks every day from the 8th to the
-# 22nd, just after the 11:30am Melbourne release time, and stops early when there is nothing new.
+# 22nd, after the 11:30am Melbourne release time, and saves nothing when there is nothing new. The page is published again
+# either way, so a failed publish puts itself right the next day.
 on:
   schedule:
     - cron: "30 2 8-22 * *"
@@ -22,8 +23,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    outputs:
-      changed: ${{ steps.new.outputs.changed }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -54,7 +53,6 @@ jobs:
 
   publish:
     needs: update
-    if: github.event_name != 'schedule' || needs.update.outputs.changed == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

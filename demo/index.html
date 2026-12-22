@@ -289,7 +289,7 @@ const AHEAD = 'Ahead every way', MIXED = 'Depends how you measure', BEHIND = 'Be
 const FILL = { [AHEAD]: 'var(--ahead)', [MIXED]: 'url(#hatch)', [BEHIND]: 'var(--behind)' };
 const num = n => Math.round(n).toLocaleString('en-AU');
 const month = (m, style = 'long') => new Date(m + '-01T00:00:00Z').toLocaleDateString('en-AU', { month: style, year: 'numeric', timeZone: 'UTC' });
-const share = p => (p >= 99.5 && p < 100 ? Math.floor(p * 10) / 10 : Math.round(p)) + '%';  // never round up to 100% when it's behind
+const share = (p, ahead) => (!ahead && p >= 99.5 ? Math.min(p, 99.9) : Math.round(p)) + '%';  // never show 100% when it's behind
 const slug = name => name.toLowerCase().replace(/[^a-z]+/g, '-');
 
 // Text always goes in as text, never as HTML, so nothing from the data or the address bar can run.
@@ -315,6 +315,7 @@ async function load() {  // elsewhere, ask the monthly copy first and fall back 
   if (away) {
     try {
       const data = await json(HOME + 'data.json');
+      if (data.councils?.length !== 79 || data.councils[0].results?.[0]?.length !== 4 || !data.summary?.victoria) throw new Error('a different format');
       document.querySelectorAll('[data-file]').forEach(a => { a.href = HOME + a.getAttribute('href'); });
       return data;
     } catch (e) { console.info('Using the copy published with this page.'); }
@@ -450,8 +451,8 @@ function start([data, map]) {
     const window_ = { 'since start': 'Everything since the start', '3 years': 'Last 3 years', '12 months': 'Last 12 months' };
     const columns = ['2023', '2024'].flatMap(a => ['net', 'gross'].map(b => [a, b]));
     const rows = Object.keys(window_).flatMap(w => ['even', 'catch-up'].map(p => row(`${window_[w]}, ${p} pace`, columns.map(([start_, count]) => {
-      const [needed, approved, ahead] = result([start_, w, p, count]);
-      return make('span', { class: 'way' }, needed ? share(approved / needed * 100) : 'met', icon(ahead ? AHEAD : BEHIND, ''), make('span', { class: 'sr-only' }, ahead ? 'ahead' : 'behind'));
+      const [, , ahead, pct] = result([start_, w, p, count]);
+      return make('span', { class: 'way' }, pct == null ? 'met' : share(pct, ahead), icon(ahead ? AHEAD : BEHIND, ''), make('span', { class: 'sr-only' }, ahead ? 'ahead' : 'behind'));
     }))));
     $('ways').replaceChildren(...head(['Approvals counted, and pace', ...columns.map(([a, b]) => `From July ${a}, ${b === 'net' ? 'minus demolitions' : 'all approvals'}`)],
       `${c.council}: ahead in ${c.ways_ahead} of ${s.ways}. The first figure is the main measure.`), make('tbody', {}, ...rows));
@@ -501,7 +502,7 @@ function start([data, map]) {
   const asked = new URLSearchParams(location.search).get('council');
   const wanted = asked && (bySlug.get(slug(asked)) || byCode.get(asked));
   show(wanted || bySlug.get('melbourne'), false, false);
-  if (asked) requestAnimationFrame(() => $('council').scrollIntoView({ behavior: 'instant' }));
+  if (asked) $('council').scrollIntoView({ behavior: 'instant' });
   if (asked && !wanted) {
     history.replaceState(null, '', location.pathname);
     $('unknown').textContent = 'That link doesn\u2019t match a Victorian council, so this shows Melbourne. Choose a council from the list.';

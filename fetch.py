@@ -7,8 +7,9 @@
     python fetch.py
 
 A new folder in data/raw/ is written only when the approvals have changed since the last one, so old releases are
-never overwritten. Demolition files are kept side by side, because each one covers only this financial year and the last. data/targets.csv is written once. After that the clause is read again on every run, and the script
-stops if any target has changed, because a changed target needs a person to look at it.
+never overwritten. Demolition files are kept side by side, because each one covers only this financial year and the last.
+data/targets.csv is written once. After that the clause is read again on every run, and the script stops if any target
+has changed, because a changed target needs a person to look at it.
 """
 import csv
 import datetime
@@ -20,6 +21,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -141,6 +143,8 @@ def fetch_demolitions(issue):
             raise
         print(f"demolitions: no council file in the {issue} issue")  # results stay at the last quarter we have
         return
+    if not zipfile.is_zipfile(io.BytesIO(data)):
+        sys.exit(f"demolitions: the ABS sent something that isn't a zip file for {issue}")
     DEMOLITIONS.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
     print(f"demolitions: saved {path.name}")

@@ -49,7 +49,11 @@ def label(ways_ahead):
 
 
 def percent(part, whole):
-    return round(float(part / whole * 100), 1) if whole else None
+    """One decimal place, but never rounded up to 100 when it is short of it."""
+    if not whole:
+        return None
+    share = round(float(part / whole * 100), 1)
+    return 99.9 if share == 100 and part < whole else share
 
 
 def score(code, name, target, homes, lost, months):
@@ -159,7 +163,7 @@ def main():
     site = {"summary": summary, "choices": choices, "ways": [list(w) for w in WAYS], "months": all_months, "quarters": quarters, "councils": [
         {**r, "homes": [approvals[r["code"], m]["homes"] for m in all_months], "houses": [approvals[r["code"], m]["houses"] for m in all_months],
          "demolitions": [demolitions[r["code"], q]["homes"] for q in quarters],
-         "results": [[round(float(x["needed"]), 1), round(float(x["achieved"]), 1), int(x["ahead"])] for x in scores[r["code"]][0].values()]} for r in card]}
+         "results": [[round(float(x["needed"]), 1), round(float(x["achieved"]), 1), int(x["ahead"]), percent(x["achieved"], x["needed"])] for x in scores[r["code"]][0].values()]} for r in card]}
     (demo / "data.json").write_text(json.dumps(site, separators=(",", ":")), encoding="utf-8", newline="\n")
     downloads = demo / "downloads"
     downloads.mkdir(exist_ok=True)
