@@ -1,0 +1,10 @@
+choice,option,description,main_measure,councils_ahead,switch_to_ahead,switch_to_behind
+start,2023,July 2023 (28 years),1,16,0,0
+start,2024,July 2024 (27 years),0,20,4,0
+window,since start,Everything since the start,1,16,0,0
+window,3 years,Last 3 years,0,17,1,0
+window,12 months,Last 12 months,0,22,9,3
+pace,even,Even pace,1,16,0,0
+pace,catch-up,Catch-up pace,0,16,0,0
+count,net,Approvals minus demolition approvals,1,16,0,0
+count,gross,All approvals,0,23,7,0

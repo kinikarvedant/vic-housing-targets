@@ -1,0 +1,36 @@
+{
+ "councils": 79,
+ "target_total": 2239700,
+ "ways": 24,
+ "release": "2026-12-22",
+ "first_month": "2018-07",
+ "latest_month": "2026-10",
+ "measured_to": "2026-09",
+ "labels": {
+  "Ahead every way": 11,
+  "Depends how you measure": 21,
+  "Behind every way": 47
+ },
+ "small_targets": 13,
+ "ahead_on_main_measure": 16,
+ "victoria": {
+  "code": "VIC",
+  "council": "All 79 councils",
+  "target": 2239700,
+  "needed_per_year": 79989.3,
+  "small_target": 0,
+  "approved": 178682,
+  "demolition_approvals": 24232,
+  "net": 154450,
+  "needed_by_now": 259965,
+  "share_of_pace_pct": 59.4,
+  "approved_last_12_months": 55517,
+  "demolition_approvals_last_12_months": 7829,
+  "catch_up_per_year": 84252.5,
+  "ways_ahead": 0,
+  "label": "Behind every way"
+ },
+ "clause_version": "VC300",
+ "clause_date": "2026-04-16",
+ "approval_figures": 7900
+}

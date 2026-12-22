@@ -2,9 +2,9 @@
 import csv
 import gzip
 import io
-from pathlib import Path
+import zipfile
 
-from fetch import OLD_CODES, OTHER_AREAS, RAW, STATE, TARGETS
+from fetch import DEMOLITIONS, OLD_CODES, OTHER_AREAS, RAW, STATE, TARGETS
 
 STATE_TOTAL = 2_239_700  # the state's published 2.24 million homes, to the nearest hundred
 KINDS = {"100": "homes", "110": "houses"}  # ABS building types: total residential, houses
@@ -44,7 +44,8 @@ def month_range(first, last):
 
 
 def releases():
-    return sorted(p for p in RAW.glob("*/") if any(p.glob("BA_LGA*.csv.gz")))
+    """Folders of saved approvals, oldest first."""
+    return sorted(RAW.glob("2*/"))
 
 
 def read_release(folder):
@@ -80,3 +81,39 @@ def check_approvals(approvals, targets, previous=None):
         lost = {m for _, m in previous} - set(months)
         need(not lost, f"months in the last release are missing from this one: {sorted(lost)}")
     return months
+
+
+def read_demolitions(folder=DEMOLITIONS):
+    """{(area code, quarter): {"homes": n, "houses": n}}. Quarters look like '2026-3'. A newer file replaces an older one."""
+    out = {}
+    for path in sorted(folder.glob("demolitions_lga_at_*.zip")):
+        this = {}
+        with zipfile.ZipFile(path) as z:
+            for name in (n for n in z.namelist() if n.endswith(".csv")):
+                for r in csv.DictReader(io.StringIO(z.read(name).decode("utf-8-sig"))):
+                    if r["LGA_code"] != STATE and not (len(r["LGA_code"]) == 5 and r["LGA_code"].startswith(STATE)):
+                        continue  # another state
+                    cell = this.setdefault((r["LGA_code"], r["app_quarter"]), {})
+                    need(r["type_bld"] not in cell, f"{path.name}: {r['LGA_code']} {r['app_quarter']} appears twice")
+                    cell[r["type_bld"]] = int(r["demo"])
+        for (area, quarter), cell in [x for x in this.items() if x[0][0] in OLD_CODES]:  # listed beside the new code, with zeros under the one not in use
+            new = this[OLD_CODES[area], quarter]
+            need(not (any(cell.values()) and any(new.values())), f"{path.name}: {quarter} has figures under both the old and new code for {area}")
+            this[OLD_CODES[area], quarter] = {k: new[k] + cell[k] for k in new}
+            del this[area, quarter]
+        out |= {k: {"homes": v["110"] + v["850"], "houses": v["110"]} for k, v in this.items()}  # 110 is houses, 850 is every other home
+    return out
+
+
+def check_demolitions(demolitions, targets, first="2023-3"):
+    """Return the quarters from `first` on, or stop."""
+    quarters = sorted({q for _, q in demolitions if q >= first})
+    y, q = map(int, quarters[0].split("-"))
+    for i, quarter in enumerate(quarters):
+        need(quarter == f"{y + (q - 1 + i) // 4}-{(q - 1 + i) % 4 + 1}", f"demolitions: a quarter is missing before {quarter}")
+        areas = {a for a, x in demolitions if x == quarter} - {STATE}
+        need(targets.keys() <= areas, f"demolitions {quarter}: no figure for {sorted(targets.keys() - areas)}")
+        parts, whole = sum(demolitions[a, quarter]["homes"] for a in areas), demolitions[STATE, quarter]["homes"]
+        need(parts == whole, f"demolitions {quarter}: areas add up to {parts}, but the ABS state total is {whole}")
+    need(quarters[0] == first, f"demolitions start at {quarters[0]}, expected {first}")
+    return quarters

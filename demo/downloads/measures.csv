@@ -1,0 +1,1921 @@
+code,council,start,window,pace,count,main_measure,needed_per_year,approved_per_year,share_of_pace_pct,ahead
+20110,Alpine,2023,since start,even,net,1,44.6,39.7,88.9,0
+20110,Alpine,2023,since start,even,gross,0,44.6,46.8,104.8,1
+20110,Alpine,2023,since start,catch-up,net,0,45.3,39.7,87.6,0
+20110,Alpine,2023,since start,catch-up,gross,0,44.4,46.8,105.4,1
+20110,Alpine,2023,3 years,even,net,0,44.6,38.0,85.1,0
+20110,Alpine,2023,3 years,even,gross,0,44.6,45.3,101.5,1
+20110,Alpine,2023,3 years,catch-up,net,0,45.3,38.0,83.9,0
+20110,Alpine,2023,3 years,catch-up,gross,0,44.4,45.3,102.2,1
+20110,Alpine,2023,12 months,even,net,0,44.6,28.0,62.7,0
+20110,Alpine,2023,12 months,even,gross,0,44.6,35.0,78.4,0
+20110,Alpine,2023,12 months,catch-up,net,0,45.3,28.0,61.8,0
+20110,Alpine,2023,12 months,catch-up,gross,0,44.4,35.0,78.9,0
+20110,Alpine,2024,since start,even,net,0,46.3,35.6,76.8,0
+20110,Alpine,2024,since start,even,gross,0,46.3,42.7,92.2,0
+20110,Alpine,2024,since start,catch-up,net,0,47.3,35.6,75.2,0
+20110,Alpine,2024,since start,catch-up,gross,0,46.6,42.7,91.5,0
+20110,Alpine,2024,3 years,even,net,0,46.3,38.0,82.1,0
+20110,Alpine,2024,3 years,even,gross,0,46.3,45.3,97.9,0
+20110,Alpine,2024,3 years,catch-up,net,0,47.3,38.0,80.4,0
+20110,Alpine,2024,3 years,catch-up,gross,0,46.6,45.3,97.2,0
+20110,Alpine,2024,12 months,even,net,0,46.3,28.0,60.5,0
+20110,Alpine,2024,12 months,even,gross,0,46.3,35.0,75.6,0
+20110,Alpine,2024,12 months,catch-up,net,0,47.3,28.0,59.2,0
+20110,Alpine,2024,12 months,catch-up,gross,0,46.6,35.0,75.1,0
+20260,Ararat,2023,since start,even,net,1,35.7,56.0,156.8,1
+20260,Ararat,2023,since start,even,gross,0,35.7,64.9,181.8,1
+20260,Ararat,2023,since start,catch-up,net,0,33.1,56.0,169.4,1
+20260,Ararat,2023,since start,catch-up,gross,0,31.9,64.9,203.7,1
+20260,Ararat,2023,3 years,even,net,0,35.7,51.7,144.7,1
+20260,Ararat,2023,3 years,even,gross,0,35.7,60.0,168.0,1
+20260,Ararat,2023,3 years,catch-up,net,0,33.1,51.7,156.3,1
+20260,Ararat,2023,3 years,catch-up,gross,0,31.9,60.0,188.2,1
+20260,Ararat,2023,12 months,even,net,0,35.7,47.0,131.6,1
+20260,Ararat,2023,12 months,even,gross,0,35.7,56.0,156.8,1
+20260,Ararat,2023,12 months,catch-up,net,0,33.1,47.0,142.2,1
+20260,Ararat,2023,12 months,catch-up,gross,0,31.9,56.0,175.7,1
+20260,Ararat,2024,since start,even,net,0,37.0,41.3,111.6,1
+20260,Ararat,2024,since start,even,gross,0,37.0,51.1,138.0,1
+20260,Ararat,2024,since start,catch-up,net,0,36.6,41.3,112.8,1
+20260,Ararat,2024,since start,catch-up,gross,0,35.8,51.1,142.9,1
+20260,Ararat,2024,3 years,even,net,0,37.0,51.7,139.5,1
+20260,Ararat,2024,3 years,even,gross,0,37.0,60.0,162.0,1
+20260,Ararat,2024,3 years,catch-up,net,0,36.6,51.7,141.0,1
+20260,Ararat,2024,3 years,catch-up,gross,0,35.8,60.0,167.8,1
+20260,Ararat,2024,12 months,even,net,0,37.0,47.0,126.9,1
+20260,Ararat,2024,12 months,even,gross,0,37.0,56.0,151.2,1
+20260,Ararat,2024,12 months,catch-up,net,0,36.6,47.0,128.3,1
+20260,Ararat,2024,12 months,catch-up,gross,0,35.8,56.0,156.6,1
+20570,Ballarat,2023,since start,even,net,1,1675.0,1001.2,59.8,0
+20570,Ballarat,2023,since start,even,gross,0,1675.0,1061.2,63.4,0
+20570,Ballarat,2023,since start,catch-up,net,0,1763.5,1001.2,56.8,0
+20570,Ballarat,2023,since start,catch-up,gross,0,1755.6,1061.2,60.4,0
+20570,Ballarat,2023,3 years,even,net,0,1675.0,981.7,58.6,0
+20570,Ballarat,2023,3 years,even,gross,0,1675.0,1032.0,61.6,0
+20570,Ballarat,2023,3 years,catch-up,net,0,1763.5,981.7,55.7,0
+20570,Ballarat,2023,3 years,catch-up,gross,0,1755.6,1032.0,58.8,0
+20570,Ballarat,2023,12 months,even,net,0,1675.0,1414.0,84.4,0
+20570,Ballarat,2023,12 months,even,gross,0,1675.0,1467.0,87.6,0
+20570,Ballarat,2023,12 months,catch-up,net,0,1763.5,1414.0,80.2,0
+20570,Ballarat,2023,12 months,catch-up,gross,0,1755.6,1467.0,83.6,0
+20570,Ballarat,2024,since start,even,net,0,1737.0,1033.8,59.5,0
+20570,Ballarat,2024,since start,even,gross,0,1737.0,1083.6,62.4,0
+20570,Ballarat,2024,since start,catch-up,net,0,1801.0,1033.8,57.4,0
+20570,Ballarat,2024,since start,catch-up,gross,0,1796.4,1083.6,60.3,0
+20570,Ballarat,2024,3 years,even,net,0,1737.0,981.7,56.5,0
+20570,Ballarat,2024,3 years,even,gross,0,1737.0,1032.0,59.4,0
+20570,Ballarat,2024,3 years,catch-up,net,0,1801.0,981.7,54.5,0
+20570,Ballarat,2024,3 years,catch-up,gross,0,1796.4,1032.0,57.4,0
+20570,Ballarat,2024,12 months,even,net,0,1737.0,1414.0,81.4,0
+20570,Ballarat,2024,12 months,even,gross,0,1737.0,1467.0,84.5,0
+20570,Ballarat,2024,12 months,catch-up,net,0,1801.0,1414.0,78.5,0
+20570,Ballarat,2024,12 months,catch-up,gross,0,1796.4,1467.0,81.7,0
+20660,Banyule,2023,since start,even,net,1,1625.0,492.9,30.3,0
+20660,Banyule,2023,since start,even,gross,0,1625.0,723.4,44.5,0
+20660,Banyule,2023,since start,catch-up,net,0,1773.7,492.9,27.8,0
+20660,Banyule,2023,since start,catch-up,gross,0,1743.4,723.4,41.5,0
+20660,Banyule,2023,3 years,even,net,0,1625.0,509.7,31.4,0
+20660,Banyule,2023,3 years,even,gross,0,1625.0,744.7,45.8,0
+20660,Banyule,2023,3 years,catch-up,net,0,1773.7,509.7,28.7,0
+20660,Banyule,2023,3 years,catch-up,gross,0,1743.4,744.7,42.7,0
+20660,Banyule,2023,12 months,even,net,0,1625.0,458.0,28.2,0
+20660,Banyule,2023,12 months,even,gross,0,1625.0,699.0,43.0,0
+20660,Banyule,2023,12 months,catch-up,net,0,1773.7,458.0,25.8,0
+20660,Banyule,2023,12 months,catch-up,gross,0,1743.4,699.0,40.1,0
+20660,Banyule,2024,since start,even,net,0,1685.2,586.2,34.8,0
+20660,Banyule,2024,since start,even,gross,0,1685.2,817.3,48.5,0
+20660,Banyule,2024,since start,catch-up,net,0,1785.1,586.2,32.8,0
+20660,Banyule,2024,since start,catch-up,gross,0,1764.1,817.3,46.3,0
+20660,Banyule,2024,3 years,even,net,0,1685.2,509.7,30.2,0
+20660,Banyule,2024,3 years,even,gross,0,1685.2,744.7,44.2,0
+20660,Banyule,2024,3 years,catch-up,net,0,1785.1,509.7,28.6,0
+20660,Banyule,2024,3 years,catch-up,gross,0,1764.1,744.7,42.2,0
+20660,Banyule,2024,12 months,even,net,0,1685.2,458.0,27.2,0
+20660,Banyule,2024,12 months,even,gross,0,1685.2,699.0,41.5,0
+20660,Banyule,2024,12 months,catch-up,net,0,1785.1,458.0,25.7,0
+20660,Banyule,2024,12 months,catch-up,gross,0,1764.1,699.0,39.6,0
+20740,Bass Coast,2023,since start,even,net,1,687.5,425.8,61.9,0
+20740,Bass Coast,2023,since start,even,gross,0,687.5,488.3,71.0,0
+20740,Bass Coast,2023,since start,catch-up,net,0,721.9,425.8,59.0,0
+20740,Bass Coast,2023,since start,catch-up,gross,0,713.7,488.3,68.4,0
+20740,Bass Coast,2023,3 years,even,net,0,687.5,339.0,49.3,0
+20740,Bass Coast,2023,3 years,even,gross,0,687.5,403.3,58.7,0
+20740,Bass Coast,2023,3 years,catch-up,net,0,721.9,339.0,47.0,0
+20740,Bass Coast,2023,3 years,catch-up,gross,0,713.7,403.3,56.5,0
+20740,Bass Coast,2023,12 months,even,net,0,687.5,367.0,53.4,0
+20740,Bass Coast,2023,12 months,even,gross,0,687.5,429.0,62.4,0
+20740,Bass Coast,2023,12 months,catch-up,net,0,721.9,367.0,50.8,0
+20740,Bass Coast,2023,12 months,catch-up,gross,0,713.7,429.0,60.1,0
+20740,Bass Coast,2024,since start,even,net,0,713.0,340.4,47.8,0
+20740,Bass Coast,2024,since start,even,gross,0,713.0,404.4,56.7,0
+20740,Bass Coast,2024,since start,catch-up,net,0,746.8,340.4,45.6,0
+20740,Bass Coast,2024,since start,catch-up,gross,0,741.0,404.4,54.6,0
+20740,Bass Coast,2024,3 years,even,net,0,713.0,339.0,47.5,0
+20740,Bass Coast,2024,3 years,even,gross,0,713.0,403.3,56.6,0
+20740,Bass Coast,2024,3 years,catch-up,net,0,746.8,339.0,45.4,0
+20740,Bass Coast,2024,3 years,catch-up,gross,0,741.0,403.3,54.4,0
+20740,Bass Coast,2024,12 months,even,net,0,713.0,367.0,51.5,0
+20740,Bass Coast,2024,12 months,even,gross,0,713.0,429.0,60.2,0
+20740,Bass Coast,2024,12 months,catch-up,net,0,746.8,367.0,49.1,0
+20740,Bass Coast,2024,12 months,catch-up,gross,0,741.0,429.0,57.9,0
+20830,Baw Baw,2023,since start,even,net,1,917.9,500.6,54.5,0
+20830,Baw Baw,2023,since start,even,gross,0,917.9,528.0,57.5,0
+20830,Baw Baw,2023,since start,catch-up,net,0,972.6,500.6,51.5,0
+20830,Baw Baw,2023,since start,catch-up,gross,0,969.1,528.0,54.5,0
+20830,Baw Baw,2023,3 years,even,net,0,917.9,516.7,56.3,0
+20830,Baw Baw,2023,3 years,even,gross,0,917.9,543.7,59.2,0
+20830,Baw Baw,2023,3 years,catch-up,net,0,972.6,516.7,53.1,0
+20830,Baw Baw,2023,3 years,catch-up,gross,0,969.1,543.7,56.1,0
+20830,Baw Baw,2023,12 months,even,net,0,917.9,617.0,67.2,0
+20830,Baw Baw,2023,12 months,even,gross,0,917.9,646.0,70.4,0
+20830,Baw Baw,2023,12 months,catch-up,net,0,972.6,617.0,63.4,0
+20830,Baw Baw,2023,12 months,catch-up,gross,0,969.1,646.0,66.7,0
+20830,Baw Baw,2024,since start,even,net,0,951.9,582.7,61.2,0
+20830,Baw Baw,2024,since start,even,gross,0,951.9,610.2,64.1,0
+20830,Baw Baw,2024,since start,catch-up,net,0,985.4,582.7,59.1,0
+20830,Baw Baw,2024,since start,catch-up,gross,0,982.9,610.2,62.1,0
+20830,Baw Baw,2024,3 years,even,net,0,951.9,516.7,54.3,0
+20830,Baw Baw,2024,3 years,even,gross,0,951.9,543.7,57.1,0
+20830,Baw Baw,2024,3 years,catch-up,net,0,985.4,516.7,52.4,0
+20830,Baw Baw,2024,3 years,catch-up,gross,0,982.9,543.7,55.3,0
+20830,Baw Baw,2024,12 months,even,net,0,951.9,617.0,64.8,0
+20830,Baw Baw,2024,12 months,even,gross,0,951.9,646.0,67.9,0
+20830,Baw Baw,2024,12 months,catch-up,net,0,985.4,617.0,62.6,0
+20830,Baw Baw,2024,12 months,catch-up,gross,0,982.9,646.0,65.7,0
+20910,Bayside,2023,since start,even,net,1,1071.4,661.8,61.8,0
+20910,Bayside,2023,since start,even,gross,0,1071.4,907.1,84.7,0
+20910,Bayside,2023,since start,catch-up,net,0,1125.2,661.8,58.8,0
+20910,Bayside,2023,since start,catch-up,gross,0,1093.0,907.1,83.0,0
+20910,Bayside,2023,3 years,even,net,0,1071.4,671.7,62.7,0
+20910,Bayside,2023,3 years,even,gross,0,1071.4,920.3,85.9,0
+20910,Bayside,2023,3 years,catch-up,net,0,1125.2,671.7,59.7,0
+20910,Bayside,2023,3 years,catch-up,gross,0,1093.0,920.3,84.2,0
+20910,Bayside,2023,12 months,even,net,0,1071.4,221.0,20.6,0
+20910,Bayside,2023,12 months,even,gross,0,1071.4,471.0,44.0,0
+20910,Bayside,2023,12 months,catch-up,net,0,1125.2,221.0,19.6,0
+20910,Bayside,2023,12 months,catch-up,gross,0,1093.0,471.0,43.1,0
+20910,Bayside,2024,since start,even,net,0,1111.1,675.6,60.8,0
+20910,Bayside,2024,since start,even,gross,0,1111.1,918.7,82.7,0
+20910,Bayside,2024,since start,catch-up,net,0,1150.7,675.6,58.7,0
+20910,Bayside,2024,since start,catch-up,gross,0,1128.6,918.7,81.4,0
+20910,Bayside,2024,3 years,even,net,0,1111.1,671.7,60.5,0
+20910,Bayside,2024,3 years,even,gross,0,1111.1,920.3,82.8,0
+20910,Bayside,2024,3 years,catch-up,net,0,1150.7,671.7,58.4,0
+20910,Bayside,2024,3 years,catch-up,gross,0,1128.6,920.3,81.5,0
+20910,Bayside,2024,12 months,even,net,0,1111.1,221.0,19.9,0
+20910,Bayside,2024,12 months,even,gross,0,1111.1,471.0,42.4,0
+20910,Bayside,2024,12 months,catch-up,net,0,1150.7,221.0,19.2,0
+20910,Bayside,2024,12 months,catch-up,gross,0,1128.6,471.0,41.7,0
+21010,Benalla,2023,since start,even,net,1,60.7,132.3,217.9,1
+21010,Benalla,2023,since start,even,gross,0,60.7,143.1,235.7,1
+21010,Benalla,2023,since start,catch-up,net,0,51.3,132.3,257.8,1
+21010,Benalla,2023,since start,catch-up,gross,0,49.9,143.1,286.7,1
+21010,Benalla,2023,3 years,even,net,0,60.7,139.3,229.5,1
+21010,Benalla,2023,3 years,even,gross,0,60.7,151.0,248.7,1
+21010,Benalla,2023,3 years,catch-up,net,0,51.3,139.3,271.5,1
+21010,Benalla,2023,3 years,catch-up,gross,0,49.9,151.0,302.6,1
+21010,Benalla,2023,12 months,even,net,0,60.7,227.0,373.9,1
+21010,Benalla,2023,12 months,even,gross,0,60.7,234.0,385.4,1
+21010,Benalla,2023,12 months,catch-up,net,0,51.3,227.0,442.4,1
+21010,Benalla,2023,12 months,catch-up,gross,0,49.9,234.0,468.9,1
+21010,Benalla,2024,since start,even,net,0,63.0,161.3,256.2,1
+21010,Benalla,2024,since start,even,gross,0,63.0,174.7,277.4,1
+21010,Benalla,2024,since start,catch-up,net,0,54.0,161.3,298.7,1
+21010,Benalla,2024,since start,catch-up,gross,0,52.8,174.7,330.8,1
+21010,Benalla,2024,3 years,even,net,0,63.0,139.3,221.3,1
+21010,Benalla,2024,3 years,even,gross,0,63.0,151.0,239.8,1
+21010,Benalla,2024,3 years,catch-up,net,0,54.0,139.3,257.9,1
+21010,Benalla,2024,3 years,catch-up,gross,0,52.8,151.0,285.9,1
+21010,Benalla,2024,12 months,even,net,0,63.0,227.0,360.5,1
+21010,Benalla,2024,12 months,even,gross,0,63.0,234.0,371.6,1
+21010,Benalla,2024,12 months,catch-up,net,0,54.0,227.0,420.2,1
+21010,Benalla,2024,12 months,catch-up,gross,0,52.8,234.0,443.1,1
+21110,Boroondara,2023,since start,even,net,1,2339.3,406.2,17.4,0
+21110,Boroondara,2023,since start,even,gross,0,2339.3,874.8,37.4,0
+21110,Boroondara,2023,since start,catch-up,net,0,2593.1,406.2,15.7,0
+21110,Boroondara,2023,since start,catch-up,gross,0,2531.6,874.8,34.6,0
+21110,Boroondara,2023,3 years,even,net,0,2339.3,417.0,17.8,0
+21110,Boroondara,2023,3 years,even,gross,0,2339.3,897.7,38.4,0
+21110,Boroondara,2023,3 years,catch-up,net,0,2593.1,417.0,16.1,0
+21110,Boroondara,2023,3 years,catch-up,gross,0,2531.6,897.7,35.5,0
+21110,Boroondara,2023,12 months,even,net,0,2339.3,267.0,11.4,0
+21110,Boroondara,2023,12 months,even,gross,0,2339.3,716.0,30.6,0
+21110,Boroondara,2023,12 months,catch-up,net,0,2593.1,267.0,10.3,0
+21110,Boroondara,2023,12 months,catch-up,gross,0,2531.6,716.0,28.3,0
+21110,Boroondara,2024,since start,even,net,0,2425.9,452.9,18.7,0
+21110,Boroondara,2024,since start,even,gross,0,2425.9,952.4,39.3,0
+21110,Boroondara,2024,since start,catch-up,net,0,2605.3,452.9,17.4,0
+21110,Boroondara,2024,since start,catch-up,gross,0,2559.9,952.4,37.2,0
+21110,Boroondara,2024,3 years,even,net,0,2425.9,417.0,17.2,0
+21110,Boroondara,2024,3 years,even,gross,0,2425.9,897.7,37.0,0
+21110,Boroondara,2024,3 years,catch-up,net,0,2605.3,417.0,16.0,0
+21110,Boroondara,2024,3 years,catch-up,gross,0,2559.9,897.7,35.1,0
+21110,Boroondara,2024,12 months,even,net,0,2425.9,267.0,11.0,0
+21110,Boroondara,2024,12 months,even,gross,0,2425.9,716.0,29.5,0
+21110,Boroondara,2024,12 months,catch-up,net,0,2605.3,267.0,10.2,0
+21110,Boroondara,2024,12 months,catch-up,gross,0,2559.9,716.0,28.0,0
+21180,Brimbank,2023,since start,even,net,1,2125.0,463.4,21.8,0
+21180,Brimbank,2023,since start,even,gross,0,2125.0,613.5,28.9,0
+21180,Brimbank,2023,since start,catch-up,net,0,2343.2,463.4,19.8,0
+21180,Brimbank,2023,since start,catch-up,gross,0,2323.5,613.5,26.4,0
+21180,Brimbank,2023,3 years,even,net,0,2125.0,429.0,20.2,0
+21180,Brimbank,2023,3 years,even,gross,0,2125.0,583.3,27.5,0
+21180,Brimbank,2023,3 years,catch-up,net,0,2343.2,429.0,18.3,0
+21180,Brimbank,2023,3 years,catch-up,gross,0,2323.5,583.3,25.1,0
+21180,Brimbank,2023,12 months,even,net,0,2125.0,505.0,23.8,0
+21180,Brimbank,2023,12 months,even,gross,0,2125.0,700.0,32.9,0
+21180,Brimbank,2023,12 months,catch-up,net,0,2343.2,505.0,21.6,0
+21180,Brimbank,2023,12 months,catch-up,gross,0,2323.5,700.0,30.1,0
+21180,Brimbank,2024,since start,even,net,0,2203.7,470.2,21.3,0
+21180,Brimbank,2024,since start,even,gross,0,2203.7,628.0,28.5,0
+21180,Brimbank,2024,since start,catch-up,net,0,2361.3,470.2,19.9,0
+21180,Brimbank,2024,since start,catch-up,gross,0,2346.9,628.0,26.8,0
+21180,Brimbank,2024,3 years,even,net,0,2203.7,429.0,19.5,0
+21180,Brimbank,2024,3 years,even,gross,0,2203.7,583.3,26.5,0
+21180,Brimbank,2024,3 years,catch-up,net,0,2361.3,429.0,18.2,0
+21180,Brimbank,2024,3 years,catch-up,gross,0,2346.9,583.3,24.9,0
+21180,Brimbank,2024,12 months,even,net,0,2203.7,505.0,22.9,0
+21180,Brimbank,2024,12 months,even,gross,0,2203.7,700.0,31.8,0
+21180,Brimbank,2024,12 months,catch-up,net,0,2361.3,505.0,21.4,0
+21180,Brimbank,2024,12 months,catch-up,gross,0,2346.9,700.0,29.8,0
+21270,Buloke,2023,since start,even,net,1,5.4,12.3,229.7,1
+21270,Buloke,2023,since start,even,gross,0,5.4,15.7,292.9,1
+21270,Buloke,2023,since start,catch-up,net,0,4.4,12.3,276.9,1
+21270,Buloke,2023,since start,catch-up,gross,0,4.0,15.7,392.3,1
+21270,Buloke,2023,3 years,even,net,0,5.4,12.3,230.2,1
+21270,Buloke,2023,3 years,even,gross,0,5.4,15.3,286.2,1
+21270,Buloke,2023,3 years,catch-up,net,0,4.4,12.3,277.5,1
+21270,Buloke,2023,3 years,catch-up,gross,0,4.0,15.3,383.3,1
+21270,Buloke,2023,12 months,even,net,0,5.4,15.0,280.0,1
+21270,Buloke,2023,12 months,even,gross,0,5.4,16.0,298.7,1
+21270,Buloke,2023,12 months,catch-up,net,0,4.4,15.0,337.5,1
+21270,Buloke,2023,12 months,catch-up,gross,0,4.0,16.0,400.0,1
+21270,Buloke,2024,since start,even,net,0,5.6,10.2,184.0,1
+21270,Buloke,2024,since start,even,gross,0,5.6,13.8,248.0,1
+21270,Buloke,2024,since start,catch-up,net,0,5.1,10.2,199.2,1
+21270,Buloke,2024,since start,catch-up,gross,0,4.8,13.8,286.6,1
+21270,Buloke,2024,3 years,even,net,0,5.6,12.3,222.0,1
+21270,Buloke,2024,3 years,even,gross,0,5.6,15.3,276.0,1
+21270,Buloke,2024,3 years,catch-up,net,0,5.1,12.3,240.4,1
+21270,Buloke,2024,3 years,catch-up,gross,0,4.8,15.3,318.9,1
+21270,Buloke,2024,12 months,even,net,0,5.6,15.0,270.0,1
+21270,Buloke,2024,12 months,even,gross,0,5.6,16.0,288.0,1
+21270,Buloke,2024,12 months,catch-up,net,0,5.1,15.0,292.3,1
+21270,Buloke,2024,12 months,catch-up,gross,0,4.8,16.0,332.8,1
+21370,Campaspe,2023,since start,even,net,1,160.7,153.5,95.5,0
+21370,Campaspe,2023,since start,even,gross,0,160.7,181.5,113.0,1
+21370,Campaspe,2023,since start,catch-up,net,0,161.7,153.5,95.0,0
+21370,Campaspe,2023,since start,catch-up,gross,0,158.0,181.5,114.9,1
+21370,Campaspe,2023,3 years,even,net,0,160.7,160.3,99.8,0
+21370,Campaspe,2023,3 years,even,gross,0,160.7,188.7,117.4,1
+21370,Campaspe,2023,3 years,catch-up,net,0,161.7,160.3,99.2,0
+21370,Campaspe,2023,3 years,catch-up,gross,0,158.0,188.7,119.4,1
+21370,Campaspe,2023,12 months,even,net,0,160.7,253.0,157.4,1
+21370,Campaspe,2023,12 months,even,gross,0,160.7,278.0,173.0,1
+21370,Campaspe,2023,12 months,catch-up,net,0,161.7,253.0,156.5,1
+21370,Campaspe,2023,12 months,catch-up,gross,0,158.0,278.0,176.0,1
+21370,Campaspe,2024,since start,even,net,0,166.7,173.8,104.3,1
+21370,Campaspe,2024,since start,even,gross,0,166.7,203.6,122.1,1
+21370,Campaspe,2024,since start,catch-up,net,0,166.0,173.8,104.7,1
+21370,Campaspe,2024,since start,catch-up,gross,0,163.3,203.6,124.6,1
+21370,Campaspe,2024,3 years,even,net,0,166.7,160.3,96.2,0
+21370,Campaspe,2024,3 years,even,gross,0,166.7,188.7,113.2,1
+21370,Campaspe,2024,3 years,catch-up,net,0,166.0,160.3,96.6,0
+21370,Campaspe,2024,3 years,catch-up,gross,0,163.3,188.7,115.5,1
+21370,Campaspe,2024,12 months,even,net,0,166.7,253.0,151.8,1
+21370,Campaspe,2024,12 months,even,gross,0,166.7,278.0,166.8,1
+21370,Campaspe,2024,12 months,catch-up,net,0,166.0,253.0,152.4,1
+21370,Campaspe,2024,12 months,catch-up,gross,0,163.3,278.0,170.2,1
+21450,Cardinia,2023,since start,even,net,1,1071.4,1246.2,116.3,1
+21450,Cardinia,2023,since start,even,gross,0,1071.4,1284.9,119.9,1
+21450,Cardinia,2023,since start,catch-up,net,0,1048.5,1246.2,118.9,1
+21450,Cardinia,2023,since start,catch-up,gross,0,1043.4,1284.9,123.1,1
+21450,Cardinia,2023,3 years,even,net,0,1071.4,1271.7,118.7,1
+21450,Cardinia,2023,3 years,even,gross,0,1071.4,1311.3,122.4,1
+21450,Cardinia,2023,3 years,catch-up,net,0,1048.5,1271.7,121.3,1
+21450,Cardinia,2023,3 years,catch-up,gross,0,1043.4,1311.3,125.7,1
+21450,Cardinia,2023,12 months,even,net,0,1071.4,1294.0,120.8,1
+21450,Cardinia,2023,12 months,even,gross,0,1071.4,1334.0,124.5,1
+21450,Cardinia,2023,12 months,catch-up,net,0,1048.5,1294.0,123.4,1
+21450,Cardinia,2023,12 months,catch-up,gross,0,1043.4,1334.0,127.9,1
+21450,Cardinia,2024,since start,even,net,0,1111.1,1327.1,119.4,1
+21450,Cardinia,2024,since start,even,gross,0,1111.1,1370.7,123.4,1
+21450,Cardinia,2024,since start,catch-up,net,0,1091.5,1327.1,121.6,1
+21450,Cardinia,2024,since start,catch-up,gross,0,1087.5,1370.7,126.0,1
+21450,Cardinia,2024,3 years,even,net,0,1111.1,1271.7,114.5,1
+21450,Cardinia,2024,3 years,even,gross,0,1111.1,1311.3,118.0,1
+21450,Cardinia,2024,3 years,catch-up,net,0,1091.5,1271.7,116.5,1
+21450,Cardinia,2024,3 years,catch-up,gross,0,1087.5,1311.3,120.6,1
+21450,Cardinia,2024,12 months,even,net,0,1111.1,1294.0,116.5,1
+21450,Cardinia,2024,12 months,even,gross,0,1111.1,1334.0,120.1,1
+21450,Cardinia,2024,12 months,catch-up,net,0,1091.5,1294.0,118.6,1
+21450,Cardinia,2024,12 months,catch-up,gross,0,1087.5,1334.0,122.7,1
+21610,Casey,2023,since start,even,net,1,3107.1,3776.0,121.5,1
+21610,Casey,2023,since start,even,gross,0,3107.1,3938.5,126.8,1
+21610,Casey,2023,since start,catch-up,net,0,3019.3,3776.0,125.1,1
+21610,Casey,2023,since start,catch-up,gross,0,2998.0,3938.5,131.4,1
+21610,Casey,2023,3 years,even,net,0,3107.1,3740.7,120.4,1
+21610,Casey,2023,3 years,even,gross,0,3107.1,3904.0,125.6,1
+21610,Casey,2023,3 years,catch-up,net,0,3019.3,3740.7,123.9,1
+21610,Casey,2023,3 years,catch-up,gross,0,2998.0,3904.0,130.2,1
+21610,Casey,2023,12 months,even,net,0,3107.1,3189.0,102.6,1
+21610,Casey,2023,12 months,even,gross,0,3107.1,3363.0,108.2,1
+21610,Casey,2023,12 months,catch-up,net,0,3019.3,3189.0,105.6,1
+21610,Casey,2023,12 months,catch-up,gross,0,2998.0,3363.0,112.2,1
+21610,Casey,2024,since start,even,net,0,3222.2,3430.2,106.5,1
+21610,Casey,2024,since start,even,gross,0,3222.2,3606.7,111.9,1
+21610,Casey,2024,since start,catch-up,net,0,3203.3,3430.2,107.1,1
+21610,Casey,2024,since start,catch-up,gross,0,3187.3,3606.7,113.2,1
+21610,Casey,2024,3 years,even,net,0,3222.2,3740.7,116.1,1
+21610,Casey,2024,3 years,even,gross,0,3222.2,3904.0,121.2,1
+21610,Casey,2024,3 years,catch-up,net,0,3203.3,3740.7,116.8,1
+21610,Casey,2024,3 years,catch-up,gross,0,3187.3,3904.0,122.5,1
+21610,Casey,2024,12 months,even,net,0,3222.2,3189.0,99.0,0
+21610,Casey,2024,12 months,even,gross,0,3222.2,3363.0,104.4,1
+21610,Casey,2024,12 months,catch-up,net,0,3203.3,3189.0,99.6,0
+21610,Casey,2024,12 months,catch-up,gross,0,3187.3,3363.0,105.5,1
+21670,Central Goldfields,2023,since start,even,net,1,60.7,45.5,75.0,0
+21670,Central Goldfields,2023,since start,even,gross,0,60.7,48.0,79.1,0
+21670,Central Goldfields,2023,since start,catch-up,net,0,62.7,45.5,72.6,0
+21670,Central Goldfields,2023,since start,catch-up,gross,0,62.4,48.0,76.9,0
+21670,Central Goldfields,2023,3 years,even,net,0,60.7,41.0,67.5,0
+21670,Central Goldfields,2023,3 years,even,gross,0,60.7,43.3,71.4,0
+21670,Central Goldfields,2023,3 years,catch-up,net,0,62.7,41.0,65.4,0
+21670,Central Goldfields,2023,3 years,catch-up,gross,0,62.4,43.3,69.5,0
+21670,Central Goldfields,2023,12 months,even,net,0,60.7,37.0,60.9,0
+21670,Central Goldfields,2023,12 months,even,gross,0,60.7,37.0,60.9,0
+21670,Central Goldfields,2023,12 months,catch-up,net,0,62.7,37.0,59.0,0
+21670,Central Goldfields,2023,12 months,catch-up,gross,0,62.4,37.0,59.3,0
+21670,Central Goldfields,2024,since start,even,net,0,63.0,39.1,62.1,0
+21670,Central Goldfields,2024,since start,even,gross,0,63.0,40.4,64.2,0
+21670,Central Goldfields,2024,since start,catch-up,net,0,65.1,39.1,60.0,0
+21670,Central Goldfields,2024,since start,catch-up,gross,0,65.0,40.4,62.2,0
+21670,Central Goldfields,2024,3 years,even,net,0,63.0,41.0,65.1,0
+21670,Central Goldfields,2024,3 years,even,gross,0,63.0,43.3,68.8,0
+21670,Central Goldfields,2024,3 years,catch-up,net,0,65.1,41.0,62.9,0
+21670,Central Goldfields,2024,3 years,catch-up,gross,0,65.0,43.3,66.7,0
+21670,Central Goldfields,2024,12 months,even,net,0,63.0,37.0,58.8,0
+21670,Central Goldfields,2024,12 months,even,gross,0,63.0,37.0,58.8,0
+21670,Central Goldfields,2024,12 months,catch-up,net,0,65.1,37.0,56.8,0
+21670,Central Goldfields,2024,12 months,catch-up,gross,0,65.0,37.0,56.9,0
+21750,Colac Otway,2023,since start,even,net,1,132.1,138.2,104.5,1
+21750,Colac Otway,2023,since start,even,gross,0,132.1,156.3,118.3,1
+21750,Colac Otway,2023,since start,catch-up,net,0,131.4,138.2,105.2,1
+21750,Colac Otway,2023,since start,catch-up,gross,0,129.0,156.3,121.2,1
+21750,Colac Otway,2023,3 years,even,net,0,132.1,142.3,107.7,1
+21750,Colac Otway,2023,3 years,even,gross,0,132.1,160.0,121.1,1
+21750,Colac Otway,2023,3 years,catch-up,net,0,131.4,142.3,108.4,1
+21750,Colac Otway,2023,3 years,catch-up,gross,0,129.0,160.0,124.1,1
+21750,Colac Otway,2023,12 months,even,net,0,132.1,238.0,180.1,1
+21750,Colac Otway,2023,12 months,even,gross,0,132.1,254.0,192.2,1
+21750,Colac Otway,2023,12 months,catch-up,net,0,131.4,238.0,181.2,1
+21750,Colac Otway,2023,12 months,catch-up,gross,0,129.0,254.0,196.9,1
+21750,Colac Otway,2024,since start,even,net,0,137.0,168.0,122.6,1
+21750,Colac Otway,2024,since start,even,gross,0,137.0,184.9,134.9,1
+21750,Colac Otway,2024,since start,catch-up,net,0,134.2,168.0,125.2,1
+21750,Colac Otway,2024,since start,catch-up,gross,0,132.7,184.9,139.3,1
+21750,Colac Otway,2024,3 years,even,net,0,137.0,142.3,103.9,1
+21750,Colac Otway,2024,3 years,even,gross,0,137.0,160.0,116.8,1
+21750,Colac Otway,2024,3 years,catch-up,net,0,134.2,142.3,106.0,1
+21750,Colac Otway,2024,3 years,catch-up,gross,0,132.7,160.0,120.6,1
+21750,Colac Otway,2024,12 months,even,net,0,137.0,238.0,173.7,1
+21750,Colac Otway,2024,12 months,even,gross,0,137.0,254.0,185.4,1
+21750,Colac Otway,2024,12 months,catch-up,net,0,134.2,238.0,177.3,1
+21750,Colac Otway,2024,12 months,catch-up,gross,0,132.7,254.0,191.4,1
+21830,Corangamite,2023,since start,even,net,1,50.0,38.8,77.5,0
+21830,Corangamite,2023,since start,even,gross,0,50.0,51.7,103.4,1
+21830,Corangamite,2023,since start,catch-up,net,0,51.5,38.8,75.3,0
+21830,Corangamite,2023,since start,catch-up,gross,0,49.8,51.7,103.8,1
+21830,Corangamite,2023,3 years,even,net,0,50.0,39.7,79.3,0
+21830,Corangamite,2023,3 years,even,gross,0,50.0,53.0,106.0,1
+21830,Corangamite,2023,3 years,catch-up,net,0,51.5,39.7,77.1,0
+21830,Corangamite,2023,3 years,catch-up,gross,0,49.8,53.0,106.5,1
+21830,Corangamite,2023,12 months,even,net,0,50.0,46.0,92.0,0
+21830,Corangamite,2023,12 months,even,gross,0,50.0,56.0,112.0,1
+21830,Corangamite,2023,12 months,catch-up,net,0,51.5,46.0,89.4,0
+21830,Corangamite,2023,12 months,catch-up,gross,0,49.8,56.0,112.5,1
+21830,Corangamite,2024,since start,even,net,0,51.9,37.8,72.9,0
+21830,Corangamite,2024,since start,even,gross,0,51.9,50.7,97.7,0
+21830,Corangamite,2024,since start,catch-up,net,0,53.1,37.8,71.1,0
+21830,Corangamite,2024,since start,catch-up,gross,0,52.0,50.7,97.5,0
+21830,Corangamite,2024,3 years,even,net,0,51.9,39.7,76.5,0
+21830,Corangamite,2024,3 years,even,gross,0,51.9,53.0,102.2,1
+21830,Corangamite,2024,3 years,catch-up,net,0,53.1,39.7,74.7,0
+21830,Corangamite,2024,3 years,catch-up,gross,0,52.0,53.0,102.0,1
+21830,Corangamite,2024,12 months,even,net,0,51.9,46.0,88.7,0
+21830,Corangamite,2024,12 months,even,gross,0,51.9,56.0,108.0,1
+21830,Corangamite,2024,12 months,catch-up,net,0,53.1,46.0,86.6,0
+21830,Corangamite,2024,12 months,catch-up,gross,0,52.0,56.0,107.8,1
+21890,Darebin,2023,since start,even,net,1,2464.3,722.2,29.3,0
+21890,Darebin,2023,since start,even,gross,0,2464.3,984.9,40.0,0
+21890,Darebin,2023,since start,catch-up,net,0,2693.1,722.2,26.8,0
+21890,Darebin,2023,since start,catch-up,gross,0,2658.5,984.9,37.0,0
+21890,Darebin,2023,3 years,even,net,0,2464.3,740.7,30.1,0
+21890,Darebin,2023,3 years,even,gross,0,2464.3,1012.7,41.1,0
+21890,Darebin,2023,3 years,catch-up,net,0,2693.1,740.7,27.5,0
+21890,Darebin,2023,3 years,catch-up,gross,0,2658.5,1012.7,38.1,0
+21890,Darebin,2023,12 months,even,net,0,2464.3,468.0,19.0,0
+21890,Darebin,2023,12 months,even,gross,0,2464.3,749.0,30.4,0
+21890,Darebin,2023,12 months,catch-up,net,0,2693.1,468.0,17.4,0
+21890,Darebin,2023,12 months,catch-up,gross,0,2658.5,749.0,28.2,0
+21890,Darebin,2024,since start,even,net,0,2555.6,650.2,25.4,0
+21890,Darebin,2024,since start,even,gross,0,2555.6,925.8,36.2,0
+21890,Darebin,2024,since start,catch-up,net,0,2728.8,650.2,23.8,0
+21890,Darebin,2024,since start,catch-up,gross,0,2703.7,925.8,34.2,0
+21890,Darebin,2024,3 years,even,net,0,2555.6,740.7,29.0,0
+21890,Darebin,2024,3 years,even,gross,0,2555.6,1012.7,39.6,0
+21890,Darebin,2024,3 years,catch-up,net,0,2728.8,740.7,27.1,0
+21890,Darebin,2024,3 years,catch-up,gross,0,2703.7,1012.7,37.5,0
+21890,Darebin,2024,12 months,even,net,0,2555.6,468.0,18.3,0
+21890,Darebin,2024,12 months,even,gross,0,2555.6,749.0,29.3,0
+21890,Darebin,2024,12 months,catch-up,net,0,2728.8,468.0,17.2,0
+21890,Darebin,2024,12 months,catch-up,gross,0,2703.7,749.0,27.7,0
+22110,East Gippsland,2023,since start,even,net,1,392.9,338.2,86.1,0
+22110,East Gippsland,2023,since start,even,gross,0,392.9,360.9,91.9,0
+22110,East Gippsland,2023,since start,catch-up,net,0,400.0,338.2,84.5,0
+22110,East Gippsland,2023,since start,catch-up,gross,0,397.1,360.9,90.9,0
+22110,East Gippsland,2023,3 years,even,net,0,392.9,349.0,88.8,0
+22110,East Gippsland,2023,3 years,even,gross,0,392.9,370.7,94.4,0
+22110,East Gippsland,2023,3 years,catch-up,net,0,400.0,349.0,87.2,0
+22110,East Gippsland,2023,3 years,catch-up,gross,0,397.1,370.7,93.4,0
+22110,East Gippsland,2023,12 months,even,net,0,392.9,363.0,92.4,0
+22110,East Gippsland,2023,12 months,even,gross,0,392.9,381.0,97.0,0
+22110,East Gippsland,2023,12 months,catch-up,net,0,400.0,363.0,90.7,0
+22110,East Gippsland,2023,12 months,catch-up,gross,0,397.1,381.0,96.0,0
+22110,East Gippsland,2024,since start,even,net,0,407.4,330.2,81.1,0
+22110,East Gippsland,2024,since start,even,gross,0,407.4,353.8,86.8,0
+22110,East Gippsland,2024,since start,catch-up,net,0,414.4,330.2,79.7,0
+22110,East Gippsland,2024,since start,catch-up,gross,0,412.3,353.8,85.8,0
+22110,East Gippsland,2024,3 years,even,net,0,407.4,349.0,85.7,0
+22110,East Gippsland,2024,3 years,even,gross,0,407.4,370.7,91.0,0
+22110,East Gippsland,2024,3 years,catch-up,net,0,414.4,349.0,84.2,0
+22110,East Gippsland,2024,3 years,catch-up,gross,0,412.3,370.7,89.9,0
+22110,East Gippsland,2024,12 months,even,net,0,407.4,363.0,89.1,0
+22110,East Gippsland,2024,12 months,even,gross,0,407.4,381.0,93.5,0
+22110,East Gippsland,2024,12 months,catch-up,net,0,414.4,363.0,87.6,0
+22110,East Gippsland,2024,12 months,catch-up,gross,0,412.3,381.0,92.4,0
+22170,Frankston,2023,since start,even,net,1,1178.6,366.8,31.1,0
+22170,Frankston,2023,since start,even,gross,0,1178.6,460.9,39.1,0
+22170,Frankston,2023,since start,catch-up,net,0,1285.2,366.8,28.5,0
+22170,Frankston,2023,since start,catch-up,gross,0,1272.8,460.9,36.2,0
+22170,Frankston,2023,3 years,even,net,0,1178.6,376.7,32.0,0
+22170,Frankston,2023,3 years,even,gross,0,1178.6,471.7,40.0,0
+22170,Frankston,2023,3 years,catch-up,net,0,1285.2,376.7,29.3,0
+22170,Frankston,2023,3 years,catch-up,gross,0,1272.8,471.7,37.1,0
+22170,Frankston,2023,12 months,even,net,0,1178.6,639.0,54.2,0
+22170,Frankston,2023,12 months,even,gross,0,1178.6,724.0,61.4,0
+22170,Frankston,2023,12 months,catch-up,net,0,1285.2,639.0,49.7,0
+22170,Frankston,2023,12 months,catch-up,gross,0,1272.8,724.0,56.9,0
+22170,Frankston,2024,since start,even,net,0,1222.2,443.6,36.3,0
+22170,Frankston,2024,since start,even,gross,0,1222.2,543.6,44.5,0
+22170,Frankston,2024,since start,catch-up,net,0,1293.0,443.6,34.3,0
+22170,Frankston,2024,since start,catch-up,gross,0,1283.9,543.6,42.3,0
+22170,Frankston,2024,3 years,even,net,0,1222.2,376.7,30.8,0
+22170,Frankston,2024,3 years,even,gross,0,1222.2,471.7,38.6,0
+22170,Frankston,2024,3 years,catch-up,net,0,1293.0,376.7,29.1,0
+22170,Frankston,2024,3 years,catch-up,gross,0,1283.9,471.7,36.7,0
+22170,Frankston,2024,12 months,even,net,0,1222.2,639.0,52.3,0
+22170,Frankston,2024,12 months,even,gross,0,1222.2,724.0,59.2,0
+22170,Frankston,2024,12 months,catch-up,net,0,1293.0,639.0,49.4,0
+22170,Frankston,2024,12 months,catch-up,gross,0,1283.9,724.0,56.4,0
+22250,Gannawarra,2023,since start,even,net,1,30.4,16.0,52.7,0
+22250,Gannawarra,2023,since start,even,gross,0,30.4,22.2,73.0,0
+22250,Gannawarra,2023,since start,catch-up,net,0,32.2,16.0,49.6,0
+22250,Gannawarra,2023,since start,catch-up,gross,0,31.4,22.2,70.5,0
+22250,Gannawarra,2023,3 years,even,net,0,30.4,16.3,53.8,0
+22250,Gannawarra,2023,3 years,even,gross,0,30.4,22.0,72.5,0
+22250,Gannawarra,2023,3 years,catch-up,net,0,32.2,16.3,50.7,0
+22250,Gannawarra,2023,3 years,catch-up,gross,0,31.4,22.0,70.0,0
+22250,Gannawarra,2023,12 months,even,net,0,30.4,17.0,56.0,0
+22250,Gannawarra,2023,12 months,even,gross,0,30.4,21.0,69.2,0
+22250,Gannawarra,2023,12 months,catch-up,net,0,32.2,17.0,52.7,0
+22250,Gannawarra,2023,12 months,catch-up,gross,0,31.4,21.0,66.8,0
+22250,Gannawarra,2024,since start,even,net,0,31.5,15.6,49.4,0
+22250,Gannawarra,2024,since start,even,gross,0,31.5,20.0,63.5,0
+22250,Gannawarra,2024,since start,catch-up,net,0,32.9,15.6,47.2,0
+22250,Gannawarra,2024,since start,catch-up,gross,0,32.5,20.0,61.5,0
+22250,Gannawarra,2024,3 years,even,net,0,31.5,16.3,51.9,0
+22250,Gannawarra,2024,3 years,even,gross,0,31.5,22.0,69.9,0
+22250,Gannawarra,2024,3 years,catch-up,net,0,32.9,16.3,49.6,0
+22250,Gannawarra,2024,3 years,catch-up,gross,0,32.5,22.0,67.6,0
+22250,Gannawarra,2024,12 months,even,net,0,31.5,17.0,54.0,0
+22250,Gannawarra,2024,12 months,even,gross,0,31.5,21.0,66.7,0
+22250,Gannawarra,2024,12 months,catch-up,net,0,32.9,17.0,51.6,0
+22250,Gannawarra,2024,12 months,catch-up,gross,0,32.5,21.0,64.6,0
+22310,Glen Eira,2023,since start,even,net,1,2267.9,531.1,23.4,0
+22310,Glen Eira,2023,since start,even,gross,0,2267.9,827.1,36.5,0
+22310,Glen Eira,2023,since start,catch-up,net,0,2495.9,531.1,21.3,0
+22310,Glen Eira,2023,since start,catch-up,gross,0,2457.1,827.1,33.7,0
+22310,Glen Eira,2023,3 years,even,net,0,2267.9,501.3,22.1,0
+22310,Glen Eira,2023,3 years,even,gross,0,2267.9,801.0,35.3,0
+22310,Glen Eira,2023,3 years,catch-up,net,0,2495.9,501.3,20.1,0
+22310,Glen Eira,2023,3 years,catch-up,gross,0,2457.1,801.0,32.6,0
+22310,Glen Eira,2023,12 months,even,net,0,2267.9,303.0,13.4,0
+22310,Glen Eira,2023,12 months,even,gross,0,2267.9,617.0,27.2,0
+22310,Glen Eira,2023,12 months,catch-up,net,0,2495.9,303.0,12.1,0
+22310,Glen Eira,2023,12 months,catch-up,gross,0,2457.1,617.0,25.1,0
+22310,Glen Eira,2024,since start,even,net,0,2351.9,383.1,16.3,0
+22310,Glen Eira,2024,since start,even,gross,0,2351.9,688.0,29.3,0
+22310,Glen Eira,2024,since start,catch-up,net,0,2530.8,383.1,15.1,0
+22310,Glen Eira,2024,since start,catch-up,gross,0,2503.1,688.0,27.5,0
+22310,Glen Eira,2024,3 years,even,net,0,2351.9,501.3,21.3,0
+22310,Glen Eira,2024,3 years,even,gross,0,2351.9,801.0,34.1,0
+22310,Glen Eira,2024,3 years,catch-up,net,0,2530.8,501.3,19.8,0
+22310,Glen Eira,2024,3 years,catch-up,gross,0,2503.1,801.0,32.0,0
+22310,Glen Eira,2024,12 months,even,net,0,2351.9,303.0,12.9,0
+22310,Glen Eira,2024,12 months,even,gross,0,2351.9,617.0,26.2,0
+22310,Glen Eira,2024,12 months,catch-up,net,0,2530.8,303.0,12.0,0
+22310,Glen Eira,2024,12 months,catch-up,gross,0,2503.1,617.0,24.6,0
+22410,Glenelg,2023,since start,even,net,1,50.0,56.3,112.6,1
+22410,Glenelg,2023,since start,even,gross,0,50.0,62.8,125.5,1
+22410,Glenelg,2023,since start,catch-up,net,0,49.2,56.3,114.5,1
+22410,Glenelg,2023,since start,catch-up,gross,0,48.3,62.8,129.9,1
+22410,Glenelg,2023,3 years,even,net,0,50.0,59.0,118.0,1
+22410,Glenelg,2023,3 years,even,gross,0,50.0,65.3,130.7,1
+22410,Glenelg,2023,3 years,catch-up,net,0,49.2,59.0,120.0,1
+22410,Glenelg,2023,3 years,catch-up,gross,0,48.3,65.3,135.2,1
+22410,Glenelg,2023,12 months,even,net,0,50.0,50.0,100.0,1
+22410,Glenelg,2023,12 months,even,gross,0,50.0,56.0,112.0,1
+22410,Glenelg,2023,12 months,catch-up,net,0,49.2,50.0,101.7,1
+22410,Glenelg,2023,12 months,catch-up,gross,0,48.3,56.0,115.9,1
+22410,Glenelg,2024,since start,even,net,0,51.9,57.8,111.4,1
+22410,Glenelg,2024,since start,even,gross,0,51.9,64.0,123.4,1
+22410,Glenelg,2024,since start,catch-up,net,0,51.3,57.8,112.6,1
+22410,Glenelg,2024,since start,catch-up,gross,0,50.7,64.0,126.1,1
+22410,Glenelg,2024,3 years,even,net,0,51.9,59.0,113.8,1
+22410,Glenelg,2024,3 years,even,gross,0,51.9,65.3,126.0,1
+22410,Glenelg,2024,3 years,catch-up,net,0,51.3,59.0,115.0,1
+22410,Glenelg,2024,3 years,catch-up,gross,0,50.7,65.3,128.7,1
+22410,Glenelg,2024,12 months,even,net,0,51.9,50.0,96.4,0
+22410,Glenelg,2024,12 months,even,gross,0,51.9,56.0,108.0,1
+22410,Glenelg,2024,12 months,catch-up,net,0,51.3,50.0,97.4,0
+22410,Glenelg,2024,12 months,catch-up,gross,0,50.7,56.0,110.4,1
+22490,Golden Plains,2023,since start,even,net,1,446.4,162.2,36.3,0
+22490,Golden Plains,2023,since start,even,gross,0,446.4,168.6,37.8,0
+22490,Golden Plains,2023,since start,catch-up,net,0,483.8,162.2,33.5,0
+22490,Golden Plains,2023,since start,catch-up,gross,0,482.9,168.6,34.9,0
+22490,Golden Plains,2023,3 years,even,net,0,446.4,163.0,36.5,0
+22490,Golden Plains,2023,3 years,even,gross,0,446.4,170.0,38.1,0
+22490,Golden Plains,2023,3 years,catch-up,net,0,483.8,163.0,33.7,0
+22490,Golden Plains,2023,3 years,catch-up,gross,0,482.9,170.0,35.2,0
+22490,Golden Plains,2023,12 months,even,net,0,446.4,170.0,38.1,0
+22490,Golden Plains,2023,12 months,even,gross,0,446.4,180.0,40.3,0
+22490,Golden Plains,2023,12 months,catch-up,net,0,483.8,170.0,35.1,0
+22490,Golden Plains,2023,12 months,catch-up,gross,0,482.9,180.0,37.3,0
+22490,Golden Plains,2024,since start,even,net,0,463.0,156.0,33.7,0
+22490,Golden Plains,2024,since start,even,gross,0,463.0,163.1,35.2,0
+22490,Golden Plains,2024,since start,catch-up,net,0,490.9,156.0,31.8,0
+22490,Golden Plains,2024,since start,catch-up,gross,0,490.2,163.1,33.3,0
+22490,Golden Plains,2024,3 years,even,net,0,463.0,163.0,35.2,0
+22490,Golden Plains,2024,3 years,even,gross,0,463.0,170.0,36.7,0
+22490,Golden Plains,2024,3 years,catch-up,net,0,490.9,163.0,33.2,0
+22490,Golden Plains,2024,3 years,catch-up,gross,0,490.2,170.0,34.7,0
+22490,Golden Plains,2024,12 months,even,net,0,463.0,170.0,36.7,0
+22490,Golden Plains,2024,12 months,even,gross,0,463.0,180.0,38.9,0
+22490,Golden Plains,2024,12 months,catch-up,net,0,490.9,170.0,34.6,0
+22490,Golden Plains,2024,12 months,catch-up,gross,0,490.2,180.0,36.7,0
+22620,Greater Bendigo,2023,since start,even,net,1,1321.4,759.1,57.4,0
+22620,Greater Bendigo,2023,since start,even,gross,0,1321.4,834.2,63.1,0
+22620,Greater Bendigo,2023,since start,catch-up,net,0,1395.3,759.1,54.4,0
+22620,Greater Bendigo,2023,since start,catch-up,gross,0,1385.4,834.2,60.2,0
+22620,Greater Bendigo,2023,3 years,even,net,0,1321.4,759.0,57.4,0
+22620,Greater Bendigo,2023,3 years,even,gross,0,1321.4,834.3,63.1,0
+22620,Greater Bendigo,2023,3 years,catch-up,net,0,1395.3,759.0,54.4,0
+22620,Greater Bendigo,2023,3 years,catch-up,gross,0,1385.4,834.3,60.2,0
+22620,Greater Bendigo,2023,12 months,even,net,0,1321.4,843.0,63.8,0
+22620,Greater Bendigo,2023,12 months,even,gross,0,1321.4,907.0,68.6,0
+22620,Greater Bendigo,2023,12 months,catch-up,net,0,1395.3,843.0,60.4,0
+22620,Greater Bendigo,2023,12 months,catch-up,gross,0,1385.4,907.0,65.5,0
+22620,Greater Bendigo,2024,since start,even,net,0,1370.4,807.6,58.9,0
+22620,Greater Bendigo,2024,since start,even,gross,0,1370.4,876.9,64.0,0
+22620,Greater Bendigo,2024,since start,catch-up,net,0,1421.5,807.6,56.8,0
+22620,Greater Bendigo,2024,since start,catch-up,gross,0,1415.2,876.9,62.0,0
+22620,Greater Bendigo,2024,3 years,even,net,0,1370.4,759.0,55.4,0
+22620,Greater Bendigo,2024,3 years,even,gross,0,1370.4,834.3,60.9,0
+22620,Greater Bendigo,2024,3 years,catch-up,net,0,1421.5,759.0,53.4,0
+22620,Greater Bendigo,2024,3 years,catch-up,gross,0,1415.2,834.3,59.0,0
+22620,Greater Bendigo,2024,12 months,even,net,0,1370.4,843.0,61.5,0
+22620,Greater Bendigo,2024,12 months,even,gross,0,1370.4,907.0,66.2,0
+22620,Greater Bendigo,2024,12 months,catch-up,net,0,1421.5,843.0,59.3,0
+22620,Greater Bendigo,2024,12 months,catch-up,gross,0,1415.2,907.0,64.1,0
+22670,Greater Dandenong,2023,since start,even,net,1,1875.0,307.7,16.4,0
+22670,Greater Dandenong,2023,since start,even,gross,0,1875.0,500.6,26.7,0
+22670,Greater Dandenong,2023,since start,catch-up,net,0,2080.8,307.7,14.8,0
+22670,Greater Dandenong,2023,since start,catch-up,gross,0,2055.5,500.6,24.4,0
+22670,Greater Dandenong,2023,3 years,even,net,0,1875.0,320.3,17.1,0
+22670,Greater Dandenong,2023,3 years,even,gross,0,1875.0,515.0,27.5,0
+22670,Greater Dandenong,2023,3 years,catch-up,net,0,2080.8,320.3,15.4,0
+22670,Greater Dandenong,2023,3 years,catch-up,gross,0,2055.5,515.0,25.1,0
+22670,Greater Dandenong,2023,12 months,even,net,0,1875.0,350.0,18.7,0
+22670,Greater Dandenong,2023,12 months,even,gross,0,1875.0,574.0,30.6,0
+22670,Greater Dandenong,2023,12 months,catch-up,net,0,2080.8,350.0,16.8,0
+22670,Greater Dandenong,2023,12 months,catch-up,gross,0,2055.5,574.0,27.9,0
+22670,Greater Dandenong,2024,since start,even,net,0,1944.4,332.9,17.1,0
+22670,Greater Dandenong,2024,since start,even,gross,0,1944.4,528.9,27.2,0
+22670,Greater Dandenong,2024,since start,catch-up,net,0,2090.9,332.9,15.9,0
+22670,Greater Dandenong,2024,since start,catch-up,gross,0,2073.1,528.9,25.5,0
+22670,Greater Dandenong,2024,3 years,even,net,0,1944.4,320.3,16.5,0
+22670,Greater Dandenong,2024,3 years,even,gross,0,1944.4,515.0,26.5,0
+22670,Greater Dandenong,2024,3 years,catch-up,net,0,2090.9,320.3,15.3,0
+22670,Greater Dandenong,2024,3 years,catch-up,gross,0,2073.1,515.0,24.8,0
+22670,Greater Dandenong,2024,12 months,even,net,0,1944.4,350.0,18.0,0
+22670,Greater Dandenong,2024,12 months,even,gross,0,1944.4,574.0,29.5,0
+22670,Greater Dandenong,2024,12 months,catch-up,net,0,2090.9,350.0,16.7,0
+22670,Greater Dandenong,2024,12 months,catch-up,gross,0,2073.1,574.0,27.7,0
+22750,Greater Geelong,2023,since start,even,net,1,4592.9,2865.5,62.4,0
+22750,Greater Geelong,2023,since start,even,gross,0,4592.9,3129.5,68.1,0
+22750,Greater Geelong,2023,since start,catch-up,net,0,4819.7,2865.5,59.5,0
+22750,Greater Geelong,2023,since start,catch-up,gross,0,4785.0,3129.5,65.4,0
+22750,Greater Geelong,2023,3 years,even,net,0,4592.9,2879.3,62.7,0
+22750,Greater Geelong,2023,3 years,even,gross,0,4592.9,3143.7,68.4,0
+22750,Greater Geelong,2023,3 years,catch-up,net,0,4819.7,2879.3,59.7,0
+22750,Greater Geelong,2023,3 years,catch-up,gross,0,4785.0,3143.7,65.7,0
+22750,Greater Geelong,2023,12 months,even,net,0,4592.9,3239.0,70.5,0
+22750,Greater Geelong,2023,12 months,even,gross,0,4592.9,3494.0,76.1,0
+22750,Greater Geelong,2023,12 months,catch-up,net,0,4819.7,3239.0,67.2,0
+22750,Greater Geelong,2023,12 months,catch-up,gross,0,4785.0,3494.0,73.0,0
+22750,Greater Geelong,2024,since start,even,net,0,4763.0,2743.6,57.6,0
+22750,Greater Geelong,2024,since start,even,gross,0,4763.0,3019.6,63.4,0
+22750,Greater Geelong,2024,since start,catch-up,net,0,4946.5,2743.6,55.5,0
+22750,Greater Geelong,2024,since start,catch-up,gross,0,4921.5,3019.6,61.4,0
+22750,Greater Geelong,2024,3 years,even,net,0,4763.0,2879.3,60.5,0
+22750,Greater Geelong,2024,3 years,even,gross,0,4763.0,3143.7,66.0,0
+22750,Greater Geelong,2024,3 years,catch-up,net,0,4946.5,2879.3,58.2,0
+22750,Greater Geelong,2024,3 years,catch-up,gross,0,4921.5,3143.7,63.9,0
+22750,Greater Geelong,2024,12 months,even,net,0,4763.0,3239.0,68.0,0
+22750,Greater Geelong,2024,12 months,even,gross,0,4763.0,3494.0,73.4,0
+22750,Greater Geelong,2024,12 months,catch-up,net,0,4946.5,3239.0,65.5,0
+22750,Greater Geelong,2024,12 months,catch-up,gross,0,4921.5,3494.0,71.0,0
+22830,Greater Shepparton,2023,since start,even,net,1,544.6,473.8,87.0,0
+22830,Greater Shepparton,2023,since start,even,gross,0,544.6,519.7,95.4,0
+22830,Greater Shepparton,2023,since start,catch-up,net,0,553.9,473.8,85.5,0
+22830,Greater Shepparton,2023,since start,catch-up,gross,0,547.9,519.7,94.8,0
+22830,Greater Shepparton,2023,3 years,even,net,0,544.6,485.3,89.1,0
+22830,Greater Shepparton,2023,3 years,even,gross,0,544.6,530.0,97.3,0
+22830,Greater Shepparton,2023,3 years,catch-up,net,0,553.9,485.3,87.6,0
+22830,Greater Shepparton,2023,3 years,catch-up,gross,0,547.9,530.0,96.7,0
+22830,Greater Shepparton,2023,12 months,even,net,0,544.6,661.0,121.4,1
+22830,Greater Shepparton,2023,12 months,even,gross,0,544.6,693.0,127.2,1
+22830,Greater Shepparton,2023,12 months,catch-up,net,0,553.9,661.0,119.3,1
+22830,Greater Shepparton,2023,12 months,catch-up,gross,0,547.9,693.0,126.5,1
+22830,Greater Shepparton,2024,since start,even,net,0,564.8,529.8,93.8,0
+22830,Greater Shepparton,2024,since start,even,gross,0,564.8,574.7,101.7,1
+22830,Greater Shepparton,2024,since start,catch-up,net,0,568.0,529.8,93.3,0
+22830,Greater Shepparton,2024,since start,catch-up,gross,0,563.9,574.7,101.9,1
+22830,Greater Shepparton,2024,3 years,even,net,0,564.8,485.3,85.9,0
+22830,Greater Shepparton,2024,3 years,even,gross,0,564.8,530.0,93.8,0
+22830,Greater Shepparton,2024,3 years,catch-up,net,0,568.0,485.3,85.4,0
+22830,Greater Shepparton,2024,3 years,catch-up,gross,0,563.9,530.0,94.0,0
+22830,Greater Shepparton,2024,12 months,even,net,0,564.8,661.0,117.0,1
+22830,Greater Shepparton,2024,12 months,even,gross,0,564.8,693.0,122.7,1
+22830,Greater Shepparton,2024,12 months,catch-up,net,0,568.0,661.0,116.4,1
+22830,Greater Shepparton,2024,12 months,catch-up,gross,0,563.9,693.0,122.9,1
+22910,Hepburn,2023,since start,even,net,1,112.5,114.8,102.0,1
+22910,Hepburn,2023,since start,even,gross,0,112.5,120.9,107.5,1
+22910,Hepburn,2023,since start,catch-up,net,0,112.2,114.8,102.3,1
+22910,Hepburn,2023,since start,catch-up,gross,0,111.4,120.9,108.6,1
+22910,Hepburn,2023,3 years,even,net,0,112.5,119.0,105.8,1
+22910,Hepburn,2023,3 years,even,gross,0,112.5,125.0,111.1,1
+22910,Hepburn,2023,3 years,catch-up,net,0,112.2,119.0,106.1,1
+22910,Hepburn,2023,3 years,catch-up,gross,0,111.4,125.0,112.2,1
+22910,Hepburn,2023,12 months,even,net,0,112.5,108.0,96.0,0
+22910,Hepburn,2023,12 months,even,gross,0,112.5,113.0,100.4,1
+22910,Hepburn,2023,12 months,catch-up,net,0,112.2,108.0,96.3,0
+22910,Hepburn,2023,12 months,catch-up,gross,0,111.4,113.0,101.4,1
+22910,Hepburn,2024,since start,even,net,0,116.7,124.9,107.0,1
+22910,Hepburn,2024,since start,even,gross,0,116.7,129.3,110.9,1
+22910,Hepburn,2024,since start,catch-up,net,0,115.9,124.9,107.7,1
+22910,Hepburn,2024,since start,catch-up,gross,0,115.5,129.3,112.0,1
+22910,Hepburn,2024,3 years,even,net,0,116.7,119.0,102.0,1
+22910,Hepburn,2024,3 years,even,gross,0,116.7,125.0,107.1,1
+22910,Hepburn,2024,3 years,catch-up,net,0,115.9,119.0,102.7,1
+22910,Hepburn,2024,3 years,catch-up,gross,0,115.5,125.0,108.2,1
+22910,Hepburn,2024,12 months,even,net,0,116.7,108.0,92.6,0
+22910,Hepburn,2024,12 months,even,gross,0,116.7,113.0,96.9,0
+22910,Hepburn,2024,12 months,catch-up,net,0,115.9,108.0,93.2,0
+22910,Hepburn,2024,12 months,catch-up,gross,0,115.5,113.0,97.8,0
+22980,Hindmarsh,2023,since start,even,net,1,8.9,9.2,103.4,1
+22980,Hindmarsh,2023,since start,even,gross,0,8.9,11.4,127.5,1
+22980,Hindmarsh,2023,since start,catch-up,net,0,8.9,9.2,103.8,1
+22980,Hindmarsh,2023,since start,catch-up,gross,0,8.6,11.4,132.3,1
+22980,Hindmarsh,2023,3 years,even,net,0,8.9,10.0,112.0,1
+22980,Hindmarsh,2023,3 years,even,gross,0,8.9,11.7,130.7,1
+22980,Hindmarsh,2023,3 years,catch-up,net,0,8.9,10.0,112.5,1
+22980,Hindmarsh,2023,3 years,catch-up,gross,0,8.6,11.7,135.6,1
+22980,Hindmarsh,2023,12 months,even,net,0,8.9,8.0,89.6,0
+22980,Hindmarsh,2023,12 months,even,gross,0,8.9,8.0,89.6,0
+22980,Hindmarsh,2023,12 months,catch-up,net,0,8.9,8.0,90.0,0
+22980,Hindmarsh,2023,12 months,catch-up,gross,0,8.6,8.0,93.0,0
+22980,Hindmarsh,2024,since start,even,net,0,9.3,11.1,120.0,1
+22980,Hindmarsh,2024,since start,even,gross,0,9.3,12.0,129.6,1
+22980,Hindmarsh,2024,since start,catch-up,net,0,9.1,11.1,122.2,1
+22980,Hindmarsh,2024,since start,catch-up,gross,0,9.0,12.0,133.2,1
+22980,Hindmarsh,2024,3 years,even,net,0,9.3,10.0,108.0,1
+22980,Hindmarsh,2024,3 years,even,gross,0,9.3,11.7,126.0,1
+22980,Hindmarsh,2024,3 years,catch-up,net,0,9.1,10.0,110.0,1
+22980,Hindmarsh,2024,3 years,catch-up,gross,0,9.0,11.7,129.5,1
+22980,Hindmarsh,2024,12 months,even,net,0,9.3,8.0,86.4,0
+22980,Hindmarsh,2024,12 months,even,gross,0,9.3,8.0,86.4,0
+22980,Hindmarsh,2024,12 months,catch-up,net,0,9.1,8.0,88.0,0
+22980,Hindmarsh,2024,12 months,catch-up,gross,0,9.0,8.0,88.8,0
+23110,Hobsons Bay,2023,since start,even,net,1,803.6,516.9,64.3,0
+23110,Hobsons Bay,2023,since start,even,gross,0,803.6,722.8,89.9,0
+23110,Hobsons Bay,2023,since start,catch-up,net,0,841.2,516.9,61.4,0
+23110,Hobsons Bay,2023,since start,catch-up,gross,0,814.2,722.8,88.8,0
+23110,Hobsons Bay,2023,3 years,even,net,0,803.6,525.7,65.4,0
+23110,Hobsons Bay,2023,3 years,even,gross,0,803.6,733.3,91.3,0
+23110,Hobsons Bay,2023,3 years,catch-up,net,0,841.2,525.7,62.5,0
+23110,Hobsons Bay,2023,3 years,catch-up,gross,0,814.2,733.3,90.1,0
+23110,Hobsons Bay,2023,12 months,even,net,0,803.6,830.0,103.3,1
+23110,Hobsons Bay,2023,12 months,even,gross,0,803.6,1048.0,130.4,1
+23110,Hobsons Bay,2023,12 months,catch-up,net,0,841.2,830.0,98.7,0
+23110,Hobsons Bay,2023,12 months,catch-up,gross,0,814.2,1048.0,128.7,1
+23110,Hobsons Bay,2024,since start,even,net,0,833.3,581.8,69.8,0
+23110,Hobsons Bay,2024,since start,even,gross,0,833.3,798.2,95.8,0
+23110,Hobsons Bay,2024,since start,catch-up,net,0,856.2,581.8,67.9,0
+23110,Hobsons Bay,2024,since start,catch-up,gross,0,836.5,798.2,95.4,0
+23110,Hobsons Bay,2024,3 years,even,net,0,833.3,525.7,63.1,0
+23110,Hobsons Bay,2024,3 years,even,gross,0,833.3,733.3,88.0,0
+23110,Hobsons Bay,2024,3 years,catch-up,net,0,856.2,525.7,61.4,0
+23110,Hobsons Bay,2024,3 years,catch-up,gross,0,836.5,733.3,87.7,0
+23110,Hobsons Bay,2024,12 months,even,net,0,833.3,830.0,99.6,0
+23110,Hobsons Bay,2024,12 months,even,gross,0,833.3,1048.0,125.8,1
+23110,Hobsons Bay,2024,12 months,catch-up,net,0,856.2,830.0,96.9,0
+23110,Hobsons Bay,2024,12 months,catch-up,gross,0,836.5,1048.0,125.3,1
+23190,Horsham,2023,since start,even,net,1,117.9,53.8,45.7,0
+23190,Horsham,2023,since start,even,gross,0,117.9,70.8,60.0,0
+23190,Horsham,2023,since start,catch-up,net,0,126.3,53.8,42.6,0
+23190,Horsham,2023,since start,catch-up,gross,0,124.0,70.8,57.1,0
+23190,Horsham,2023,3 years,even,net,0,117.9,54.3,46.1,0
+23190,Horsham,2023,3 years,even,gross,0,117.9,72.0,61.1,0
+23190,Horsham,2023,3 years,catch-up,net,0,126.3,54.3,43.0,0
+23190,Horsham,2023,3 years,catch-up,gross,0,124.0,72.0,58.0,0
+23190,Horsham,2023,12 months,even,net,0,117.9,75.0,63.6,0
+23190,Horsham,2023,12 months,even,gross,0,117.9,100.0,84.8,0
+23190,Horsham,2023,12 months,catch-up,net,0,126.3,75.0,59.4,0
+23190,Horsham,2023,12 months,catch-up,gross,0,124.0,100.0,80.6,0
+23190,Horsham,2024,since start,even,net,0,122.2,58.7,48.0,0
+23190,Horsham,2024,since start,even,gross,0,122.2,79.6,65.1,0
+23190,Horsham,2024,since start,catch-up,net,0,128.0,58.7,45.8,0
+23190,Horsham,2024,since start,catch-up,gross,0,126.1,79.6,63.1,0
+23190,Horsham,2024,3 years,even,net,0,122.2,54.3,44.5,0
+23190,Horsham,2024,3 years,even,gross,0,122.2,72.0,58.9,0
+23190,Horsham,2024,3 years,catch-up,net,0,128.0,54.3,42.4,0
+23190,Horsham,2024,3 years,catch-up,gross,0,126.1,72.0,57.1,0
+23190,Horsham,2024,12 months,even,net,0,122.2,75.0,61.4,0
+23190,Horsham,2024,12 months,even,gross,0,122.2,100.0,81.8,0
+23190,Horsham,2024,12 months,catch-up,net,0,128.0,75.0,58.6,0
+23190,Horsham,2024,12 months,catch-up,gross,0,126.1,100.0,79.3,0
+23270,Hume,2023,since start,even,net,1,2821.4,3275.4,116.1,1
+23270,Hume,2023,since start,even,gross,0,2821.4,3384.9,120.0,1
+23270,Hume,2023,since start,catch-up,net,0,2761.8,3275.4,118.6,1
+23270,Hume,2023,since start,catch-up,gross,0,2747.4,3384.9,123.2,1
+23270,Hume,2023,3 years,even,net,0,2821.4,3329.7,118.0,1
+23270,Hume,2023,3 years,even,gross,0,2821.4,3437.7,121.8,1
+23270,Hume,2023,3 years,catch-up,net,0,2761.8,3329.7,120.6,1
+23270,Hume,2023,3 years,catch-up,gross,0,2747.4,3437.7,125.1,1
+23270,Hume,2023,12 months,even,net,0,2821.4,3015.0,106.9,1
+23270,Hume,2023,12 months,even,gross,0,2821.4,3119.0,110.5,1
+23270,Hume,2023,12 months,catch-up,net,0,2761.8,3015.0,109.2,1
+23270,Hume,2023,12 months,catch-up,gross,0,2747.4,3119.0,113.5,1
+23270,Hume,2024,since start,even,net,0,2925.9,3432.9,117.3,1
+23270,Hume,2024,since start,even,gross,0,2925.9,3534.2,120.8,1
+23270,Hume,2024,since start,catch-up,net,0,2879.8,3432.9,119.2,1
+23270,Hume,2024,since start,catch-up,gross,0,2870.6,3534.2,123.1,1
+23270,Hume,2024,3 years,even,net,0,2925.9,3329.7,113.8,1
+23270,Hume,2024,3 years,even,gross,0,2925.9,3437.7,117.5,1
+23270,Hume,2024,3 years,catch-up,net,0,2879.8,3329.7,115.6,1
+23270,Hume,2024,3 years,catch-up,gross,0,2870.6,3437.7,119.8,1
+23270,Hume,2024,12 months,even,net,0,2925.9,3015.0,103.0,1
+23270,Hume,2024,12 months,even,gross,0,2925.9,3119.0,106.6,1
+23270,Hume,2024,12 months,catch-up,net,0,2879.8,3015.0,104.7,1
+23270,Hume,2024,12 months,catch-up,gross,0,2870.6,3119.0,108.7,1
+23350,Indigo,2023,since start,even,net,1,110.7,79.1,71.4,0
+23350,Indigo,2023,since start,even,gross,0,110.7,86.2,77.8,0
+23350,Indigo,2023,since start,catch-up,net,0,114.9,79.1,68.8,0
+23350,Indigo,2023,since start,catch-up,gross,0,113.9,86.2,75.6,0
+23350,Indigo,2023,3 years,even,net,0,110.7,83.7,75.6,0
+23350,Indigo,2023,3 years,even,gross,0,110.7,90.0,81.3,0
+23350,Indigo,2023,3 years,catch-up,net,0,114.9,83.7,72.8,0
+23350,Indigo,2023,3 years,catch-up,gross,0,113.9,90.0,79.0,0
+23350,Indigo,2023,12 months,even,net,0,110.7,116.0,104.8,1
+23350,Indigo,2023,12 months,even,gross,0,110.7,126.0,113.8,1
+23350,Indigo,2023,12 months,catch-up,net,0,114.9,116.0,101.0,1
+23350,Indigo,2023,12 months,catch-up,gross,0,113.9,126.0,110.6,1
+23350,Indigo,2024,since start,even,net,0,114.8,98.2,85.5,0
+23350,Indigo,2024,since start,even,gross,0,114.8,104.9,91.4,0
+23350,Indigo,2024,since start,catch-up,net,0,116.3,98.2,84.4,0
+23350,Indigo,2024,since start,catch-up,gross,0,115.7,104.9,90.6,0
+23350,Indigo,2024,3 years,even,net,0,114.8,83.7,72.9,0
+23350,Indigo,2024,3 years,even,gross,0,114.8,90.0,78.4,0
+23350,Indigo,2024,3 years,catch-up,net,0,116.3,83.7,71.9,0
+23350,Indigo,2024,3 years,catch-up,gross,0,115.7,90.0,77.8,0
+23350,Indigo,2024,12 months,even,net,0,114.8,116.0,101.0,1
+23350,Indigo,2024,12 months,even,gross,0,114.8,126.0,109.7,1
+23350,Indigo,2024,12 months,catch-up,net,0,116.3,116.0,99.7,0
+23350,Indigo,2024,12 months,catch-up,gross,0,115.7,126.0,108.9,1
+23430,Kingston,2023,since start,even,net,1,1839.3,381.5,20.7,0
+23430,Kingston,2023,since start,even,gross,0,1839.3,618.8,33.6,0
+23430,Kingston,2023,since start,catch-up,net,0,2030.7,381.5,18.8,0
+23430,Kingston,2023,since start,catch-up,gross,0,1999.6,618.8,30.9,0
+23430,Kingston,2023,3 years,even,net,0,1839.3,376.0,20.4,0
+23430,Kingston,2023,3 years,even,gross,0,1839.3,613.3,33.3,0
+23430,Kingston,2023,3 years,catch-up,net,0,2030.7,376.0,18.5,0
+23430,Kingston,2023,3 years,catch-up,gross,0,1999.6,613.3,30.7,0
+23430,Kingston,2023,12 months,even,net,0,1839.3,240.0,13.0,0
+23430,Kingston,2023,12 months,even,gross,0,1839.3,466.0,25.3,0
+23430,Kingston,2023,12 months,catch-up,net,0,2030.7,240.0,11.8,0
+23430,Kingston,2023,12 months,catch-up,gross,0,1999.6,466.0,23.3,0
+23430,Kingston,2024,since start,even,net,0,1907.4,308.9,16.2,0
+23430,Kingston,2024,since start,even,gross,0,1907.4,543.6,28.5,0
+23430,Kingston,2024,since start,catch-up,net,0,2052.7,308.9,15.0,0
+23430,Kingston,2024,since start,catch-up,gross,0,2031.4,543.6,26.8,0
+23430,Kingston,2024,3 years,even,net,0,1907.4,376.0,19.7,0
+23430,Kingston,2024,3 years,even,gross,0,1907.4,613.3,32.2,0
+23430,Kingston,2024,3 years,catch-up,net,0,2052.7,376.0,18.3,0
+23430,Kingston,2024,3 years,catch-up,gross,0,2031.4,613.3,30.2,0
+23430,Kingston,2024,12 months,even,net,0,1907.4,240.0,12.6,0
+23430,Kingston,2024,12 months,even,gross,0,1907.4,466.0,24.4,0
+23430,Kingston,2024,12 months,catch-up,net,0,2052.7,240.0,11.7,0
+23430,Kingston,2024,12 months,catch-up,gross,0,2031.4,466.0,22.9,0
+23670,Knox,2023,since start,even,net,1,1535.7,488.3,31.8,0
+23670,Knox,2023,since start,even,gross,0,1535.7,689.2,44.9,0
+23670,Knox,2023,since start,catch-up,net,0,1673.3,488.3,29.2,0
+23670,Knox,2023,since start,catch-up,gross,0,1646.9,689.2,41.9,0
+23670,Knox,2023,3 years,even,net,0,1535.7,493.0,32.1,0
+23670,Knox,2023,3 years,even,gross,0,1535.7,701.7,45.7,0
+23670,Knox,2023,3 years,catch-up,net,0,1673.3,493.0,29.5,0
+23670,Knox,2023,3 years,catch-up,gross,0,1646.9,701.7,42.6,0
+23670,Knox,2023,12 months,even,net,0,1535.7,359.0,23.4,0
+23670,Knox,2023,12 months,even,gross,0,1535.7,584.0,38.0,0
+23670,Knox,2023,12 months,catch-up,net,0,1673.3,359.0,21.5,0
+23670,Knox,2023,12 months,catch-up,gross,0,1646.9,584.0,35.5,0
+23670,Knox,2024,since start,even,net,0,1592.6,418.7,26.3,0
+23670,Knox,2024,since start,even,gross,0,1592.6,635.6,39.9,0
+23670,Knox,2024,since start,catch-up,net,0,1699.3,418.7,24.6,0
+23670,Knox,2024,since start,catch-up,gross,0,1679.6,635.6,37.8,0
+23670,Knox,2024,3 years,even,net,0,1592.6,493.0,31.0,0
+23670,Knox,2024,3 years,even,gross,0,1592.6,701.7,44.1,0
+23670,Knox,2024,3 years,catch-up,net,0,1699.3,493.0,29.0,0
+23670,Knox,2024,3 years,catch-up,gross,0,1679.6,701.7,41.8,0
+23670,Knox,2024,12 months,even,net,0,1592.6,359.0,22.5,0
+23670,Knox,2024,12 months,even,gross,0,1592.6,584.0,36.7,0
+23670,Knox,2024,12 months,catch-up,net,0,1699.3,359.0,21.1,0
+23670,Knox,2024,12 months,catch-up,gross,0,1679.6,584.0,34.8,0
+23810,Latrobe,2023,since start,even,net,1,464.3,355.1,76.5,0
+23810,Latrobe,2023,since start,even,gross,0,464.3,397.5,85.6,0
+23810,Latrobe,2023,since start,catch-up,net,0,478.6,355.1,74.2,0
+23810,Latrobe,2023,since start,catch-up,gross,0,473.1,397.5,84.0,0
+23810,Latrobe,2023,3 years,even,net,0,464.3,366.3,78.9,0
+23810,Latrobe,2023,3 years,even,gross,0,464.3,409.0,88.1,0
+23810,Latrobe,2023,3 years,catch-up,net,0,478.6,366.3,76.5,0
+23810,Latrobe,2023,3 years,catch-up,gross,0,473.1,409.0,86.5,0
+23810,Latrobe,2023,12 months,even,net,0,464.3,484.0,104.2,1
+23810,Latrobe,2023,12 months,even,gross,0,464.3,546.0,117.6,1
+23810,Latrobe,2023,12 months,catch-up,net,0,478.6,484.0,101.1,1
+23810,Latrobe,2023,12 months,catch-up,gross,0,473.1,546.0,115.4,1
+23810,Latrobe,2024,since start,even,net,0,481.5,385.3,80.0,0
+23810,Latrobe,2024,since start,even,gross,0,481.5,433.3,90.0,0
+23810,Latrobe,2024,since start,catch-up,net,0,490.2,385.3,78.6,0
+23810,Latrobe,2024,since start,catch-up,gross,0,485.9,433.3,89.2,0
+23810,Latrobe,2024,3 years,even,net,0,481.5,366.3,76.1,0
+23810,Latrobe,2024,3 years,even,gross,0,481.5,409.0,84.9,0
+23810,Latrobe,2024,3 years,catch-up,net,0,490.2,366.3,74.7,0
+23810,Latrobe,2024,3 years,catch-up,gross,0,485.9,409.0,84.2,0
+23810,Latrobe,2024,12 months,even,net,0,481.5,484.0,100.5,1
+23810,Latrobe,2024,12 months,even,gross,0,481.5,546.0,113.4,1
+23810,Latrobe,2024,12 months,catch-up,net,0,490.2,484.0,98.7,0
+23810,Latrobe,2024,12 months,catch-up,gross,0,485.9,546.0,112.4,1
+23940,Loddon,2023,since start,even,net,1,19.6,20.0,101.8,1
+23940,Loddon,2023,since start,even,gross,0,19.6,24.0,122.2,1
+23940,Loddon,2023,since start,catch-up,net,0,19.6,20.0,102.1,1
+23940,Loddon,2023,since start,catch-up,gross,0,19.1,24.0,125.8,1
+23940,Loddon,2023,3 years,even,net,0,19.6,22.0,112.0,1
+23940,Loddon,2023,3 years,even,gross,0,19.6,25.7,130.7,1
+23940,Loddon,2023,3 years,catch-up,net,0,19.6,22.0,112.3,1
+23940,Loddon,2023,3 years,catch-up,gross,0,19.1,25.7,134.6,1
+23940,Loddon,2023,12 months,even,net,0,19.6,24.0,122.2,1
+23940,Loddon,2023,12 months,even,gross,0,19.6,26.0,132.4,1
+23940,Loddon,2023,12 months,catch-up,net,0,19.6,24.0,122.5,1
+23940,Loddon,2023,12 months,catch-up,gross,0,19.1,26.0,136.3,1
+23940,Loddon,2024,since start,even,net,0,20.4,21.8,106.9,1
+23940,Loddon,2024,since start,even,gross,0,20.4,26.2,128.7,1
+23940,Loddon,2024,since start,catch-up,net,0,20.2,21.8,107.6,1
+23940,Loddon,2024,since start,catch-up,gross,0,19.8,26.2,132.2,1
+23940,Loddon,2024,3 years,even,net,0,20.4,22.0,108.0,1
+23940,Loddon,2024,3 years,even,gross,0,20.4,25.7,126.0,1
+23940,Loddon,2024,3 years,catch-up,net,0,20.2,22.0,108.7,1
+23940,Loddon,2024,3 years,catch-up,gross,0,19.8,25.7,129.4,1
+23940,Loddon,2024,12 months,even,net,0,20.4,24.0,117.8,1
+23940,Loddon,2024,12 months,even,gross,0,20.4,26.0,127.6,1
+23940,Loddon,2024,12 months,catch-up,net,0,20.2,24.0,118.6,1
+23940,Loddon,2024,12 months,catch-up,gross,0,19.8,26.0,131.1,1
+24130,Macedon Ranges,2023,since start,even,net,1,471.4,293.2,62.2,0
+24130,Macedon Ranges,2023,since start,even,gross,0,471.4,321.2,68.1,0
+24130,Macedon Ranges,2023,since start,catch-up,net,0,494.8,293.2,59.3,0
+24130,Macedon Ranges,2023,since start,catch-up,gross,0,491.2,321.2,65.4,0
+24130,Macedon Ranges,2023,3 years,even,net,0,471.4,290.0,61.5,0
+24130,Macedon Ranges,2023,3 years,even,gross,0,471.4,318.7,67.6,0
+24130,Macedon Ranges,2023,3 years,catch-up,net,0,494.8,290.0,58.6,0
+24130,Macedon Ranges,2023,3 years,catch-up,gross,0,491.2,318.7,64.9,0
+24130,Macedon Ranges,2023,12 months,even,net,0,471.4,311.0,66.0,0
+24130,Macedon Ranges,2023,12 months,even,gross,0,471.4,346.0,73.4,0
+24130,Macedon Ranges,2023,12 months,catch-up,net,0,494.8,311.0,62.9,0
+24130,Macedon Ranges,2023,12 months,catch-up,gross,0,491.2,346.0,70.4,0
+24130,Macedon Ranges,2024,since start,even,net,0,488.9,281.8,57.6,0
+24130,Macedon Ranges,2024,since start,even,gross,0,488.9,309.8,63.4,0
+24130,Macedon Ranges,2024,since start,catch-up,net,0,507.7,281.8,55.5,0
+24130,Macedon Ranges,2024,since start,catch-up,gross,0,505.2,309.8,61.3,0
+24130,Macedon Ranges,2024,3 years,even,net,0,488.9,290.0,59.3,0
+24130,Macedon Ranges,2024,3 years,even,gross,0,488.9,318.7,65.2,0
+24130,Macedon Ranges,2024,3 years,catch-up,net,0,507.7,290.0,57.1,0
+24130,Macedon Ranges,2024,3 years,catch-up,gross,0,505.2,318.7,63.1,0
+24130,Macedon Ranges,2024,12 months,even,net,0,488.9,311.0,63.6,0
+24130,Macedon Ranges,2024,12 months,even,gross,0,488.9,346.0,70.8,0
+24130,Macedon Ranges,2024,12 months,catch-up,net,0,507.7,311.0,61.3,0
+24130,Macedon Ranges,2024,12 months,catch-up,gross,0,505.2,346.0,68.5,0
+24210,Manningham,2023,since start,even,net,1,1017.9,289.5,28.4,0
+24210,Manningham,2023,since start,even,gross,0,1017.9,541.5,53.2,0
+24210,Manningham,2023,since start,catch-up,net,0,1113.5,289.5,26.0,0
+24210,Manningham,2023,since start,catch-up,gross,0,1080.4,541.5,50.1,0
+24210,Manningham,2023,3 years,even,net,0,1017.9,277.3,27.2,0
+24210,Manningham,2023,3 years,even,gross,0,1017.9,531.7,52.2,0
+24210,Manningham,2023,3 years,catch-up,net,0,1113.5,277.3,24.9,0
+24210,Manningham,2023,3 years,catch-up,gross,0,1080.4,531.7,49.2,0
+24210,Manningham,2023,12 months,even,net,0,1017.9,256.0,25.2,0
+24210,Manningham,2023,12 months,even,gross,0,1017.9,508.0,49.9,0
+24210,Manningham,2023,12 months,catch-up,net,0,1113.5,256.0,23.0,0
+24210,Manningham,2023,12 months,catch-up,gross,0,1080.4,508.0,47.0,0
+24210,Manningham,2024,since start,even,net,0,1055.6,236.0,22.4,0
+24210,Manningham,2024,since start,even,gross,0,1055.6,486.7,46.1,0
+24210,Manningham,2024,since start,catch-up,net,0,1130.1,236.0,20.9,0
+24210,Manningham,2024,since start,catch-up,gross,0,1107.3,486.7,44.0,0
+24210,Manningham,2024,3 years,even,net,0,1055.6,277.3,26.3,0
+24210,Manningham,2024,3 years,even,gross,0,1055.6,531.7,50.4,0
+24210,Manningham,2024,3 years,catch-up,net,0,1130.1,277.3,24.5,0
+24210,Manningham,2024,3 years,catch-up,gross,0,1107.3,531.7,48.0,0
+24210,Manningham,2024,12 months,even,net,0,1055.6,256.0,24.3,0
+24210,Manningham,2024,12 months,even,gross,0,1055.6,508.0,48.1,0
+24210,Manningham,2024,12 months,catch-up,net,0,1130.1,256.0,22.7,0
+24210,Manningham,2024,12 months,catch-up,gross,0,1107.3,508.0,45.9,0
+24250,Mansfield,2023,since start,even,net,1,139.3,75.7,54.3,0
+24250,Mansfield,2023,since start,even,gross,0,139.3,81.8,58.8,0
+24250,Mansfield,2023,since start,catch-up,net,0,147.6,75.7,51.3,0
+24250,Mansfield,2023,since start,catch-up,gross,0,146.8,81.8,55.7,0
+24250,Mansfield,2023,3 years,even,net,0,139.3,76.3,54.8,0
+24250,Mansfield,2023,3 years,even,gross,0,139.3,82.7,59.4,0
+24250,Mansfield,2023,3 years,catch-up,net,0,147.6,76.3,51.7,0
+24250,Mansfield,2023,3 years,catch-up,gross,0,146.8,82.7,56.3,0
+24250,Mansfield,2023,12 months,even,net,0,139.3,78.0,56.0,0
+24250,Mansfield,2023,12 months,even,gross,0,139.3,83.0,59.6,0
+24250,Mansfield,2023,12 months,catch-up,net,0,147.6,78.0,52.8,0
+24250,Mansfield,2023,12 months,catch-up,gross,0,146.8,83.0,56.5,0
+24250,Mansfield,2024,since start,even,net,0,144.4,75.1,52.0,0
+24250,Mansfield,2024,since start,even,gross,0,144.4,82.2,56.9,0
+24250,Mansfield,2024,since start,catch-up,net,0,150.7,75.1,49.8,0
+24250,Mansfield,2024,since start,catch-up,gross,0,150.1,82.2,54.8,0
+24250,Mansfield,2024,3 years,even,net,0,144.4,76.3,52.8,0
+24250,Mansfield,2024,3 years,even,gross,0,144.4,82.7,57.2,0
+24250,Mansfield,2024,3 years,catch-up,net,0,150.7,76.3,50.6,0
+24250,Mansfield,2024,3 years,catch-up,gross,0,150.1,82.7,55.1,0
+24250,Mansfield,2024,12 months,even,net,0,144.4,78.0,54.0,0
+24250,Mansfield,2024,12 months,even,gross,0,144.4,83.0,57.5,0
+24250,Mansfield,2024,12 months,catch-up,net,0,150.7,78.0,51.7,0
+24250,Mansfield,2024,12 months,catch-up,gross,0,150.1,83.0,55.3,0
+24330,Maribyrnong,2023,since start,even,net,1,1714.3,804.0,46.9,0
+24330,Maribyrnong,2023,since start,even,gross,0,1714.3,936.6,54.6,0
+24330,Maribyrnong,2023,since start,catch-up,net,0,1833.8,804.0,43.8,0
+24330,Maribyrnong,2023,since start,catch-up,gross,0,1816.4,936.6,51.6,0
+24330,Maribyrnong,2023,3 years,even,net,0,1714.3,688.3,40.2,0
+24330,Maribyrnong,2023,3 years,even,gross,0,1714.3,823.0,48.0,0
+24330,Maribyrnong,2023,3 years,catch-up,net,0,1833.8,688.3,37.5,0
+24330,Maribyrnong,2023,3 years,catch-up,gross,0,1816.4,823.0,45.3,0
+24330,Maribyrnong,2023,12 months,even,net,0,1714.3,519.0,30.3,0
+24330,Maribyrnong,2023,12 months,even,gross,0,1714.3,651.0,38.0,0
+24330,Maribyrnong,2023,12 months,catch-up,net,0,1833.8,519.0,28.3,0
+24330,Maribyrnong,2023,12 months,catch-up,gross,0,1816.4,651.0,35.8,0
+24330,Maribyrnong,2024,since start,even,net,0,1777.8,874.7,49.2,0
+24330,Maribyrnong,2024,since start,even,gross,0,1777.8,1006.7,56.6,0
+24330,Maribyrnong,2024,since start,catch-up,net,0,1859.9,874.7,47.0,0
+24330,Maribyrnong,2024,since start,catch-up,gross,0,1847.9,1006.7,54.5,0
+24330,Maribyrnong,2024,3 years,even,net,0,1777.8,688.3,38.7,0
+24330,Maribyrnong,2024,3 years,even,gross,0,1777.8,823.0,46.3,0
+24330,Maribyrnong,2024,3 years,catch-up,net,0,1859.9,688.3,37.0,0
+24330,Maribyrnong,2024,3 years,catch-up,gross,0,1847.9,823.0,44.5,0
+24330,Maribyrnong,2024,12 months,even,net,0,1777.8,519.0,29.2,0
+24330,Maribyrnong,2024,12 months,even,gross,0,1777.8,651.0,36.6,0
+24330,Maribyrnong,2024,12 months,catch-up,net,0,1859.9,519.0,27.9,0
+24330,Maribyrnong,2024,12 months,catch-up,gross,0,1847.9,651.0,35.2,0
+24410,Maroondah,2023,since start,even,net,1,1410.7,251.1,17.8,0
+24410,Maroondah,2023,since start,even,gross,0,1410.7,381.2,27.0,0
+24410,Maroondah,2023,since start,catch-up,net,0,1563.0,251.1,16.1,0
+24410,Maroondah,2023,since start,catch-up,gross,0,1545.9,381.2,24.7,0
+24410,Maroondah,2023,3 years,even,net,0,1410.7,252.0,17.9,0
+24410,Maroondah,2023,3 years,even,gross,0,1410.7,386.3,27.4,0
+24410,Maroondah,2023,3 years,catch-up,net,0,1563.0,252.0,16.1,0
+24410,Maroondah,2023,3 years,catch-up,gross,0,1545.9,386.3,25.0,0
+24410,Maroondah,2023,12 months,even,net,0,1410.7,171.0,12.1,0
+24410,Maroondah,2023,12 months,even,gross,0,1410.7,322.0,22.8,0
+24410,Maroondah,2023,12 months,catch-up,net,0,1563.0,171.0,10.9,0
+24410,Maroondah,2023,12 months,catch-up,gross,0,1545.9,322.0,20.8,0
+24410,Maroondah,2024,since start,even,net,0,1463.0,259.1,17.7,0
+24410,Maroondah,2024,since start,even,gross,0,1463.0,394.2,26.9,0
+24410,Maroondah,2024,since start,catch-up,net,0,1572.4,259.1,16.5,0
+24410,Maroondah,2024,since start,catch-up,gross,0,1560.1,394.2,25.3,0
+24410,Maroondah,2024,3 years,even,net,0,1463.0,252.0,17.2,0
+24410,Maroondah,2024,3 years,even,gross,0,1463.0,386.3,26.4,0
+24410,Maroondah,2024,3 years,catch-up,net,0,1572.4,252.0,16.0,0
+24410,Maroondah,2024,3 years,catch-up,gross,0,1560.1,386.3,24.8,0
+24410,Maroondah,2024,12 months,even,net,0,1463.0,171.0,11.7,0
+24410,Maroondah,2024,12 months,even,gross,0,1463.0,322.0,22.0,0
+24410,Maroondah,2024,12 months,catch-up,net,0,1572.4,171.0,10.9,0
+24410,Maroondah,2024,12 months,catch-up,gross,0,1560.1,322.0,20.6,0
+24600,Melbourne,2023,since start,even,net,1,4267.9,3128.3,73.3,0
+24600,Melbourne,2023,since start,even,gross,0,4267.9,3252.6,76.2,0
+24600,Melbourne,2023,since start,catch-up,net,0,4417.5,3128.3,70.8,0
+24600,Melbourne,2023,since start,catch-up,gross,0,4401.2,3252.6,73.9,0
+24600,Melbourne,2023,3 years,even,net,0,4267.9,3019.3,70.7,0
+24600,Melbourne,2023,3 years,even,gross,0,4267.9,3153.7,73.9,0
+24600,Melbourne,2023,3 years,catch-up,net,0,4417.5,3019.3,68.3,0
+24600,Melbourne,2023,3 years,catch-up,gross,0,4401.2,3153.7,71.7,0
+24600,Melbourne,2023,12 months,even,net,0,4267.9,4089.0,95.8,0
+24600,Melbourne,2023,12 months,even,gross,0,4267.9,4118.0,96.5,0
+24600,Melbourne,2023,12 months,catch-up,net,0,4417.5,4089.0,92.6,0
+24600,Melbourne,2023,12 months,catch-up,gross,0,4401.2,4118.0,93.6,0
+24600,Melbourne,2024,since start,even,net,0,4425.9,3847.1,86.9,0
+24600,Melbourne,2024,since start,even,gross,0,4425.9,4025.3,90.9,0
+24600,Melbourne,2024,since start,catch-up,net,0,4478.5,3847.1,85.9,0
+24600,Melbourne,2024,since start,catch-up,gross,0,4462.3,4025.3,90.2,0
+24600,Melbourne,2024,3 years,even,net,0,4425.9,3019.3,68.2,0
+24600,Melbourne,2024,3 years,even,gross,0,4425.9,3153.7,71.3,0
+24600,Melbourne,2024,3 years,catch-up,net,0,4478.5,3019.3,67.4,0
+24600,Melbourne,2024,3 years,catch-up,gross,0,4462.3,3153.7,70.7,0
+24600,Melbourne,2024,12 months,even,net,0,4425.9,4089.0,92.4,0
+24600,Melbourne,2024,12 months,even,gross,0,4425.9,4118.0,93.0,0
+24600,Melbourne,2024,12 months,catch-up,net,0,4478.5,4089.0,91.3,0
+24600,Melbourne,2024,12 months,catch-up,gross,0,4462.3,4118.0,92.3,0
+24650,Melton,2023,since start,even,net,1,3892.9,4514.2,116.0,1
+24650,Melton,2023,since start,even,gross,0,3892.9,4556.3,117.0,1
+24650,Melton,2023,since start,catch-up,net,0,3811.3,4514.2,118.4,1
+24650,Melton,2023,since start,catch-up,gross,0,3805.7,4556.3,119.7,1
+24650,Melton,2023,3 years,even,net,0,3892.9,4461.7,114.6,1
+24650,Melton,2023,3 years,even,gross,0,3892.9,4505.3,115.7,1
+24650,Melton,2023,3 years,catch-up,net,0,3811.3,4461.7,117.1,1
+24650,Melton,2023,3 years,catch-up,gross,0,3805.7,4505.3,118.4,1
+24650,Melton,2023,12 months,even,net,0,3892.9,4578.0,117.6,1
+24650,Melton,2023,12 months,even,gross,0,3892.9,4629.0,118.9,1
+24650,Melton,2023,12 months,catch-up,net,0,3811.3,4578.0,120.1,1
+24650,Melton,2023,12 months,catch-up,gross,0,3805.7,4629.0,121.6,1
+24650,Melton,2024,since start,even,net,0,4037.0,4554.2,112.8,1
+24650,Melton,2024,since start,even,gross,0,4037.0,4602.7,114.0,1
+24650,Melton,2024,since start,catch-up,net,0,3990.0,4554.2,114.1,1
+24650,Melton,2024,since start,catch-up,gross,0,3985.6,4602.7,115.5,1
+24650,Melton,2024,3 years,even,net,0,4037.0,4461.7,110.5,1
+24650,Melton,2024,3 years,even,gross,0,4037.0,4505.3,111.6,1
+24650,Melton,2024,3 years,catch-up,net,0,3990.0,4461.7,111.8,1
+24650,Melton,2024,3 years,catch-up,gross,0,3985.6,4505.3,113.0,1
+24650,Melton,2024,12 months,even,net,0,4037.0,4578.0,113.4,1
+24650,Melton,2024,12 months,even,gross,0,4037.0,4629.0,114.7,1
+24650,Melton,2024,12 months,catch-up,net,0,3990.0,4578.0,114.7,1
+24650,Melton,2024,12 months,catch-up,gross,0,3985.6,4629.0,116.1,1
+24700,Merri-bek,2023,since start,even,net,1,2464.3,935.1,37.9,0
+24700,Merri-bek,2023,since start,even,gross,0,2464.3,1277.5,51.8,0
+24700,Merri-bek,2023,since start,catch-up,net,0,2665.1,935.1,35.1,0
+24700,Merri-bek,2023,since start,catch-up,gross,0,2620.1,1277.5,48.8,0
+24700,Merri-bek,2023,3 years,even,net,0,2464.3,974.3,39.5,0
+24700,Merri-bek,2023,3 years,even,gross,0,2464.3,1326.3,53.8,0
+24700,Merri-bek,2023,3 years,catch-up,net,0,2665.1,974.3,36.6,0
+24700,Merri-bek,2023,3 years,catch-up,gross,0,2620.1,1326.3,50.6,0
+24700,Merri-bek,2023,12 months,even,net,0,2464.3,1001.0,40.6,0
+24700,Merri-bek,2023,12 months,even,gross,0,2464.3,1415.0,57.4,0
+24700,Merri-bek,2023,12 months,catch-up,net,0,2665.1,1001.0,37.6,0
+24700,Merri-bek,2023,12 months,catch-up,gross,0,2620.1,1415.0,54.0,0
+24700,Merri-bek,2024,since start,even,net,0,2555.6,1069.8,41.9,0
+24700,Merri-bek,2024,since start,even,gross,0,2555.6,1445.8,56.6,0
+24700,Merri-bek,2024,since start,catch-up,net,0,2690.6,1069.8,39.8,0
+24700,Merri-bek,2024,since start,catch-up,gross,0,2656.4,1445.8,54.4,0
+24700,Merri-bek,2024,3 years,even,net,0,2555.6,974.3,38.1,0
+24700,Merri-bek,2024,3 years,even,gross,0,2555.6,1326.3,51.9,0
+24700,Merri-bek,2024,3 years,catch-up,net,0,2690.6,974.3,36.2,0
+24700,Merri-bek,2024,3 years,catch-up,gross,0,2656.4,1326.3,49.9,0
+24700,Merri-bek,2024,12 months,even,net,0,2555.6,1001.0,39.2,0
+24700,Merri-bek,2024,12 months,even,gross,0,2555.6,1415.0,55.4,0
+24700,Merri-bek,2024,12 months,catch-up,net,0,2690.6,1001.0,37.2,0
+24700,Merri-bek,2024,12 months,catch-up,gross,0,2656.4,1415.0,53.3,0
+24780,Mildura,2023,since start,even,net,1,303.6,290.5,95.7,0
+24780,Mildura,2023,since start,even,gross,0,303.6,324.9,107.0,1
+24780,Mildura,2023,since start,catch-up,net,0,305.3,290.5,95.1,0
+24780,Mildura,2023,since start,catch-up,gross,0,300.8,324.9,108.0,1
+24780,Mildura,2023,3 years,even,net,0,303.6,299.0,98.5,0
+24780,Mildura,2023,3 years,even,gross,0,303.6,330.0,108.7,1
+24780,Mildura,2023,3 years,catch-up,net,0,305.3,299.0,97.9,0
+24780,Mildura,2023,3 years,catch-up,gross,0,300.8,330.0,109.7,1
+24780,Mildura,2023,12 months,even,net,0,303.6,389.0,128.1,1
+24780,Mildura,2023,12 months,even,gross,0,303.6,418.0,137.7,1
+24780,Mildura,2023,12 months,catch-up,net,0,305.3,389.0,127.4,1
+24780,Mildura,2023,12 months,catch-up,gross,0,300.8,418.0,139.0,1
+24780,Mildura,2024,since start,even,net,0,314.8,330.2,104.9,1
+24780,Mildura,2024,since start,even,gross,0,314.8,358.2,113.8,1
+24780,Mildura,2024,since start,catch-up,net,0,313.4,330.2,105.4,1
+24780,Mildura,2024,since start,catch-up,gross,0,310.9,358.2,115.2,1
+24780,Mildura,2024,3 years,even,net,0,314.8,299.0,95.0,0
+24780,Mildura,2024,3 years,even,gross,0,314.8,330.0,104.8,1
+24780,Mildura,2024,3 years,catch-up,net,0,313.4,299.0,95.4,0
+24780,Mildura,2024,3 years,catch-up,gross,0,310.9,330.0,106.2,1
+24780,Mildura,2024,12 months,even,net,0,314.8,389.0,123.6,1
+24780,Mildura,2024,12 months,even,gross,0,314.8,418.0,132.8,1
+24780,Mildura,2024,12 months,catch-up,net,0,313.4,389.0,124.1,1
+24780,Mildura,2024,12 months,catch-up,gross,0,310.9,418.0,134.5,1
+24850,Mitchell,2023,since start,even,net,1,2357.1,992.9,42.1,0
+24850,Mitchell,2023,since start,even,gross,0,2357.1,1017.8,43.2,0
+24850,Mitchell,2023,since start,catch-up,net,0,2536.3,992.9,39.1,0
+24850,Mitchell,2023,since start,catch-up,gross,0,2533.0,1017.8,40.2,0
+24850,Mitchell,2023,3 years,even,net,0,2357.1,994.7,42.2,0
+24850,Mitchell,2023,3 years,even,gross,0,2357.1,1020.0,43.3,0
+24850,Mitchell,2023,3 years,catch-up,net,0,2536.3,994.7,39.2,0
+24850,Mitchell,2023,3 years,catch-up,gross,0,2533.0,1020.0,40.3,0
+24850,Mitchell,2023,12 months,even,net,0,2357.1,1114.0,47.3,0
+24850,Mitchell,2023,12 months,even,gross,0,2357.1,1139.0,48.3,0
+24850,Mitchell,2023,12 months,catch-up,net,0,2536.3,1114.0,43.9,0
+24850,Mitchell,2023,12 months,catch-up,gross,0,2533.0,1139.0,45.0,0
+24850,Mitchell,2024,since start,even,net,0,2444.4,993.8,40.7,0
+24850,Mitchell,2024,since start,even,gross,0,2444.4,1021.8,41.8,0
+24850,Mitchell,2024,since start,catch-up,net,0,2576.3,993.8,38.6,0
+24850,Mitchell,2024,since start,catch-up,gross,0,2573.8,1021.8,39.7,0
+24850,Mitchell,2024,3 years,even,net,0,2444.4,994.7,40.7,0
+24850,Mitchell,2024,3 years,even,gross,0,2444.4,1020.0,41.7,0
+24850,Mitchell,2024,3 years,catch-up,net,0,2576.3,994.7,38.6,0
+24850,Mitchell,2024,3 years,catch-up,gross,0,2573.8,1020.0,39.6,0
+24850,Mitchell,2024,12 months,even,net,0,2444.4,1114.0,45.6,0
+24850,Mitchell,2024,12 months,even,gross,0,2444.4,1139.0,46.6,0
+24850,Mitchell,2024,12 months,catch-up,net,0,2576.3,1114.0,43.2,0
+24850,Mitchell,2024,12 months,catch-up,gross,0,2573.8,1139.0,44.3,0
+24900,Moira,2023,since start,even,net,1,160.7,297.8,185.3,1
+24900,Moira,2023,since start,even,gross,0,160.7,319.1,198.5,1
+24900,Moira,2023,since start,catch-up,net,0,142.7,297.8,208.7,1
+24900,Moira,2023,since start,catch-up,gross,0,139.9,319.1,228.0,1
+24900,Moira,2023,3 years,even,net,0,160.7,304.3,189.4,1
+24900,Moira,2023,3 years,even,gross,0,160.7,326.3,203.1,1
+24900,Moira,2023,3 years,catch-up,net,0,142.7,304.3,213.3,1
+24900,Moira,2023,3 years,catch-up,gross,0,139.9,326.3,233.2,1
+24900,Moira,2023,12 months,even,net,0,160.7,302.0,187.9,1
+24900,Moira,2023,12 months,even,gross,0,160.7,323.0,201.0,1
+24900,Moira,2023,12 months,catch-up,net,0,142.7,302.0,211.6,1
+24900,Moira,2023,12 months,catch-up,gross,0,139.9,323.0,230.8,1
+24900,Moira,2024,since start,even,net,0,166.7,304.4,182.7,1
+24900,Moira,2024,since start,even,gross,0,166.7,327.6,196.5,1
+24900,Moira,2024,since start,catch-up,net,0,154.1,304.4,197.5,1
+24900,Moira,2024,since start,catch-up,gross,0,152.0,327.6,215.4,1
+24900,Moira,2024,3 years,even,net,0,166.7,304.3,182.6,1
+24900,Moira,2024,3 years,even,gross,0,166.7,326.3,195.8,1
+24900,Moira,2024,3 years,catch-up,net,0,154.1,304.3,197.4,1
+24900,Moira,2024,3 years,catch-up,gross,0,152.0,326.3,214.6,1
+24900,Moira,2024,12 months,even,net,0,166.7,302.0,181.2,1
+24900,Moira,2024,12 months,even,gross,0,166.7,323.0,193.8,1
+24900,Moira,2024,12 months,catch-up,net,0,154.1,302.0,195.9,1
+24900,Moira,2024,12 months,catch-up,gross,0,152.0,323.0,212.4,1
+24970,Monash,2023,since start,even,net,1,2482.1,456.3,18.4,0
+24970,Monash,2023,since start,even,gross,0,2482.1,1096.6,44.2,0
+24970,Monash,2023,since start,catch-up,net,0,2748.2,456.3,16.6,0
+24970,Monash,2023,since start,catch-up,gross,0,2664.1,1096.6,41.2,0
+24970,Monash,2023,3 years,even,net,0,2482.1,432.7,17.4,0
+24970,Monash,2023,3 years,even,gross,0,2482.1,1088.7,43.9,0
+24970,Monash,2023,3 years,catch-up,net,0,2748.2,432.7,15.7,0
+24970,Monash,2023,3 years,catch-up,gross,0,2664.1,1088.7,40.9,0
+24970,Monash,2023,12 months,even,net,0,2482.1,571.0,23.0,0
+24970,Monash,2023,12 months,even,gross,0,2482.1,1233.0,49.7,0
+24970,Monash,2023,12 months,catch-up,net,0,2748.2,571.0,20.8,0
+24970,Monash,2023,12 months,catch-up,gross,0,2664.1,1233.0,46.3,0
+24970,Monash,2024,since start,even,net,0,2574.1,411.1,16.0,0
+24970,Monash,2024,since start,even,gross,0,2574.1,1080.9,42.0,0
+24970,Monash,2024,since start,catch-up,net,0,2770.7,411.1,14.8,0
+24970,Monash,2024,since start,catch-up,gross,0,2709.8,1080.9,39.9,0
+24970,Monash,2024,3 years,even,net,0,2574.1,432.7,16.8,0
+24970,Monash,2024,3 years,even,gross,0,2574.1,1088.7,42.3,0
+24970,Monash,2024,3 years,catch-up,net,0,2770.7,432.7,15.6,0
+24970,Monash,2024,3 years,catch-up,gross,0,2709.8,1088.7,40.2,0
+24970,Monash,2024,12 months,even,net,0,2574.1,571.0,22.2,0
+24970,Monash,2024,12 months,even,gross,0,2574.1,1233.0,47.9,0
+24970,Monash,2024,12 months,catch-up,net,0,2770.7,571.0,20.6,0
+24970,Monash,2024,12 months,catch-up,gross,0,2709.8,1233.0,45.5,0
+25060,Moonee Valley,2023,since start,even,net,1,1696.4,335.1,19.8,0
+25060,Moonee Valley,2023,since start,even,gross,0,1696.4,765.8,45.1,0
+25060,Moonee Valley,2023,since start,catch-up,net,0,1875.2,335.1,17.9,0
+25060,Moonee Valley,2023,since start,catch-up,gross,0,1818.6,765.8,42.1,0
+25060,Moonee Valley,2023,3 years,even,net,0,1696.4,232.0,13.7,0
+25060,Moonee Valley,2023,3 years,even,gross,0,1696.4,679.0,40.0,0
+25060,Moonee Valley,2023,3 years,catch-up,net,0,1875.2,232.0,12.4,0
+25060,Moonee Valley,2023,3 years,catch-up,gross,0,1818.6,679.0,37.3,0
+25060,Moonee Valley,2023,12 months,even,net,0,1696.4,322.0,19.0,0
+25060,Moonee Valley,2023,12 months,even,gross,0,1696.4,704.0,41.5,0
+25060,Moonee Valley,2023,12 months,catch-up,net,0,1875.2,322.0,17.2,0
+25060,Moonee Valley,2023,12 months,catch-up,gross,0,1818.6,704.0,38.7,0
+25060,Moonee Valley,2024,since start,even,net,0,1759.3,204.0,11.6,0
+25060,Moonee Valley,2024,since start,even,gross,0,1759.3,699.6,39.8,0
+25060,Moonee Valley,2024,since start,catch-up,net,0,1900.6,204.0,10.7,0
+25060,Moonee Valley,2024,since start,catch-up,gross,0,1855.6,699.6,37.7,0
+25060,Moonee Valley,2024,3 years,even,net,0,1759.3,232.0,13.2,0
+25060,Moonee Valley,2024,3 years,even,gross,0,1759.3,679.0,38.6,0
+25060,Moonee Valley,2024,3 years,catch-up,net,0,1900.6,232.0,12.2,0
+25060,Moonee Valley,2024,3 years,catch-up,gross,0,1855.6,679.0,36.6,0
+25060,Moonee Valley,2024,12 months,even,net,0,1759.3,322.0,18.3,0
+25060,Moonee Valley,2024,12 months,even,gross,0,1759.3,704.0,40.0,0
+25060,Moonee Valley,2024,12 months,catch-up,net,0,1900.6,322.0,16.9,0
+25060,Moonee Valley,2024,12 months,catch-up,gross,0,1855.6,704.0,37.9,0
+25150,Moorabool,2023,since start,even,net,1,714.3,301.2,42.2,0
+25150,Moorabool,2023,since start,even,gross,0,714.3,312.6,43.8,0
+25150,Moorabool,2023,since start,catch-up,net,0,768.5,301.2,39.2,0
+25150,Moorabool,2023,since start,catch-up,gross,0,767.0,312.6,40.8,0
+25150,Moorabool,2023,3 years,even,net,0,714.3,300.7,42.1,0
+25150,Moorabool,2023,3 years,even,gross,0,714.3,312.0,43.7,0
+25150,Moorabool,2023,3 years,catch-up,net,0,768.5,300.7,39.1,0
+25150,Moorabool,2023,3 years,catch-up,gross,0,767.0,312.0,40.7,0
+25150,Moorabool,2023,12 months,even,net,0,714.3,337.0,47.2,0
+25150,Moorabool,2023,12 months,even,gross,0,714.3,346.0,48.4,0
+25150,Moorabool,2023,12 months,catch-up,net,0,768.5,337.0,43.9,0
+25150,Moorabool,2023,12 months,catch-up,gross,0,767.0,346.0,45.1,0
+25150,Moorabool,2024,since start,even,net,0,740.7,293.3,39.6,0
+25150,Moorabool,2024,since start,even,gross,0,740.7,305.8,41.3,0
+25150,Moorabool,2024,since start,catch-up,net,0,781.4,293.3,37.5,0
+25150,Moorabool,2024,since start,catch-up,gross,0,780.3,305.8,39.2,0
+25150,Moorabool,2024,3 years,even,net,0,740.7,300.7,40.6,0
+25150,Moorabool,2024,3 years,even,gross,0,740.7,312.0,42.1,0
+25150,Moorabool,2024,3 years,catch-up,net,0,781.4,300.7,38.5,0
+25150,Moorabool,2024,3 years,catch-up,gross,0,780.3,312.0,40.0,0
+25150,Moorabool,2024,12 months,even,net,0,740.7,337.0,45.5,0
+25150,Moorabool,2024,12 months,even,gross,0,740.7,346.0,46.7,0
+25150,Moorabool,2024,12 months,catch-up,net,0,781.4,337.0,43.1,0
+25150,Moorabool,2024,12 months,catch-up,gross,0,780.3,346.0,44.3,0
+25340,Mornington Peninsula,2023,since start,even,net,1,857.1,427.7,49.9,0
+25340,Mornington Peninsula,2023,since start,even,gross,0,857.1,726.8,84.8,0
+25340,Mornington Peninsula,2023,since start,catch-up,net,0,913.5,427.7,46.8,0
+25340,Mornington Peninsula,2023,since start,catch-up,gross,0,874.3,726.8,83.1,0
+25340,Mornington Peninsula,2023,3 years,even,net,0,857.1,427.0,49.8,0
+25340,Mornington Peninsula,2023,3 years,even,gross,0,857.1,729.3,85.1,0
+25340,Mornington Peninsula,2023,3 years,catch-up,net,0,913.5,427.0,46.7,0
+25340,Mornington Peninsula,2023,3 years,catch-up,gross,0,874.3,729.3,83.4,0
+25340,Mornington Peninsula,2023,12 months,even,net,0,857.1,479.0,55.9,0
+25340,Mornington Peninsula,2023,12 months,even,gross,0,857.1,751.0,87.6,0
+25340,Mornington Peninsula,2023,12 months,catch-up,net,0,913.5,479.0,52.4,0
+25340,Mornington Peninsula,2023,12 months,catch-up,gross,0,874.3,751.0,85.9,0
+25340,Mornington Peninsula,2024,since start,even,net,0,888.9,411.1,46.2,0
+25340,Mornington Peninsula,2024,since start,even,gross,0,888.9,706.2,79.5,0
+25340,Mornington Peninsula,2024,since start,catch-up,net,0,932.3,411.1,44.1,0
+25340,Mornington Peninsula,2024,since start,catch-up,gross,0,905.5,706.2,78.0,0
+25340,Mornington Peninsula,2024,3 years,even,net,0,888.9,427.0,48.0,0
+25340,Mornington Peninsula,2024,3 years,even,gross,0,888.9,729.3,82.0,0
+25340,Mornington Peninsula,2024,3 years,catch-up,net,0,932.3,427.0,45.8,0
+25340,Mornington Peninsula,2024,3 years,catch-up,gross,0,905.5,729.3,80.5,0
+25340,Mornington Peninsula,2024,12 months,even,net,0,888.9,479.0,53.9,0
+25340,Mornington Peninsula,2024,12 months,even,gross,0,888.9,751.0,84.5,0
+25340,Mornington Peninsula,2024,12 months,catch-up,net,0,932.3,479.0,51.4,0
+25340,Mornington Peninsula,2024,12 months,catch-up,gross,0,905.5,751.0,82.9,0
+25430,Mount Alexander,2023,since start,even,net,1,160.7,101.8,63.4,0
+25430,Mount Alexander,2023,since start,even,gross,0,160.7,108.6,67.6,0
+25430,Mount Alexander,2023,since start,catch-up,net,0,168.4,101.8,60.5,0
+25430,Mount Alexander,2023,since start,catch-up,gross,0,167.6,108.6,64.8,0
+25430,Mount Alexander,2023,3 years,even,net,0,160.7,105.3,65.5,0
+25430,Mount Alexander,2023,3 years,even,gross,0,160.7,110.7,68.9,0
+25430,Mount Alexander,2023,3 years,catch-up,net,0,168.4,105.3,62.5,0
+25430,Mount Alexander,2023,3 years,catch-up,gross,0,167.6,110.7,66.0,0
+25430,Mount Alexander,2023,12 months,even,net,0,160.7,93.0,57.9,0
+25430,Mount Alexander,2023,12 months,even,gross,0,160.7,98.0,61.0,0
+25430,Mount Alexander,2023,12 months,catch-up,net,0,168.4,93.0,55.2,0
+25430,Mount Alexander,2023,12 months,catch-up,gross,0,167.6,98.0,58.5,0
+25430,Mount Alexander,2024,since start,even,net,0,166.7,101.8,61.1,0
+25430,Mount Alexander,2024,since start,even,gross,0,166.7,107.6,64.5,0
+25430,Mount Alexander,2024,since start,catch-up,net,0,172.6,101.8,59.0,0
+25430,Mount Alexander,2024,since start,catch-up,gross,0,172.0,107.6,62.5,0
+25430,Mount Alexander,2024,3 years,even,net,0,166.7,105.3,63.2,0
+25430,Mount Alexander,2024,3 years,even,gross,0,166.7,110.7,66.4,0
+25430,Mount Alexander,2024,3 years,catch-up,net,0,172.6,105.3,61.0,0
+25430,Mount Alexander,2024,3 years,catch-up,gross,0,172.0,110.7,64.3,0
+25430,Mount Alexander,2024,12 months,even,net,0,166.7,93.0,55.8,0
+25430,Mount Alexander,2024,12 months,even,gross,0,166.7,98.0,58.8,0
+25430,Mount Alexander,2024,12 months,catch-up,net,0,172.6,93.0,53.9,0
+25430,Mount Alexander,2024,12 months,catch-up,gross,0,172.0,98.0,57.0,0
+25490,Moyne,2023,since start,even,net,1,103.6,53.5,51.7,0
+25490,Moyne,2023,since start,even,gross,0,103.6,64.0,61.8,0
+25490,Moyne,2023,since start,catch-up,net,0,110.1,53.5,48.6,0
+25490,Moyne,2023,since start,catch-up,gross,0,108.8,64.0,58.8,0
+25490,Moyne,2023,3 years,even,net,0,103.6,53.7,51.8,0
+25490,Moyne,2023,3 years,even,gross,0,103.6,63.3,61.1,0
+25490,Moyne,2023,3 years,catch-up,net,0,110.1,53.7,48.7,0
+25490,Moyne,2023,3 years,catch-up,gross,0,108.8,63.3,58.2,0
+25490,Moyne,2023,12 months,even,net,0,103.6,53.0,51.2,0
+25490,Moyne,2023,12 months,even,gross,0,103.6,64.0,61.8,0
+25490,Moyne,2023,12 months,catch-up,net,0,110.1,53.0,48.1,0
+25490,Moyne,2023,12 months,catch-up,gross,0,108.8,64.0,58.8,0
+25490,Moyne,2024,since start,even,net,0,107.4,53.3,49.7,0
+25490,Moyne,2024,since start,even,gross,0,107.4,63.1,58.8,0
+25490,Moyne,2024,since start,catch-up,net,0,112.3,53.3,47.5,0
+25490,Moyne,2024,since start,catch-up,gross,0,111.4,63.1,56.6,0
+25490,Moyne,2024,3 years,even,net,0,107.4,53.7,50.0,0
+25490,Moyne,2024,3 years,even,gross,0,107.4,63.3,59.0,0
+25490,Moyne,2024,3 years,catch-up,net,0,112.3,53.7,47.8,0
+25490,Moyne,2024,3 years,catch-up,gross,0,111.4,63.3,56.8,0
+25490,Moyne,2024,12 months,even,net,0,107.4,53.0,49.3,0
+25490,Moyne,2024,12 months,even,gross,0,107.4,64.0,59.6,0
+25490,Moyne,2024,12 months,catch-up,net,0,112.3,53.0,47.2,0
+25490,Moyne,2024,12 months,catch-up,gross,0,111.4,64.0,57.4,0
+25620,Murrindindi,2023,since start,even,net,1,119.6,65.8,55.0,0
+25620,Murrindindi,2023,since start,even,gross,0,119.6,70.8,59.2,0
+25620,Murrindindi,2023,since start,catch-up,net,0,126.7,65.8,52.0,0
+25620,Murrindindi,2023,since start,catch-up,gross,0,126.1,70.8,56.1,0
+25620,Murrindindi,2023,3 years,even,net,0,119.6,66.0,55.2,0
+25620,Murrindindi,2023,3 years,even,gross,0,119.6,70.3,58.8,0
+25620,Murrindindi,2023,3 years,catch-up,net,0,126.7,66.0,52.1,0
+25620,Murrindindi,2023,3 years,catch-up,gross,0,126.1,70.3,55.8,0
+25620,Murrindindi,2023,12 months,even,net,0,119.6,80.0,66.9,0
+25620,Murrindindi,2023,12 months,even,gross,0,119.6,84.0,70.2,0
+25620,Murrindindi,2023,12 months,catch-up,net,0,126.7,80.0,63.1,0
+25620,Murrindindi,2023,12 months,catch-up,gross,0,126.1,84.0,66.6,0
+25620,Murrindindi,2024,since start,even,net,0,124.1,69.3,55.9,0
+25620,Murrindindi,2024,since start,even,gross,0,124.1,73.3,59.1,0
+25620,Murrindindi,2024,since start,catch-up,net,0,129.1,69.3,53.7,0
+25620,Murrindindi,2024,since start,catch-up,gross,0,128.7,73.3,57.0,0
+25620,Murrindindi,2024,3 years,even,net,0,124.1,66.0,53.2,0
+25620,Murrindindi,2024,3 years,even,gross,0,124.1,70.3,56.7,0
+25620,Murrindindi,2024,3 years,catch-up,net,0,129.1,66.0,51.1,0
+25620,Murrindindi,2024,3 years,catch-up,gross,0,128.7,70.3,54.7,0
+25620,Murrindindi,2024,12 months,even,net,0,124.1,80.0,64.5,0
+25620,Murrindindi,2024,12 months,even,gross,0,124.1,84.0,67.7,0
+25620,Murrindindi,2024,12 months,catch-up,net,0,129.1,80.0,62.0,0
+25620,Murrindindi,2024,12 months,catch-up,gross,0,128.7,84.0,65.3,0
+25710,Nillumbik,2023,since start,even,net,1,232.1,80.9,34.9,0
+25710,Nillumbik,2023,since start,even,gross,0,232.1,106.2,45.7,0
+25710,Nillumbik,2023,since start,catch-up,net,0,252.0,80.9,32.1,0
+25710,Nillumbik,2023,since start,catch-up,gross,0,248.7,106.2,42.7,0
+25710,Nillumbik,2023,3 years,even,net,0,232.1,78.0,33.6,0
+25710,Nillumbik,2023,3 years,even,gross,0,232.1,101.7,43.8,0
+25710,Nillumbik,2023,3 years,catch-up,net,0,252.0,78.0,31.0,0
+25710,Nillumbik,2023,3 years,catch-up,gross,0,248.7,101.7,40.9,0
+25710,Nillumbik,2023,12 months,even,net,0,232.1,64.0,27.6,0
+25710,Nillumbik,2023,12 months,even,gross,0,232.1,82.0,35.3,0
+25710,Nillumbik,2023,12 months,catch-up,net,0,252.0,64.0,25.4,0
+25710,Nillumbik,2023,12 months,catch-up,gross,0,248.7,82.0,33.0,0
+25710,Nillumbik,2024,since start,even,net,0,240.7,72.0,29.9,0
+25710,Nillumbik,2024,since start,even,gross,0,240.7,95.6,39.7,0
+25710,Nillumbik,2024,since start,catch-up,net,0,256.1,72.0,28.1,0
+25710,Nillumbik,2024,since start,catch-up,gross,0,253.9,95.6,37.6,0
+25710,Nillumbik,2024,3 years,even,net,0,240.7,78.0,32.4,0
+25710,Nillumbik,2024,3 years,even,gross,0,240.7,101.7,42.2,0
+25710,Nillumbik,2024,3 years,catch-up,net,0,256.1,78.0,30.5,0
+25710,Nillumbik,2024,3 years,catch-up,gross,0,253.9,101.7,40.0,0
+25710,Nillumbik,2024,12 months,even,net,0,240.7,64.0,26.6,0
+25710,Nillumbik,2024,12 months,even,gross,0,240.7,82.0,34.1,0
+25710,Nillumbik,2024,12 months,catch-up,net,0,256.1,64.0,25.0,0
+25710,Nillumbik,2024,12 months,catch-up,gross,0,253.9,82.0,32.3,0
+25810,Northern Grampians,2023,since start,even,net,1,26.8,24.9,93.0,0
+25810,Northern Grampians,2023,since start,even,gross,0,26.8,29.5,110.3,1
+25810,Northern Grampians,2023,since start,catch-up,net,0,27.0,24.9,92.2,0
+25810,Northern Grampians,2023,since start,catch-up,gross,0,26.4,29.5,111.8,1
+25810,Northern Grampians,2023,3 years,even,net,0,26.8,26.7,99.6,0
+25810,Northern Grampians,2023,3 years,even,gross,0,26.8,31.3,117.0,1
+25810,Northern Grampians,2023,3 years,catch-up,net,0,27.0,26.7,98.7,0
+25810,Northern Grampians,2023,3 years,catch-up,gross,0,26.4,31.3,118.6,1
+25810,Northern Grampians,2023,12 months,even,net,0,26.8,23.0,85.9,0
+25810,Northern Grampians,2023,12 months,even,gross,0,26.8,27.0,100.8,1
+25810,Northern Grampians,2023,12 months,catch-up,net,0,27.0,23.0,85.1,0
+25810,Northern Grampians,2023,12 months,catch-up,gross,0,26.4,27.0,102.2,1
+25810,Northern Grampians,2024,since start,even,net,0,27.8,29.8,107.2,1
+25810,Northern Grampians,2024,since start,even,gross,0,27.8,34.2,123.2,1
+25810,Northern Grampians,2024,since start,catch-up,net,0,27.6,29.8,107.9,1
+25810,Northern Grampians,2024,since start,catch-up,gross,0,27.2,34.2,125.9,1
+25810,Northern Grampians,2024,3 years,even,net,0,27.8,26.7,96.0,0
+25810,Northern Grampians,2024,3 years,even,gross,0,27.8,31.3,112.8,1
+25810,Northern Grampians,2024,3 years,catch-up,net,0,27.6,26.7,96.6,0
+25810,Northern Grampians,2024,3 years,catch-up,gross,0,27.2,31.3,115.2,1
+25810,Northern Grampians,2024,12 months,even,net,0,27.8,23.0,82.8,0
+25810,Northern Grampians,2024,12 months,even,gross,0,27.8,27.0,97.2,0
+25810,Northern Grampians,2024,12 months,catch-up,net,0,27.6,23.0,83.3,0
+25810,Northern Grampians,2024,12 months,catch-up,gross,0,27.2,27.0,99.3,0
+25900,Port Phillip,2023,since start,even,net,1,1964.3,1254.2,63.8,0
+25900,Port Phillip,2023,since start,even,gross,0,1964.3,1315.1,66.9,0
+25900,Port Phillip,2023,since start,catch-up,net,0,2057.5,1254.2,61.0,0
+25900,Port Phillip,2023,since start,catch-up,gross,0,2049.5,1315.1,64.2,0
+25900,Port Phillip,2023,3 years,even,net,0,1964.3,1308.7,66.6,0
+25900,Port Phillip,2023,3 years,even,gross,0,1964.3,1372.0,69.8,0
+25900,Port Phillip,2023,3 years,catch-up,net,0,2057.5,1308.7,63.6,0
+25900,Port Phillip,2023,3 years,catch-up,gross,0,2049.5,1372.0,66.9,0
+25900,Port Phillip,2023,12 months,even,net,0,1964.3,848.0,43.2,0
+25900,Port Phillip,2023,12 months,even,gross,0,1964.3,906.0,46.1,0
+25900,Port Phillip,2023,12 months,catch-up,net,0,2057.5,848.0,41.2,0
+25900,Port Phillip,2023,12 months,catch-up,gross,0,2049.5,906.0,44.2,0
+25900,Port Phillip,2024,since start,even,net,0,2037.0,1238.7,60.8,0
+25900,Port Phillip,2024,since start,even,gross,0,2037.0,1304.9,64.1,0
+25900,Port Phillip,2024,since start,catch-up,net,0,2109.6,1238.7,58.7,0
+25900,Port Phillip,2024,since start,catch-up,gross,0,2103.6,1304.9,62.0,0
+25900,Port Phillip,2024,3 years,even,net,0,2037.0,1308.7,64.2,0
+25900,Port Phillip,2024,3 years,even,gross,0,2037.0,1372.0,67.4,0
+25900,Port Phillip,2024,3 years,catch-up,net,0,2109.6,1308.7,62.0,0
+25900,Port Phillip,2024,3 years,catch-up,gross,0,2103.6,1372.0,65.2,0
+25900,Port Phillip,2024,12 months,even,net,0,2037.0,848.0,41.6,0
+25900,Port Phillip,2024,12 months,even,gross,0,2037.0,906.0,44.5,0
+25900,Port Phillip,2024,12 months,catch-up,net,0,2109.6,848.0,40.2,0
+25900,Port Phillip,2024,12 months,catch-up,gross,0,2103.6,906.0,43.1,0
+25990,Pyrenees,2023,since start,even,net,1,46.4,31.7,68.3,0
+25990,Pyrenees,2023,since start,even,gross,0,46.4,34.5,74.2,0
+25990,Pyrenees,2023,since start,catch-up,net,0,48.4,31.7,65.5,0
+25990,Pyrenees,2023,since start,catch-up,gross,0,48.0,34.5,71.8,0
+25990,Pyrenees,2023,3 years,even,net,0,46.4,31.0,66.8,0
+25990,Pyrenees,2023,3 years,even,gross,0,46.4,33.7,72.5,0
+25990,Pyrenees,2023,3 years,catch-up,net,0,48.4,31.0,64.1,0
+25990,Pyrenees,2023,3 years,catch-up,gross,0,48.0,33.7,70.1,0
+25990,Pyrenees,2023,12 months,even,net,0,46.4,40.0,86.2,0
+25990,Pyrenees,2023,12 months,even,gross,0,46.4,42.0,90.5,0
+25990,Pyrenees,2023,12 months,catch-up,net,0,48.4,40.0,82.7,0
+25990,Pyrenees,2023,12 months,catch-up,gross,0,48.0,42.0,87.5,0
+25990,Pyrenees,2024,since start,even,net,0,48.1,29.3,60.9,0
+25990,Pyrenees,2024,since start,even,gross,0,48.1,32.9,68.3,0
+25990,Pyrenees,2024,since start,catch-up,net,0,49.9,29.3,58.8,0
+25990,Pyrenees,2024,since start,catch-up,gross,0,49.5,32.9,66.4,0
+25990,Pyrenees,2024,3 years,even,net,0,48.1,31.0,64.4,0
+25990,Pyrenees,2024,3 years,even,gross,0,48.1,33.7,69.9,0
+25990,Pyrenees,2024,3 years,catch-up,net,0,49.9,31.0,62.2,0
+25990,Pyrenees,2024,3 years,catch-up,gross,0,49.5,33.7,68.0,0
+25990,Pyrenees,2024,12 months,even,net,0,48.1,40.0,83.1,0
+25990,Pyrenees,2024,12 months,even,gross,0,48.1,42.0,87.2,0
+25990,Pyrenees,2024,12 months,catch-up,net,0,49.9,40.0,80.2,0
+25990,Pyrenees,2024,12 months,catch-up,gross,0,49.5,42.0,84.8,0
+26080,Queenscliffe,2023,since start,even,net,1,14.3,6.8,47.4,0
+26080,Queenscliffe,2023,since start,even,gross,0,14.3,18.8,131.4,1
+26080,Queenscliffe,2023,since start,catch-up,net,0,15.3,6.8,44.3,0
+26080,Queenscliffe,2023,since start,catch-up,gross,0,13.7,18.8,137.0,1
+26080,Queenscliffe,2023,3 years,even,net,0,14.3,5.7,39.7,0
+26080,Queenscliffe,2023,3 years,even,gross,0,14.3,17.7,123.7,1
+26080,Queenscliffe,2023,3 years,catch-up,net,0,15.3,5.7,37.1,0
+26080,Queenscliffe,2023,3 years,catch-up,gross,0,13.7,17.7,129.0,1
+26080,Queenscliffe,2023,12 months,even,net,0,14.3,6.0,42.0,0
+26080,Queenscliffe,2023,12 months,even,gross,0,14.3,10.0,70.0,0
+26080,Queenscliffe,2023,12 months,catch-up,net,0,15.3,6.0,39.3,0
+26080,Queenscliffe,2023,12 months,catch-up,gross,0,13.7,10.0,73.0,0
+26080,Queenscliffe,2024,since start,even,net,0,14.8,6.2,42.0,0
+26080,Queenscliffe,2024,since start,even,gross,0,14.8,17.3,117.0,1
+26080,Queenscliffe,2024,since start,catch-up,net,0,15.6,6.2,39.9,0
+26080,Queenscliffe,2024,since start,catch-up,gross,0,14.6,17.3,118.8,1
+26080,Queenscliffe,2024,3 years,even,net,0,14.8,5.7,38.2,0
+26080,Queenscliffe,2024,3 years,even,gross,0,14.8,17.7,119.2,1
+26080,Queenscliffe,2024,3 years,catch-up,net,0,15.6,5.7,36.3,0
+26080,Queenscliffe,2024,3 years,catch-up,gross,0,14.6,17.7,121.1,1
+26080,Queenscliffe,2024,12 months,even,net,0,14.8,6.0,40.5,0
+26080,Queenscliffe,2024,12 months,even,gross,0,14.8,10.0,67.5,0
+26080,Queenscliffe,2024,12 months,catch-up,net,0,15.6,6.0,38.5,0
+26080,Queenscliffe,2024,12 months,catch-up,gross,0,14.6,10.0,68.6,0
+26170,South Gippsland,2023,since start,even,net,1,285.7,120.3,42.1,0
+26170,South Gippsland,2023,since start,even,gross,0,285.7,140.9,49.3,0
+26170,South Gippsland,2023,since start,catch-up,net,0,307.4,120.3,39.1,0
+26170,South Gippsland,2023,since start,catch-up,gross,0,304.7,140.9,46.2,0
+26170,South Gippsland,2023,3 years,even,net,0,285.7,119.3,41.8,0
+26170,South Gippsland,2023,3 years,even,gross,0,285.7,140.7,49.2,0
+26170,South Gippsland,2023,3 years,catch-up,net,0,307.4,119.3,38.8,0
+26170,South Gippsland,2023,3 years,catch-up,gross,0,304.7,140.7,46.2,0
+26170,South Gippsland,2023,12 months,even,net,0,285.7,148.0,51.8,0
+26170,South Gippsland,2023,12 months,even,gross,0,285.7,166.0,58.1,0
+26170,South Gippsland,2023,12 months,catch-up,net,0,307.4,148.0,48.1,0
+26170,South Gippsland,2023,12 months,catch-up,gross,0,304.7,166.0,54.5,0
+26170,South Gippsland,2024,since start,even,net,0,296.3,119.1,40.2,0
+26170,South Gippsland,2024,since start,even,gross,0,296.3,140.9,47.5,0
+26170,South Gippsland,2024,since start,catch-up,net,0,312.4,119.1,38.1,0
+26170,South Gippsland,2024,since start,catch-up,gross,0,310.4,140.9,45.4,0
+26170,South Gippsland,2024,3 years,even,net,0,296.3,119.3,40.3,0
+26170,South Gippsland,2024,3 years,even,gross,0,296.3,140.7,47.5,0
+26170,South Gippsland,2024,3 years,catch-up,net,0,312.4,119.3,38.2,0
+26170,South Gippsland,2024,3 years,catch-up,gross,0,310.4,140.7,45.3,0
+26170,South Gippsland,2024,12 months,even,net,0,296.3,148.0,50.0,0
+26170,South Gippsland,2024,12 months,even,gross,0,296.3,166.0,56.0,0
+26170,South Gippsland,2024,12 months,catch-up,net,0,312.4,148.0,47.4,0
+26170,South Gippsland,2024,12 months,catch-up,gross,0,310.4,166.0,53.5,0
+26260,Southern Grampians,2023,since start,even,net,1,44.6,35.4,79.3,0
+26260,Southern Grampians,2023,since start,even,gross,0,44.6,42.2,94.4,0
+26260,Southern Grampians,2023,since start,catch-up,net,0,45.9,35.4,77.2,0
+26260,Southern Grampians,2023,since start,catch-up,gross,0,45.0,42.2,93.7,0
+26260,Southern Grampians,2023,3 years,even,net,0,44.6,31.3,70.2,0
+26260,Southern Grampians,2023,3 years,even,gross,0,44.6,38.7,86.6,0
+26260,Southern Grampians,2023,3 years,catch-up,net,0,45.9,31.3,68.3,0
+26260,Southern Grampians,2023,3 years,catch-up,gross,0,45.0,38.7,86.0,0
+26260,Southern Grampians,2023,12 months,even,net,0,44.6,39.0,87.4,0
+26260,Southern Grampians,2023,12 months,even,gross,0,44.6,46.0,103.0,1
+26260,Southern Grampians,2023,12 months,catch-up,net,0,45.9,39.0,85.0,0
+26260,Southern Grampians,2023,12 months,catch-up,gross,0,45.0,46.0,102.3,1
+26260,Southern Grampians,2024,since start,even,net,0,46.3,29.8,64.3,0
+26260,Southern Grampians,2024,since start,even,gross,0,46.3,37.3,80.6,0
+26260,Southern Grampians,2024,since start,catch-up,net,0,47.8,29.8,62.3,0
+26260,Southern Grampians,2024,since start,catch-up,gross,0,47.1,37.3,79.2,0
+26260,Southern Grampians,2024,3 years,even,net,0,46.3,31.3,67.7,0
+26260,Southern Grampians,2024,3 years,even,gross,0,46.3,38.7,83.5,0
+26260,Southern Grampians,2024,3 years,catch-up,net,0,47.8,31.3,65.6,0
+26260,Southern Grampians,2024,3 years,catch-up,gross,0,47.1,38.7,82.1,0
+26260,Southern Grampians,2024,12 months,even,net,0,46.3,39.0,84.2,0
+26260,Southern Grampians,2024,12 months,even,gross,0,46.3,46.0,99.4,0
+26260,Southern Grampians,2024,12 months,catch-up,net,0,47.8,39.0,81.6,0
+26260,Southern Grampians,2024,12 months,catch-up,gross,0,47.1,46.0,97.6,0
+26350,Stonnington,2023,since start,even,net,1,1785.7,762.8,42.7,0
+26350,Stonnington,2023,since start,even,gross,0,1785.7,900.6,50.4,0
+26350,Stonnington,2023,since start,catch-up,net,0,1920.0,762.8,39.7,0
+26350,Stonnington,2023,since start,catch-up,gross,0,1901.9,900.6,47.4,0
+26350,Stonnington,2023,3 years,even,net,0,1785.7,779.0,43.6,0
+26350,Stonnington,2023,3 years,even,gross,0,1785.7,921.0,51.6,0
+26350,Stonnington,2023,3 years,catch-up,net,0,1920.0,779.0,40.6,0
+26350,Stonnington,2023,3 years,catch-up,gross,0,1901.9,921.0,48.4,0
+26350,Stonnington,2023,12 months,even,net,0,1785.7,619.0,34.7,0
+26350,Stonnington,2023,12 months,even,gross,0,1785.7,794.0,44.5,0
+26350,Stonnington,2023,12 months,catch-up,net,0,1920.0,619.0,32.2,0
+26350,Stonnington,2023,12 months,catch-up,gross,0,1901.9,794.0,41.7,0
+26350,Stonnington,2024,since start,even,net,0,1851.9,808.4,43.7,0
+26350,Stonnington,2024,since start,even,gross,0,1851.9,962.2,52.0,0
+26350,Stonnington,2024,since start,catch-up,net,0,1946.7,808.4,41.5,0
+26350,Stonnington,2024,since start,catch-up,gross,0,1932.7,962.2,49.8,0
+26350,Stonnington,2024,3 years,even,net,0,1851.9,779.0,42.1,0
+26350,Stonnington,2024,3 years,even,gross,0,1851.9,921.0,49.7,0
+26350,Stonnington,2024,3 years,catch-up,net,0,1946.7,779.0,40.0,0
+26350,Stonnington,2024,3 years,catch-up,gross,0,1932.7,921.0,47.7,0
+26350,Stonnington,2024,12 months,even,net,0,1851.9,619.0,33.4,0
+26350,Stonnington,2024,12 months,even,gross,0,1851.9,794.0,42.9,0
+26350,Stonnington,2024,12 months,catch-up,net,0,1946.7,619.0,31.8,0
+26350,Stonnington,2024,12 months,catch-up,gross,0,1932.7,794.0,41.1,0
+26430,Strathbogie,2023,since start,even,net,1,85.7,67.4,78.6,0
+26430,Strathbogie,2023,since start,even,gross,0,85.7,78.8,91.9,0
+26430,Strathbogie,2023,since start,catch-up,net,0,88.1,67.4,76.5,0
+26430,Strathbogie,2023,since start,catch-up,gross,0,86.6,78.8,90.9,0
+26430,Strathbogie,2023,3 years,even,net,0,85.7,68.0,79.3,0
+26430,Strathbogie,2023,3 years,even,gross,0,85.7,80.0,93.3,0
+26430,Strathbogie,2023,3 years,catch-up,net,0,88.1,68.0,77.2,0
+26430,Strathbogie,2023,3 years,catch-up,gross,0,86.6,80.0,92.4,0
+26430,Strathbogie,2023,12 months,even,net,0,85.7,67.0,78.2,0
+26430,Strathbogie,2023,12 months,even,gross,0,85.7,79.0,92.2,0
+26430,Strathbogie,2023,12 months,catch-up,net,0,88.1,67.0,76.0,0
+26430,Strathbogie,2023,12 months,catch-up,gross,0,86.6,79.0,91.2,0
+26430,Strathbogie,2024,since start,even,net,0,88.9,68.0,76.5,0
+26430,Strathbogie,2024,since start,even,gross,0,88.9,80.0,90.0,0
+26430,Strathbogie,2024,since start,catch-up,net,0,90.8,68.0,74.9,0
+26430,Strathbogie,2024,since start,catch-up,gross,0,89.7,80.0,89.2,0
+26430,Strathbogie,2024,3 years,even,net,0,88.9,68.0,76.5,0
+26430,Strathbogie,2024,3 years,even,gross,0,88.9,80.0,90.0,0
+26430,Strathbogie,2024,3 years,catch-up,net,0,90.8,68.0,74.9,0
+26430,Strathbogie,2024,3 years,catch-up,gross,0,89.7,80.0,89.2,0
+26430,Strathbogie,2024,12 months,even,net,0,88.9,67.0,75.4,0
+26430,Strathbogie,2024,12 months,even,gross,0,88.9,79.0,88.9,0
+26430,Strathbogie,2024,12 months,catch-up,net,0,90.8,67.0,73.8,0
+26430,Strathbogie,2024,12 months,catch-up,gross,0,89.7,79.0,88.1,0
+26490,Surf Coast,2023,since start,even,net,1,285.7,164.6,57.6,0
+26490,Surf Coast,2023,since start,even,gross,0,285.7,222.2,77.8,0
+26490,Surf Coast,2023,since start,catch-up,net,0,301.6,164.6,54.6,0
+26490,Surf Coast,2023,since start,catch-up,gross,0,294.1,222.2,75.5,0
+26490,Surf Coast,2023,3 years,even,net,0,285.7,171.7,60.1,0
+26490,Surf Coast,2023,3 years,even,gross,0,285.7,229.3,80.3,0
+26490,Surf Coast,2023,3 years,catch-up,net,0,301.6,171.7,56.9,0
+26490,Surf Coast,2023,3 years,catch-up,gross,0,294.1,229.3,78.0,0
+26490,Surf Coast,2023,12 months,even,net,0,285.7,258.0,90.3,0
+26490,Surf Coast,2023,12 months,even,gross,0,285.7,312.0,109.2,1
+26490,Surf Coast,2023,12 months,catch-up,net,0,301.6,258.0,85.5,0
+26490,Surf Coast,2023,12 months,catch-up,gross,0,294.1,312.0,106.1,1
+26490,Surf Coast,2024,since start,even,net,0,296.3,187.6,63.3,0
+26490,Surf Coast,2024,since start,even,gross,0,296.3,242.2,81.8,0
+26490,Surf Coast,2024,since start,catch-up,net,0,306.2,187.6,61.3,0
+26490,Surf Coast,2024,since start,catch-up,gross,0,301.2,242.2,80.4,0
+26490,Surf Coast,2024,3 years,even,net,0,296.3,171.7,57.9,0
+26490,Surf Coast,2024,3 years,even,gross,0,296.3,229.3,77.4,0
+26490,Surf Coast,2024,3 years,catch-up,net,0,306.2,171.7,56.1,0
+26490,Surf Coast,2024,3 years,catch-up,gross,0,301.2,229.3,76.1,0
+26490,Surf Coast,2024,12 months,even,net,0,296.3,258.0,87.1,0
+26490,Surf Coast,2024,12 months,even,gross,0,296.3,312.0,105.3,1
+26490,Surf Coast,2024,12 months,catch-up,net,0,306.2,258.0,84.3,0
+26490,Surf Coast,2024,12 months,catch-up,gross,0,301.2,312.0,103.6,1
+26610,Swan Hill,2023,since start,even,net,1,75.0,60.0,80.0,0
+26610,Swan Hill,2023,since start,even,gross,0,75.0,72.9,97.2,0
+26610,Swan Hill,2023,since start,catch-up,net,0,77.0,60.0,78.0,0
+26610,Swan Hill,2023,since start,catch-up,gross,0,75.3,72.9,96.9,0
+26610,Swan Hill,2023,3 years,even,net,0,75.0,57.3,76.4,0
+26610,Swan Hill,2023,3 years,even,gross,0,75.0,70.3,93.8,0
+26610,Swan Hill,2023,3 years,catch-up,net,0,77.0,57.3,74.5,0
+26610,Swan Hill,2023,3 years,catch-up,gross,0,75.3,70.3,93.4,0
+26610,Swan Hill,2023,12 months,even,net,0,75.0,69.0,92.0,0
+26610,Swan Hill,2023,12 months,even,gross,0,75.0,90.0,120.0,1
+26610,Swan Hill,2023,12 months,catch-up,net,0,77.0,69.0,89.6,0
+26610,Swan Hill,2023,12 months,catch-up,gross,0,75.3,90.0,119.6,1
+26610,Swan Hill,2024,since start,even,net,0,77.8,67.1,86.3,0
+26610,Swan Hill,2024,since start,even,gross,0,77.8,83.1,106.9,1
+26610,Swan Hill,2024,since start,catch-up,net,0,78.7,67.1,85.2,0
+26610,Swan Hill,2024,since start,catch-up,gross,0,77.3,83.1,107.5,1
+26610,Swan Hill,2024,3 years,even,net,0,77.8,57.3,73.7,0
+26610,Swan Hill,2024,3 years,even,gross,0,77.8,70.3,90.4,0
+26610,Swan Hill,2024,3 years,catch-up,net,0,78.7,57.3,72.8,0
+26610,Swan Hill,2024,3 years,catch-up,gross,0,77.3,70.3,91.0,0
+26610,Swan Hill,2024,12 months,even,net,0,77.8,69.0,88.7,0
+26610,Swan Hill,2024,12 months,even,gross,0,77.8,90.0,115.7,1
+26610,Swan Hill,2024,12 months,catch-up,net,0,78.7,69.0,87.6,0
+26610,Swan Hill,2024,12 months,catch-up,gross,0,77.3,90.0,116.4,1
+26670,Towong,2023,since start,even,net,1,19.6,17.2,87.7,0
+26670,Towong,2023,since start,even,gross,0,19.6,18.5,94.0,0
+26670,Towong,2023,since start,catch-up,net,0,20.0,17.2,86.3,0
+26670,Towong,2023,since start,catch-up,gross,0,19.8,18.5,93.2,0
+26670,Towong,2023,3 years,even,net,0,19.6,16.3,83.2,0
+26670,Towong,2023,3 years,even,gross,0,19.6,17.7,89.9,0
+26670,Towong,2023,3 years,catch-up,net,0,20.0,16.3,81.8,0
+26670,Towong,2023,3 years,catch-up,gross,0,19.8,17.7,89.2,0
+26670,Towong,2023,12 months,even,net,0,19.6,21.0,106.9,1
+26670,Towong,2023,12 months,even,gross,0,19.6,21.0,106.9,1
+26670,Towong,2023,12 months,catch-up,net,0,20.0,21.0,105.2,1
+26670,Towong,2023,12 months,catch-up,gross,0,19.8,21.0,106.1,1
+26670,Towong,2024,since start,even,net,0,20.4,15.1,74.2,0
+26670,Towong,2024,since start,even,gross,0,20.4,16.0,78.5,0
+26670,Towong,2024,since start,catch-up,net,0,20.8,15.1,72.5,0
+26670,Towong,2024,since start,catch-up,gross,0,20.8,16.0,77.0,0
+26670,Towong,2024,3 years,even,net,0,20.4,16.3,80.2,0
+26670,Towong,2024,3 years,even,gross,0,20.4,17.7,86.7,0
+26670,Towong,2024,3 years,catch-up,net,0,20.8,16.3,78.3,0
+26670,Towong,2024,3 years,catch-up,gross,0,20.8,17.7,85.1,0
+26670,Towong,2024,12 months,even,net,0,20.4,21.0,103.1,1
+26670,Towong,2024,12 months,even,gross,0,20.4,21.0,103.1,1
+26670,Towong,2024,12 months,catch-up,net,0,20.8,21.0,100.7,1
+26670,Towong,2024,12 months,catch-up,gross,0,20.8,21.0,101.1,1
+26700,Wangaratta,2023,since start,even,net,1,214.3,150.2,70.1,0
+26700,Wangaratta,2023,since start,even,gross,0,214.3,168.3,78.5,0
+26700,Wangaratta,2023,since start,catch-up,net,0,222.7,150.2,67.4,0
+26700,Wangaratta,2023,since start,catch-up,gross,0,220.3,168.3,76.4,0
+26700,Wangaratta,2023,3 years,even,net,0,214.3,140.0,65.3,0
+26700,Wangaratta,2023,3 years,even,gross,0,214.3,157.3,73.4,0
+26700,Wangaratta,2023,3 years,catch-up,net,0,222.7,140.0,62.9,0
+26700,Wangaratta,2023,3 years,catch-up,gross,0,220.3,157.3,71.4,0
+26700,Wangaratta,2023,12 months,even,net,0,214.3,222.0,103.6,1
+26700,Wangaratta,2023,12 months,even,gross,0,214.3,237.0,110.6,1
+26700,Wangaratta,2023,12 months,catch-up,net,0,222.7,222.0,99.7,0
+26700,Wangaratta,2023,12 months,catch-up,gross,0,220.3,237.0,107.6,1
+26700,Wangaratta,2024,since start,even,net,0,222.2,156.0,70.2,0
+26700,Wangaratta,2024,since start,even,gross,0,222.2,173.3,78.0,0
+26700,Wangaratta,2024,since start,catch-up,net,0,228.2,156.0,68.3,0
+26700,Wangaratta,2024,since start,catch-up,gross,0,226.7,173.3,76.5,0
+26700,Wangaratta,2024,3 years,even,net,0,222.2,140.0,63.0,0
+26700,Wangaratta,2024,3 years,even,gross,0,222.2,157.3,70.8,0
+26700,Wangaratta,2024,3 years,catch-up,net,0,228.2,140.0,61.3,0
+26700,Wangaratta,2024,3 years,catch-up,gross,0,226.7,157.3,69.4,0
+26700,Wangaratta,2024,12 months,even,net,0,222.2,222.0,99.9,0
+26700,Wangaratta,2024,12 months,even,gross,0,222.2,237.0,106.7,1
+26700,Wangaratta,2024,12 months,catch-up,net,0,228.2,222.0,97.3,0
+26700,Wangaratta,2024,12 months,catch-up,gross,0,226.7,237.0,104.6,1
+26730,Warrnambool,2023,since start,even,net,1,257.1,256.3,99.7,0
+26730,Warrnambool,2023,since start,even,gross,0,257.1,273.8,106.5,1
+26730,Warrnambool,2023,since start,catch-up,net,0,257.3,256.3,99.6,0
+26730,Warrnambool,2023,since start,catch-up,gross,0,254.9,273.8,107.4,1
+26730,Warrnambool,2023,3 years,even,net,0,257.1,262.3,102.0,1
+26730,Warrnambool,2023,3 years,even,gross,0,257.1,280.0,108.9,1
+26730,Warrnambool,2023,3 years,catch-up,net,0,257.3,262.3,102.0,1
+26730,Warrnambool,2023,3 years,catch-up,gross,0,254.9,280.0,109.8,1
+26730,Warrnambool,2023,12 months,even,net,0,257.1,375.0,145.8,1
+26730,Warrnambool,2023,12 months,even,gross,0,257.1,391.0,152.1,1
+26730,Warrnambool,2023,12 months,catch-up,net,0,257.3,375.0,145.8,1
+26730,Warrnambool,2023,12 months,catch-up,gross,0,254.9,391.0,153.4,1
+26730,Warrnambool,2024,since start,even,net,0,266.7,280.9,105.3,1
+26730,Warrnambool,2024,since start,even,gross,0,266.7,297.3,111.5,1
+26730,Warrnambool,2024,since start,catch-up,net,0,265.4,280.9,105.8,1
+26730,Warrnambool,2024,since start,catch-up,gross,0,263.9,297.3,112.7,1
+26730,Warrnambool,2024,3 years,even,net,0,266.7,262.3,98.4,0
+26730,Warrnambool,2024,3 years,even,gross,0,266.7,280.0,105.0,1
+26730,Warrnambool,2024,3 years,catch-up,net,0,265.4,262.3,98.9,0
+26730,Warrnambool,2024,3 years,catch-up,gross,0,263.9,280.0,106.1,1
+26730,Warrnambool,2024,12 months,even,net,0,266.7,375.0,140.6,1
+26730,Warrnambool,2024,12 months,even,gross,0,266.7,391.0,146.6,1
+26730,Warrnambool,2024,12 months,catch-up,net,0,265.4,375.0,141.3,1
+26730,Warrnambool,2024,12 months,catch-up,gross,0,263.9,391.0,148.2,1
+26810,Wellington,2023,since start,even,net,1,285.7,166.8,58.4,0
+26810,Wellington,2023,since start,even,gross,0,285.7,188.9,66.1,0
+26810,Wellington,2023,since start,catch-up,net,0,301.3,166.8,55.3,0
+26810,Wellington,2023,since start,catch-up,gross,0,298.4,188.9,63.3,0
+26810,Wellington,2023,3 years,even,net,0,285.7,163.7,57.3,0
+26810,Wellington,2023,3 years,even,gross,0,285.7,184.7,64.6,0
+26810,Wellington,2023,3 years,catch-up,net,0,301.3,163.7,54.3,0
+26810,Wellington,2023,3 years,catch-up,gross,0,298.4,184.7,61.9,0
+26810,Wellington,2023,12 months,even,net,0,285.7,199.0,69.7,0
+26810,Wellington,2023,12 months,even,gross,0,285.7,214.0,74.9,0
+26810,Wellington,2023,12 months,catch-up,net,0,301.3,199.0,66.0,0
+26810,Wellington,2023,12 months,catch-up,gross,0,298.4,214.0,71.7,0
+26810,Wellington,2024,since start,even,net,0,296.3,158.7,53.5,0
+26810,Wellington,2024,since start,even,gross,0,296.3,179.1,60.5,0
+26810,Wellington,2024,since start,catch-up,net,0,308.8,158.7,51.4,0
+26810,Wellington,2024,since start,catch-up,gross,0,306.9,179.1,58.4,0
+26810,Wellington,2024,3 years,even,net,0,296.3,163.7,55.2,0
+26810,Wellington,2024,3 years,even,gross,0,296.3,184.7,62.3,0
+26810,Wellington,2024,3 years,catch-up,net,0,308.8,163.7,53.0,0
+26810,Wellington,2024,3 years,catch-up,gross,0,306.9,184.7,60.2,0
+26810,Wellington,2024,12 months,even,net,0,296.3,199.0,67.2,0
+26810,Wellington,2024,12 months,even,gross,0,296.3,214.0,72.2,0
+26810,Wellington,2024,12 months,catch-up,net,0,308.8,199.0,64.4,0
+26810,Wellington,2024,12 months,catch-up,gross,0,306.9,214.0,69.7,0
+26890,West Wimmera,2023,since start,even,net,1,7.1,4.6,64.6,0
+26890,West Wimmera,2023,since start,even,gross,0,7.1,6.2,86.2,0
+26890,West Wimmera,2023,since start,catch-up,net,0,7.5,4.6,61.7,0
+26890,West Wimmera,2023,since start,catch-up,gross,0,7.3,6.2,84.6,0
+26890,West Wimmera,2023,3 years,even,net,0,7.1,5.0,70.0,0
+26890,West Wimmera,2023,3 years,even,gross,0,7.1,6.7,93.3,0
+26890,West Wimmera,2023,3 years,catch-up,net,0,7.5,5.0,66.9,0
+26890,West Wimmera,2023,3 years,catch-up,gross,0,7.3,6.7,91.7,0
+26890,West Wimmera,2023,12 months,even,net,0,7.1,5.0,70.0,0
+26890,West Wimmera,2023,12 months,even,gross,0,7.1,5.0,70.0,0
+26890,West Wimmera,2023,12 months,catch-up,net,0,7.5,5.0,66.9,0
+26890,West Wimmera,2023,12 months,catch-up,gross,0,7.3,5.0,68.8,0
+26890,West Wimmera,2024,since start,even,net,0,7.4,4.4,60.0,0
+26890,West Wimmera,2024,since start,even,gross,0,7.4,4.9,66.0,0
+26890,West Wimmera,2024,since start,catch-up,net,0,7.7,4.4,57.9,0
+26890,West Wimmera,2024,since start,catch-up,gross,0,7.6,4.9,64.0,0
+26890,West Wimmera,2024,3 years,even,net,0,7.4,5.0,67.5,0
+26890,West Wimmera,2024,3 years,even,gross,0,7.4,6.7,90.0,0
+26890,West Wimmera,2024,3 years,catch-up,net,0,7.7,5.0,65.1,0
+26890,West Wimmera,2024,3 years,catch-up,gross,0,7.6,6.7,87.3,0
+26890,West Wimmera,2024,12 months,even,net,0,7.4,5.0,67.5,0
+26890,West Wimmera,2024,12 months,even,gross,0,7.4,5.0,67.5,0
+26890,West Wimmera,2024,12 months,catch-up,net,0,7.7,5.0,65.1,0
+26890,West Wimmera,2024,12 months,catch-up,gross,0,7.6,5.0,65.5,0
+26980,Whitehorse,2023,since start,even,net,1,2732.1,304.0,11.1,0
+26980,Whitehorse,2023,since start,even,gross,0,2732.1,796.3,29.1,0
+26980,Whitehorse,2023,since start,catch-up,net,0,3051.0,304.0,10.0,0
+26980,Whitehorse,2023,since start,catch-up,gross,0,2986.3,796.3,26.7,0
+26980,Whitehorse,2023,3 years,even,net,0,2732.1,304.0,11.1,0
+26980,Whitehorse,2023,3 years,even,gross,0,2732.1,814.3,29.8,0
+26980,Whitehorse,2023,3 years,catch-up,net,0,3051.0,304.0,10.0,0
+26980,Whitehorse,2023,3 years,catch-up,gross,0,2986.3,814.3,27.3,0
+26980,Whitehorse,2023,12 months,even,net,0,2732.1,232.0,8.5,0
+26980,Whitehorse,2023,12 months,even,gross,0,2732.1,865.0,31.7,0
+26980,Whitehorse,2023,12 months,catch-up,net,0,3051.0,232.0,7.6,0
+26980,Whitehorse,2023,12 months,catch-up,gross,0,2986.3,865.0,29.0,0
+26980,Whitehorse,2024,since start,even,net,0,2833.3,316.4,11.2,0
+26980,Whitehorse,2024,since start,even,gross,0,2833.3,855.6,30.2,0
+26980,Whitehorse,2024,since start,catch-up,net,0,3062.1,316.4,10.3,0
+26980,Whitehorse,2024,since start,catch-up,gross,0,3013.1,855.6,28.4,0
+26980,Whitehorse,2024,3 years,even,net,0,2833.3,304.0,10.7,0
+26980,Whitehorse,2024,3 years,even,gross,0,2833.3,814.3,28.7,0
+26980,Whitehorse,2024,3 years,catch-up,net,0,3062.1,304.0,9.9,0
+26980,Whitehorse,2024,3 years,catch-up,gross,0,3013.1,814.3,27.0,0
+26980,Whitehorse,2024,12 months,even,net,0,2833.3,232.0,8.2,0
+26980,Whitehorse,2024,12 months,even,gross,0,2833.3,865.0,30.5,0
+26980,Whitehorse,2024,12 months,catch-up,net,0,3062.1,232.0,7.6,0
+26980,Whitehorse,2024,12 months,catch-up,gross,0,3013.1,865.0,28.7,0
+27070,Whittlesea,2023,since start,even,net,1,2571.4,2925.2,113.8,1
+27070,Whittlesea,2023,since start,even,gross,0,2571.4,3012.3,117.1,1
+27070,Whittlesea,2023,since start,catch-up,net,0,2525.0,2925.2,115.9,1
+27070,Whittlesea,2023,since start,catch-up,gross,0,2513.5,3012.3,119.8,1
+27070,Whittlesea,2023,3 years,even,net,0,2571.4,2895.0,112.6,1
+27070,Whittlesea,2023,3 years,even,gross,0,2571.4,2983.3,116.0,1
+27070,Whittlesea,2023,3 years,catch-up,net,0,2525.0,2895.0,114.7,1
+27070,Whittlesea,2023,3 years,catch-up,gross,0,2513.5,2983.3,118.7,1
+27070,Whittlesea,2023,12 months,even,net,0,2571.4,2525.0,98.2,0
+27070,Whittlesea,2023,12 months,even,gross,0,2571.4,2608.0,101.4,1
+27070,Whittlesea,2023,12 months,catch-up,net,0,2525.0,2525.0,100.0,1
+27070,Whittlesea,2023,12 months,catch-up,gross,0,2513.5,2608.0,103.8,1
+27070,Whittlesea,2024,since start,even,net,0,2666.7,2843.1,106.6,1
+27070,Whittlesea,2024,since start,even,gross,0,2666.7,2931.1,109.9,1
+27070,Whittlesea,2024,since start,catch-up,net,0,2650.6,2843.1,107.3,1
+27070,Whittlesea,2024,since start,catch-up,gross,0,2642.6,2931.1,110.9,1
+27070,Whittlesea,2024,3 years,even,net,0,2666.7,2895.0,108.6,1
+27070,Whittlesea,2024,3 years,even,gross,0,2666.7,2983.3,111.9,1
+27070,Whittlesea,2024,3 years,catch-up,net,0,2650.6,2895.0,109.2,1
+27070,Whittlesea,2024,3 years,catch-up,gross,0,2642.6,2983.3,112.9,1
+27070,Whittlesea,2024,12 months,even,net,0,2666.7,2525.0,94.7,0
+27070,Whittlesea,2024,12 months,even,gross,0,2666.7,2608.0,97.8,0
+27070,Whittlesea,2024,12 months,catch-up,net,0,2650.6,2525.0,95.3,0
+27070,Whittlesea,2024,12 months,catch-up,gross,0,2642.6,2608.0,98.7,0
+27170,Wodonga,2023,since start,even,net,1,542.9,373.2,68.8,0
+27170,Wodonga,2023,since start,even,gross,0,542.9,396.0,72.9,0
+27170,Wodonga,2023,since start,catch-up,net,0,565.1,373.2,66.0,0
+27170,Wodonga,2023,since start,catch-up,gross,0,562.1,396.0,70.4,0
+27170,Wodonga,2023,3 years,even,net,0,542.9,377.0,69.4,0
+27170,Wodonga,2023,3 years,even,gross,0,542.9,400.3,73.7,0
+27170,Wodonga,2023,3 years,catch-up,net,0,565.1,377.0,66.7,0
+27170,Wodonga,2023,3 years,catch-up,gross,0,562.1,400.3,71.2,0
+27170,Wodonga,2023,12 months,even,net,0,542.9,392.0,72.2,0
+27170,Wodonga,2023,12 months,even,gross,0,542.9,426.0,78.5,0
+27170,Wodonga,2023,12 months,catch-up,net,0,565.1,392.0,69.4,0
+27170,Wodonga,2023,12 months,catch-up,gross,0,562.1,426.0,75.8,0
+27170,Wodonga,2024,since start,even,net,0,563.0,355.6,63.2,0
+27170,Wodonga,2024,since start,even,gross,0,563.0,380.4,67.6,0
+27170,Wodonga,2024,since start,catch-up,net,0,581.8,355.6,61.1,0
+27170,Wodonga,2024,since start,catch-up,gross,0,579.6,380.4,65.6,0
+27170,Wodonga,2024,3 years,even,net,0,563.0,377.0,67.0,0
+27170,Wodonga,2024,3 years,even,gross,0,563.0,400.3,71.1,0
+27170,Wodonga,2024,3 years,catch-up,net,0,581.8,377.0,64.8,0
+27170,Wodonga,2024,3 years,catch-up,gross,0,579.6,400.3,69.1,0
+27170,Wodonga,2024,12 months,even,net,0,563.0,392.0,69.6,0
+27170,Wodonga,2024,12 months,even,gross,0,563.0,426.0,75.7,0
+27170,Wodonga,2024,12 months,catch-up,net,0,581.8,392.0,67.4,0
+27170,Wodonga,2024,12 months,catch-up,gross,0,579.6,426.0,73.5,0
+27260,Wyndham,2023,since start,even,net,1,3535.7,4217.2,119.3,1
+27260,Wyndham,2023,since start,even,gross,0,3535.7,4283.4,121.1,1
+27260,Wyndham,2023,since start,catch-up,net,0,3446.2,4217.2,122.4,1
+27260,Wyndham,2023,since start,catch-up,gross,0,3437.5,4283.4,124.6,1
+27260,Wyndham,2023,3 years,even,net,0,3535.7,4270.0,120.8,1
+27260,Wyndham,2023,3 years,even,gross,0,3535.7,4336.0,122.6,1
+27260,Wyndham,2023,3 years,catch-up,net,0,3446.2,4270.0,123.9,1
+27260,Wyndham,2023,3 years,catch-up,gross,0,3437.5,4336.0,126.1,1
+27260,Wyndham,2023,12 months,even,net,0,3535.7,3933.0,111.2,1
+27260,Wyndham,2023,12 months,even,gross,0,3535.7,4006.0,113.3,1
+27260,Wyndham,2023,12 months,catch-up,net,0,3446.2,3933.0,114.1,1
+27260,Wyndham,2023,12 months,catch-up,gross,0,3437.5,4006.0,116.5,1
+27260,Wyndham,2024,since start,even,net,0,3666.7,4243.1,115.7,1
+27260,Wyndham,2024,since start,even,gross,0,3666.7,4310.7,117.6,1
+27260,Wyndham,2024,since start,catch-up,net,0,3614.3,4243.1,117.4,1
+27260,Wyndham,2024,since start,catch-up,gross,0,3608.1,4310.7,119.5,1
+27260,Wyndham,2024,3 years,even,net,0,3666.7,4270.0,116.5,1
+27260,Wyndham,2024,3 years,even,gross,0,3666.7,4336.0,118.3,1
+27260,Wyndham,2024,3 years,catch-up,net,0,3614.3,4270.0,118.1,1
+27260,Wyndham,2024,3 years,catch-up,gross,0,3608.1,4336.0,120.2,1
+27260,Wyndham,2024,12 months,even,net,0,3666.7,3933.0,107.3,1
+27260,Wyndham,2024,12 months,even,gross,0,3666.7,4006.0,109.3,1
+27260,Wyndham,2024,12 months,catch-up,net,0,3614.3,3933.0,108.8,1
+27260,Wyndham,2024,12 months,catch-up,gross,0,3608.1,4006.0,111.0,1
+27350,Yarra,2023,since start,even,net,1,1571.4,885.8,56.4,0
+27350,Yarra,2023,since start,even,gross,0,1571.4,999.7,63.6,0
+27350,Yarra,2023,since start,catch-up,net,0,1661.5,885.8,53.3,0
+27350,Yarra,2023,since start,catch-up,gross,0,1646.5,999.7,60.7,0
+27350,Yarra,2023,3 years,even,net,0,1571.4,875.3,55.7,0
+27350,Yarra,2023,3 years,even,gross,0,1571.4,993.7,63.2,0
+27350,Yarra,2023,3 years,catch-up,net,0,1661.5,875.3,52.7,0
+27350,Yarra,2023,3 years,catch-up,gross,0,1646.5,993.7,60.4,0
+27350,Yarra,2023,12 months,even,net,0,1571.4,935.0,59.5,0
+27350,Yarra,2023,12 months,even,gross,0,1571.4,1219.0,77.6,0
+27350,Yarra,2023,12 months,catch-up,net,0,1661.5,935.0,56.3,0
+27350,Yarra,2023,12 months,catch-up,gross,0,1646.5,1219.0,74.0,0
+27350,Yarra,2024,since start,even,net,0,1629.6,1098.7,67.4,0
+27350,Yarra,2024,since start,even,gross,0,1629.6,1245.8,76.4,0
+27350,Yarra,2024,since start,catch-up,net,0,1677.9,1098.7,65.5,0
+27350,Yarra,2024,since start,catch-up,gross,0,1664.5,1245.8,74.8,0
+27350,Yarra,2024,3 years,even,net,0,1629.6,875.3,53.7,0
+27350,Yarra,2024,3 years,even,gross,0,1629.6,993.7,61.0,0
+27350,Yarra,2024,3 years,catch-up,net,0,1677.9,875.3,52.2,0
+27350,Yarra,2024,3 years,catch-up,gross,0,1664.5,993.7,59.7,0
+27350,Yarra,2024,12 months,even,net,0,1629.6,935.0,57.4,0
+27350,Yarra,2024,12 months,even,gross,0,1629.6,1219.0,74.8,0
+27350,Yarra,2024,12 months,catch-up,net,0,1677.9,935.0,55.7,0
+27350,Yarra,2024,12 months,catch-up,gross,0,1664.5,1219.0,73.2,0
+27450,Yarra Ranges,2023,since start,even,net,1,892.9,503.1,56.3,0
+27450,Yarra Ranges,2023,since start,even,gross,0,892.9,575.1,64.4,0
+27450,Yarra Ranges,2023,since start,catch-up,net,0,944.0,503.1,53.3,0
+27450,Yarra Ranges,2023,since start,catch-up,gross,0,934.6,575.1,61.5,0
+27450,Yarra Ranges,2023,3 years,even,net,0,892.9,498.7,55.9,0
+27450,Yarra Ranges,2023,3 years,even,gross,0,892.9,572.7,64.1,0
+27450,Yarra Ranges,2023,3 years,catch-up,net,0,944.0,498.7,52.8,0
+27450,Yarra Ranges,2023,3 years,catch-up,gross,0,934.6,572.7,61.3,0
+27450,Yarra Ranges,2023,12 months,even,net,0,892.9,324.0,36.3,0
+27450,Yarra Ranges,2023,12 months,even,gross,0,892.9,399.0,44.7,0
+27450,Yarra Ranges,2023,12 months,catch-up,net,0,944.0,324.0,34.3,0
+27450,Yarra Ranges,2023,12 months,catch-up,gross,0,934.6,399.0,42.7,0
+27450,Yarra Ranges,2024,since start,even,net,0,925.9,513.8,55.5,0
+27450,Yarra Ranges,2024,since start,even,gross,0,925.9,593.8,64.1,0
+27450,Yarra Ranges,2024,since start,catch-up,net,0,963.4,513.8,53.3,0
+27450,Yarra Ranges,2024,since start,catch-up,gross,0,956.1,593.8,62.1,0
+27450,Yarra Ranges,2024,3 years,even,net,0,925.9,498.7,53.9,0
+27450,Yarra Ranges,2024,3 years,even,gross,0,925.9,572.7,61.8,0
+27450,Yarra Ranges,2024,3 years,catch-up,net,0,963.4,498.7,51.8,0
+27450,Yarra Ranges,2024,3 years,catch-up,gross,0,956.1,572.7,59.9,0
+27450,Yarra Ranges,2024,12 months,even,net,0,925.9,324.0,35.0,0
+27450,Yarra Ranges,2024,12 months,even,gross,0,925.9,399.0,43.1,0
+27450,Yarra Ranges,2024,12 months,catch-up,net,0,963.4,324.0,33.6,0
+27450,Yarra Ranges,2024,12 months,catch-up,gross,0,956.1,399.0,41.7,0
+27630,Yarriambiack,2023,since start,even,net,1,10.7,13.2,123.5,1
+27630,Yarriambiack,2023,since start,even,gross,0,10.7,17.5,163.7,1
+27630,Yarriambiack,2023,since start,catch-up,net,0,10.4,13.2,127.4,1
+27630,Yarriambiack,2023,since start,catch-up,gross,0,9.8,17.5,178.6,1
+27630,Yarriambiack,2023,3 years,even,net,0,10.7,12.3,115.1,1
+27630,Yarriambiack,2023,3 years,even,gross,0,10.7,16.7,155.6,1
+27630,Yarriambiack,2023,3 years,catch-up,net,0,10.4,12.3,118.8,1
+27630,Yarriambiack,2023,3 years,catch-up,gross,0,9.8,16.7,169.8,1
+27630,Yarriambiack,2023,12 months,even,net,0,10.7,16.0,149.3,1
+27630,Yarriambiack,2023,12 months,even,gross,0,10.7,17.0,158.7,1
+27630,Yarriambiack,2023,12 months,catch-up,net,0,10.4,16.0,154.1,1
+27630,Yarriambiack,2023,12 months,catch-up,gross,0,9.8,17.0,173.1,1
+27630,Yarriambiack,2024,since start,even,net,0,11.1,14.2,128.0,1
+27630,Yarriambiack,2024,since start,even,gross,0,11.1,17.8,160.0,1
+27630,Yarriambiack,2024,since start,catch-up,net,0,10.8,14.2,131.3,1
+27630,Yarriambiack,2024,since start,catch-up,gross,0,10.5,17.8,169.2,1
+27630,Yarriambiack,2024,3 years,even,net,0,11.1,12.3,111.0,1
+27630,Yarriambiack,2024,3 years,even,gross,0,11.1,16.7,150.0,1
+27630,Yarriambiack,2024,3 years,catch-up,net,0,10.8,12.3,113.9,1
+27630,Yarriambiack,2024,3 years,catch-up,gross,0,10.5,16.7,158.7,1
+27630,Yarriambiack,2024,12 months,even,net,0,11.1,16.0,144.0,1
+27630,Yarriambiack,2024,12 months,even,gross,0,11.1,17.0,153.0,1
+27630,Yarriambiack,2024,12 months,catch-up,net,0,10.8,16.0,147.8,1
+27630,Yarriambiack,2024,12 months,catch-up,gross,0,10.5,17.0,161.8,1
+VIC,All 79 councils,2023,since start,even,net,1,79989.3,47523.1,59.4,0
+VIC,All 79 councils,2023,since start,even,gross,0,79989.3,54979.1,68.7,0
+VIC,All 79 councils,2023,since start,catch-up,net,0,84252.5,47523.1,56.4,0
+VIC,All 79 councils,2023,since start,catch-up,gross,0,83273.5,54979.1,66.0,0
+VIC,All 79 councils,2023,3 years,even,net,0,79989.3,47282.3,59.1,0
+VIC,All 79 councils,2023,3 years,even,gross,0,79989.3,54869.7,68.6,0
+VIC,All 79 councils,2023,3 years,catch-up,net,0,84252.5,47282.3,56.1,0
+VIC,All 79 councils,2023,3 years,catch-up,gross,0,83273.5,54869.7,65.9,0
+VIC,All 79 councils,2023,12 months,even,net,0,79989.3,47688.0,59.6,0
+VIC,All 79 councils,2023,12 months,even,gross,0,79989.3,55517.0,69.4,0
+VIC,All 79 councils,2023,12 months,catch-up,net,0,84252.5,47688.0,56.6,0
+VIC,All 79 councils,2023,12 months,catch-up,gross,0,83273.5,55517.0,66.7,0
+VIC,All 79 councils,2024,since start,even,net,0,82951.9,48484.9,58.4,0
+VIC,All 79 councils,2024,since start,even,gross,0,82951.9,56342.7,67.9,0
+VIC,All 79 councils,2024,since start,catch-up,net,0,86085.2,48484.9,56.3,0
+VIC,All 79 councils,2024,since start,catch-up,gross,0,85370.9,56342.7,66.0,0
+VIC,All 79 councils,2024,3 years,even,net,0,82951.9,47282.3,57.0,0
+VIC,All 79 councils,2024,3 years,even,gross,0,82951.9,54869.7,66.1,0
+VIC,All 79 councils,2024,3 years,catch-up,net,0,86085.2,47282.3,54.9,0
+VIC,All 79 councils,2024,3 years,catch-up,gross,0,85370.9,54869.7,64.3,0
+VIC,All 79 councils,2024,12 months,even,net,0,82951.9,47688.0,57.5,0
+VIC,All 79 councils,2024,12 months,even,gross,0,82951.9,55517.0,66.9,0
+VIC,All 79 councils,2024,12 months,catch-up,net,0,86085.2,47688.0,55.4,0
+VIC,All 79 councils,2024,12 months,catch-up,gross,0,85370.9,55517.0,65.0,0

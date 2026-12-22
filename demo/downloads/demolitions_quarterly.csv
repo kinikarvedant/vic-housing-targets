@@ -1,0 +1,1028 @@
+code,council,quarter,homes,houses,other_dwellings
+20110,Alpine,2023-3,1,1,0
+20110,Alpine,2023-4,4,4,0
+20110,Alpine,2024-1,1,1,0
+20110,Alpine,2024-2,1,1,0
+20110,Alpine,2024-3,1,1,0
+20110,Alpine,2024-4,1,1,0
+20110,Alpine,2025-1,1,1,0
+20110,Alpine,2025-2,3,3,0
+20110,Alpine,2025-3,3,3,0
+20110,Alpine,2025-4,2,2,0
+20110,Alpine,2026-1,2,2,0
+20110,Alpine,2026-2,1,1,0
+20110,Alpine,2026-3,2,2,0
+20260,Ararat,2023-3,4,4,0
+20260,Ararat,2023-4,1,1,0
+20260,Ararat,2024-1,0,0,0
+20260,Ararat,2024-2,2,2,0
+20260,Ararat,2024-3,5,5,0
+20260,Ararat,2024-4,2,2,0
+20260,Ararat,2025-1,2,2,0
+20260,Ararat,2025-2,1,1,0
+20260,Ararat,2025-3,3,3,0
+20260,Ararat,2025-4,2,2,0
+20260,Ararat,2026-1,3,3,0
+20260,Ararat,2026-2,2,2,0
+20260,Ararat,2026-3,2,2,0
+20570,Ballarat,2023-3,44,44,0
+20570,Ballarat,2023-4,14,14,0
+20570,Ballarat,2024-1,12,12,0
+20570,Ballarat,2024-2,13,13,0
+20570,Ballarat,2024-3,9,7,2
+20570,Ballarat,2024-4,14,14,0
+20570,Ballarat,2025-1,9,9,0
+20570,Ballarat,2025-2,10,10,0
+20570,Ballarat,2025-3,17,17,0
+20570,Ballarat,2025-4,11,11,0
+20570,Ballarat,2026-1,12,12,0
+20570,Ballarat,2026-2,16,16,0
+20570,Ballarat,2026-3,14,14,0
+20660,Banyule,2023-3,44,44,0
+20660,Banyule,2023-4,61,61,0
+20660,Banyule,2024-1,54,54,0
+20660,Banyule,2024-2,70,70,0
+20660,Banyule,2024-3,41,41,0
+20660,Banyule,2024-4,53,51,2
+20660,Banyule,2025-1,52,52,0
+20660,Banyule,2025-2,57,57,0
+20660,Banyule,2025-3,76,53,23
+20660,Banyule,2025-4,64,64,0
+20660,Banyule,2026-1,52,52,0
+20660,Banyule,2026-2,63,60,3
+20660,Banyule,2026-3,62,62,0
+20740,Bass Coast,2023-3,10,10,0
+20740,Bass Coast,2023-4,14,14,0
+20740,Bass Coast,2024-1,15,15,0
+20740,Bass Coast,2024-2,20,20,0
+20740,Bass Coast,2024-3,18,18,0
+20740,Bass Coast,2024-4,18,18,0
+20740,Bass Coast,2025-1,17,17,0
+20740,Bass Coast,2025-2,14,14,0
+20740,Bass Coast,2025-3,15,15,0
+20740,Bass Coast,2025-4,21,21,0
+20740,Bass Coast,2026-1,12,12,0
+20740,Bass Coast,2026-2,16,16,0
+20740,Bass Coast,2026-3,13,13,0
+20830,Baw Baw,2023-3,8,8,0
+20830,Baw Baw,2023-4,7,7,0
+20830,Baw Baw,2024-1,4,4,0
+20830,Baw Baw,2024-2,8,8,0
+20830,Baw Baw,2024-3,8,8,0
+20830,Baw Baw,2024-4,6,6,0
+20830,Baw Baw,2025-1,3,3,0
+20830,Baw Baw,2025-2,7,7,0
+20830,Baw Baw,2025-3,9,9,0
+20830,Baw Baw,2025-4,11,11,0
+20830,Baw Baw,2026-1,4,4,0
+20830,Baw Baw,2026-2,7,7,0
+20830,Baw Baw,2026-3,7,7,0
+20910,Bayside,2023-3,51,51,0
+20910,Bayside,2023-4,65,65,0
+20910,Bayside,2024-1,66,66,0
+20910,Bayside,2024-2,68,62,6
+20910,Bayside,2024-3,73,73,0
+20910,Bayside,2024-4,59,59,0
+20910,Bayside,2025-1,53,53,0
+20910,Bayside,2025-2,64,59,5
+20910,Bayside,2025-3,48,48,0
+20910,Bayside,2025-4,65,65,0
+20910,Bayside,2026-1,77,77,0
+20910,Bayside,2026-2,49,49,0
+20910,Bayside,2026-3,59,59,0
+21010,Benalla,2023-3,0,0,0
+21010,Benalla,2023-4,2,2,0
+21010,Benalla,2024-1,0,0,0
+21010,Benalla,2024-2,3,3,0
+21010,Benalla,2024-3,2,2,0
+21010,Benalla,2024-4,0,0,0
+21010,Benalla,2025-1,0,0,0
+21010,Benalla,2025-2,21,21,0
+21010,Benalla,2025-3,0,0,0
+21010,Benalla,2025-4,2,2,0
+21010,Benalla,2026-1,2,2,0
+21010,Benalla,2026-2,2,2,0
+21010,Benalla,2026-3,1,1,0
+21110,Boroondara,2023-3,81,81,0
+21110,Boroondara,2023-4,106,106,0
+21110,Boroondara,2024-1,99,99,0
+21110,Boroondara,2024-2,113,113,0
+21110,Boroondara,2024-3,129,127,2
+21110,Boroondara,2024-4,135,135,0
+21110,Boroondara,2025-1,114,114,0
+21110,Boroondara,2025-2,142,136,6
+21110,Boroondara,2025-3,155,113,42
+21110,Boroondara,2025-4,132,116,16
+21110,Boroondara,2026-1,115,115,0
+21110,Boroondara,2026-2,116,116,0
+21110,Boroondara,2026-3,86,86,0
+21180,Brimbank,2023-3,25,25,0
+21180,Brimbank,2023-4,34,34,0
+21180,Brimbank,2024-1,33,33,0
+21180,Brimbank,2024-2,41,41,0
+21180,Brimbank,2024-3,29,27,2
+21180,Brimbank,2024-4,35,35,0
+21180,Brimbank,2025-1,33,33,0
+21180,Brimbank,2025-2,35,35,0
+21180,Brimbank,2025-3,28,28,0
+21180,Brimbank,2025-4,47,47,0
+21180,Brimbank,2026-1,40,40,0
+21180,Brimbank,2026-2,55,43,12
+21180,Brimbank,2026-3,53,53,0
+21270,Buloke,2023-3,2,2,0
+21270,Buloke,2023-4,1,1,0
+21270,Buloke,2024-1,0,0,0
+21270,Buloke,2024-2,0,0,0
+21270,Buloke,2024-3,4,4,0
+21270,Buloke,2024-4,1,1,0
+21270,Buloke,2025-1,0,0,0
+21270,Buloke,2025-2,0,0,0
+21270,Buloke,2025-3,2,2,0
+21270,Buloke,2025-4,0,0,0
+21270,Buloke,2026-1,0,0,0
+21270,Buloke,2026-2,1,1,0
+21270,Buloke,2026-3,0,0,0
+21370,Campaspe,2023-3,6,6,0
+21370,Campaspe,2023-4,12,12,0
+21370,Campaspe,2024-1,3,3,0
+21370,Campaspe,2024-2,3,3,0
+21370,Campaspe,2024-3,17,17,0
+21370,Campaspe,2024-4,5,5,0
+21370,Campaspe,2025-1,7,7,0
+21370,Campaspe,2025-2,8,8,0
+21370,Campaspe,2025-3,5,5,0
+21370,Campaspe,2025-4,11,11,0
+21370,Campaspe,2026-1,4,4,0
+21370,Campaspe,2026-2,6,6,0
+21370,Campaspe,2026-3,4,4,0
+21450,Cardinia,2023-3,7,7,0
+21450,Cardinia,2023-4,8,8,0
+21450,Cardinia,2024-1,4,4,0
+21450,Cardinia,2024-2,9,9,0
+21450,Cardinia,2024-3,11,11,0
+21450,Cardinia,2024-4,14,14,0
+21450,Cardinia,2025-1,20,10,10
+21450,Cardinia,2025-2,9,9,0
+21450,Cardinia,2025-3,4,4,0
+21450,Cardinia,2025-4,13,13,0
+21450,Cardinia,2026-1,10,10,0
+21450,Cardinia,2026-2,7,7,0
+21450,Cardinia,2026-3,10,10,0
+21610,Casey,2023-3,38,38,0
+21610,Casey,2023-4,30,30,0
+21610,Casey,2024-1,18,18,0
+21610,Casey,2024-2,45,45,0
+21610,Casey,2024-3,53,53,0
+21610,Casey,2024-4,30,30,0
+21610,Casey,2025-1,48,48,0
+21610,Casey,2025-2,41,41,0
+21610,Casey,2025-3,51,51,0
+21610,Casey,2025-4,40,40,0
+21610,Casey,2026-1,46,46,0
+21610,Casey,2026-2,41,39,2
+21610,Casey,2026-3,47,47,0
+21670,Central Goldfields,2023-3,1,1,0
+21670,Central Goldfields,2023-4,3,3,0
+21670,Central Goldfields,2024-1,0,0,0
+21670,Central Goldfields,2024-2,1,1,0
+21670,Central Goldfields,2024-3,0,0,0
+21670,Central Goldfields,2024-4,1,1,0
+21670,Central Goldfields,2025-1,1,1,0
+21670,Central Goldfields,2025-2,1,1,0
+21670,Central Goldfields,2025-3,0,0,0
+21670,Central Goldfields,2025-4,0,0,0
+21670,Central Goldfields,2026-1,0,0,0
+21670,Central Goldfields,2026-2,0,0,0
+21670,Central Goldfields,2026-3,0,0,0
+21750,Colac Otway,2023-3,6,6,0
+21750,Colac Otway,2023-4,4,4,0
+21750,Colac Otway,2024-1,3,3,0
+21750,Colac Otway,2024-2,8,8,0
+21750,Colac Otway,2024-3,1,1,0
+21750,Colac Otway,2024-4,2,2,0
+21750,Colac Otway,2025-1,4,4,0
+21750,Colac Otway,2025-2,7,7,0
+21750,Colac Otway,2025-3,8,8,0
+21750,Colac Otway,2025-4,5,5,0
+21750,Colac Otway,2026-1,3,3,0
+21750,Colac Otway,2026-2,7,7,0
+21750,Colac Otway,2026-3,1,1,0
+21830,Corangamite,2023-3,2,2,0
+21830,Corangamite,2023-4,3,3,0
+21830,Corangamite,2024-1,4,4,0
+21830,Corangamite,2024-2,4,4,0
+21830,Corangamite,2024-3,2,2,0
+21830,Corangamite,2024-4,3,3,0
+21830,Corangamite,2025-1,6,6,0
+21830,Corangamite,2025-2,2,2,0
+21830,Corangamite,2025-3,6,6,0
+21830,Corangamite,2025-4,4,4,0
+21830,Corangamite,2026-1,1,1,0
+21830,Corangamite,2026-2,2,2,0
+21830,Corangamite,2026-3,3,3,0
+21890,Darebin,2023-3,38,38,0
+21890,Darebin,2023-4,61,54,7
+21890,Darebin,2024-1,62,62,0
+21890,Darebin,2024-2,73,73,0
+21890,Darebin,2024-3,76,76,0
+21890,Darebin,2024-4,66,66,0
+21890,Darebin,2025-1,62,62,0
+21890,Darebin,2025-2,58,58,0
+21890,Darebin,2025-3,77,73,4
+21890,Darebin,2025-4,62,62,0
+21890,Darebin,2026-1,68,68,0
+21890,Darebin,2026-2,82,81,1
+21890,Darebin,2026-3,69,69,0
+22110,East Gippsland,2023-3,9,9,0
+22110,East Gippsland,2023-4,6,6,0
+22110,East Gippsland,2024-1,3,3,0
+22110,East Gippsland,2024-2,3,3,0
+22110,East Gippsland,2024-3,10,10,0
+22110,East Gippsland,2024-4,4,4,0
+22110,East Gippsland,2025-1,3,3,0
+22110,East Gippsland,2025-2,7,7,0
+22110,East Gippsland,2025-3,11,11,0
+22110,East Gippsland,2025-4,2,2,0
+22110,East Gippsland,2026-1,6,6,0
+22110,East Gippsland,2026-2,3,3,0
+22110,East Gippsland,2026-3,7,7,0
+22170,Frankston,2023-3,21,21,0
+22170,Frankston,2023-4,25,25,0
+22170,Frankston,2024-1,19,19,0
+22170,Frankston,2024-2,16,16,0
+22170,Frankston,2024-3,26,26,0
+22170,Frankston,2024-4,31,31,0
+22170,Frankston,2025-1,27,27,0
+22170,Frankston,2025-2,23,21,2
+22170,Frankston,2025-3,33,33,0
+22170,Frankston,2025-4,24,24,0
+22170,Frankston,2026-1,16,16,0
+22170,Frankston,2026-2,20,20,0
+22170,Frankston,2026-3,25,25,0
+22250,Gannawarra,2023-3,3,3,0
+22250,Gannawarra,2023-4,3,3,0
+22250,Gannawarra,2024-1,4,4,0
+22250,Gannawarra,2024-2,0,0,0
+22250,Gannawarra,2024-3,3,3,0
+22250,Gannawarra,2024-4,0,0,0
+22250,Gannawarra,2025-1,1,1,0
+22250,Gannawarra,2025-2,0,0,0
+22250,Gannawarra,2025-3,2,2,0
+22250,Gannawarra,2025-4,2,2,0
+22250,Gannawarra,2026-1,1,1,0
+22250,Gannawarra,2026-2,0,0,0
+22250,Gannawarra,2026-3,1,1,0
+22310,Glen Eira,2023-3,63,63,0
+22310,Glen Eira,2023-4,60,60,0
+22310,Glen Eira,2024-1,80,80,0
+22310,Glen Eira,2024-2,73,71,2
+22310,Glen Eira,2024-3,78,78,0
+22310,Glen Eira,2024-4,83,83,0
+22310,Glen Eira,2025-1,70,68,2
+22310,Glen Eira,2025-2,69,69,0
+22310,Glen Eira,2025-3,72,72,0
+22310,Glen Eira,2025-4,83,83,0
+22310,Glen Eira,2026-1,84,84,0
+22310,Glen Eira,2026-2,63,63,0
+22310,Glen Eira,2026-3,84,84,0
+22410,Glenelg,2023-3,2,2,0
+22410,Glenelg,2023-4,1,1,0
+22410,Glenelg,2024-1,0,0,0
+22410,Glenelg,2024-2,4,4,0
+22410,Glenelg,2024-3,1,1,0
+22410,Glenelg,2024-4,1,1,0
+22410,Glenelg,2025-1,4,4,0
+22410,Glenelg,2025-2,2,2,0
+22410,Glenelg,2025-3,0,0,0
+22410,Glenelg,2025-4,2,2,0
+22410,Glenelg,2026-1,1,1,0
+22410,Glenelg,2026-2,2,2,0
+22410,Glenelg,2026-3,1,1,0
+22490,Golden Plains,2023-3,0,0,0
+22490,Golden Plains,2023-4,1,1,0
+22490,Golden Plains,2024-1,4,4,0
+22490,Golden Plains,2024-2,0,0,0
+22490,Golden Plains,2024-3,2,2,0
+22490,Golden Plains,2024-4,1,1,0
+22490,Golden Plains,2025-1,0,0,0
+22490,Golden Plains,2025-2,1,1,0
+22490,Golden Plains,2025-3,2,2,0
+22490,Golden Plains,2025-4,4,4,0
+22490,Golden Plains,2026-1,1,1,0
+22490,Golden Plains,2026-2,1,1,0
+22490,Golden Plains,2026-3,4,4,0
+22620,Greater Bendigo,2023-3,18,18,0
+22620,Greater Bendigo,2023-4,45,15,30
+22620,Greater Bendigo,2024-1,10,10,0
+22620,Greater Bendigo,2024-2,15,15,0
+22620,Greater Bendigo,2024-3,11,11,0
+22620,Greater Bendigo,2024-4,22,22,0
+22620,Greater Bendigo,2025-1,6,6,0
+22620,Greater Bendigo,2025-2,16,16,0
+22620,Greater Bendigo,2025-3,37,37,0
+22620,Greater Bendigo,2025-4,12,12,0
+22620,Greater Bendigo,2026-1,15,15,0
+22620,Greater Bendigo,2026-2,21,21,0
+22620,Greater Bendigo,2026-3,16,16,0
+22670,Greater Dandenong,2023-3,43,43,0
+22670,Greater Dandenong,2023-4,45,43,2
+22670,Greater Dandenong,2024-1,48,48,0
+22670,Greater Dandenong,2024-2,50,50,0
+22670,Greater Dandenong,2024-3,45,45,0
+22670,Greater Dandenong,2024-4,40,40,0
+22670,Greater Dandenong,2025-1,47,47,0
+22670,Greater Dandenong,2025-2,41,41,0
+22670,Greater Dandenong,2025-3,44,44,0
+22670,Greater Dandenong,2025-4,38,38,0
+22670,Greater Dandenong,2026-1,47,47,0
+22670,Greater Dandenong,2026-2,100,100,0
+22670,Greater Dandenong,2026-3,39,39,0
+22750,Greater Geelong,2023-3,65,59,6
+22750,Greater Geelong,2023-4,49,45,4
+22750,Greater Geelong,2024-1,57,47,10
+22750,Greater Geelong,2024-2,66,66,0
+22750,Greater Geelong,2024-3,51,51,0
+22750,Greater Geelong,2024-4,95,77,18
+22750,Greater Geelong,2025-1,60,60,0
+22750,Greater Geelong,2025-2,81,81,0
+22750,Greater Geelong,2025-3,79,79,0
+22750,Greater Geelong,2025-4,66,60,6
+22750,Greater Geelong,2026-1,45,45,0
+22750,Greater Geelong,2026-2,56,56,0
+22750,Greater Geelong,2026-3,88,84,4
+22830,Greater Shepparton,2023-3,15,15,0
+22830,Greater Shepparton,2023-4,9,9,0
+22830,Greater Shepparton,2024-1,13,13,0
+22830,Greater Shepparton,2024-2,11,11,0
+22830,Greater Shepparton,2024-3,19,19,0
+22830,Greater Shepparton,2024-4,16,14,2
+22830,Greater Shepparton,2025-1,7,7,0
+22830,Greater Shepparton,2025-2,7,7,0
+22830,Greater Shepparton,2025-3,20,20,0
+22830,Greater Shepparton,2025-4,5,5,0
+22830,Greater Shepparton,2026-1,9,9,0
+22830,Greater Shepparton,2026-2,7,5,2
+22830,Greater Shepparton,2026-3,11,11,0
+22910,Hepburn,2023-3,2,2,0
+22910,Hepburn,2023-4,1,1,0
+22910,Hepburn,2024-1,3,3,0
+22910,Hepburn,2024-2,4,4,0
+22910,Hepburn,2024-3,1,1,0
+22910,Hepburn,2024-4,3,3,0
+22910,Hepburn,2025-1,1,1,0
+22910,Hepburn,2025-2,0,0,0
+22910,Hepburn,2025-3,0,0,0
+22910,Hepburn,2025-4,0,0,0
+22910,Hepburn,2026-1,2,2,0
+22910,Hepburn,2026-2,1,1,0
+22910,Hepburn,2026-3,2,2,0
+22980,Hindmarsh,2023-3,2,2,0
+22980,Hindmarsh,2023-4,2,2,0
+22980,Hindmarsh,2024-1,1,1,0
+22980,Hindmarsh,2024-2,0,0,0
+22980,Hindmarsh,2024-3,1,1,0
+22980,Hindmarsh,2024-4,0,0,0
+22980,Hindmarsh,2025-1,0,0,0
+22980,Hindmarsh,2025-2,0,0,0
+22980,Hindmarsh,2025-3,1,1,0
+22980,Hindmarsh,2025-4,0,0,0
+22980,Hindmarsh,2026-1,0,0,0
+22980,Hindmarsh,2026-2,0,0,0
+22980,Hindmarsh,2026-3,0,0,0
+23110,Hobsons Bay,2023-3,46,46,0
+23110,Hobsons Bay,2023-4,40,40,0
+23110,Hobsons Bay,2024-1,46,46,0
+23110,Hobsons Bay,2024-2,50,50,0
+23110,Hobsons Bay,2024-3,54,54,0
+23110,Hobsons Bay,2024-4,45,45,0
+23110,Hobsons Bay,2025-1,35,35,0
+23110,Hobsons Bay,2025-2,77,60,17
+23110,Hobsons Bay,2025-3,58,58,0
+23110,Hobsons Bay,2025-4,66,66,0
+23110,Hobsons Bay,2026-1,48,48,0
+23110,Hobsons Bay,2026-2,50,50,0
+23110,Hobsons Bay,2026-3,54,54,0
+23190,Horsham,2023-3,2,2,0
+23190,Horsham,2023-4,1,1,0
+23190,Horsham,2024-1,5,5,0
+23190,Horsham,2024-2,0,0,0
+23190,Horsham,2024-3,4,4,0
+23190,Horsham,2024-4,0,0,0
+23190,Horsham,2025-1,7,7,0
+23190,Horsham,2025-2,7,7,0
+23190,Horsham,2025-3,4,4,0
+23190,Horsham,2025-4,3,3,0
+23190,Horsham,2026-1,10,10,0
+23190,Horsham,2026-2,7,7,0
+23190,Horsham,2026-3,5,5,0
+23270,Hume,2023-3,32,32,0
+23270,Hume,2023-4,24,24,0
+23270,Hume,2024-1,34,34,0
+23270,Hume,2024-2,38,38,0
+23270,Hume,2024-3,32,32,0
+23270,Hume,2024-4,25,25,0
+23270,Hume,2025-1,24,24,0
+23270,Hume,2025-2,21,21,0
+23270,Hume,2025-3,22,22,0
+23270,Hume,2025-4,22,22,0
+23270,Hume,2026-1,25,25,0
+23270,Hume,2026-2,23,23,0
+23270,Hume,2026-3,34,34,0
+23350,Indigo,2023-3,4,4,0
+23350,Indigo,2023-4,1,1,0
+23350,Indigo,2024-1,1,1,0
+23350,Indigo,2024-2,2,2,0
+23350,Indigo,2024-3,1,1,0
+23350,Indigo,2024-4,1,1,0
+23350,Indigo,2025-1,1,1,0
+23350,Indigo,2025-2,2,2,0
+23350,Indigo,2025-3,0,0,0
+23350,Indigo,2025-4,2,2,0
+23350,Indigo,2026-1,3,3,0
+23350,Indigo,2026-2,3,3,0
+23350,Indigo,2026-3,2,2,0
+23430,Kingston,2023-3,59,59,0
+23430,Kingston,2023-4,67,67,0
+23430,Kingston,2024-1,65,65,0
+23430,Kingston,2024-2,52,45,7
+23430,Kingston,2024-3,58,58,0
+23430,Kingston,2024-4,66,66,0
+23430,Kingston,2025-1,62,62,0
+23430,Kingston,2025-2,60,60,0
+23430,Kingston,2025-3,56,56,0
+23430,Kingston,2025-4,49,49,0
+23430,Kingston,2026-1,62,62,0
+23430,Kingston,2026-2,54,54,0
+23430,Kingston,2026-3,61,61,0
+23670,Knox,2023-3,27,27,0
+23670,Knox,2023-4,34,34,0
+23670,Knox,2024-1,45,45,0
+23670,Knox,2024-2,59,59,0
+23670,Knox,2024-3,45,45,0
+23670,Knox,2024-4,51,49,2
+23670,Knox,2025-1,47,47,0
+23670,Knox,2025-2,60,60,0
+23670,Knox,2025-3,60,60,0
+23670,Knox,2025-4,55,55,0
+23670,Knox,2026-1,63,60,3
+23670,Knox,2026-2,54,54,0
+23670,Knox,2026-3,53,53,0
+23810,Latrobe,2023-3,10,10,0
+23810,Latrobe,2023-4,8,8,0
+23810,Latrobe,2024-1,7,7,0
+23810,Latrobe,2024-2,5,5,0
+23810,Latrobe,2024-3,4,4,0
+23810,Latrobe,2024-4,4,4,0
+23810,Latrobe,2025-1,13,11,2
+23810,Latrobe,2025-2,12,12,0
+23810,Latrobe,2025-3,13,13,0
+23810,Latrobe,2025-4,11,11,0
+23810,Latrobe,2026-1,9,9,0
+23810,Latrobe,2026-2,24,18,6
+23810,Latrobe,2026-3,18,14,4
+23940,Loddon,2023-3,2,2,0
+23940,Loddon,2023-4,0,0,0
+23940,Loddon,2024-1,0,0,0
+23940,Loddon,2024-2,1,1,0
+23940,Loddon,2024-3,2,2,0
+23940,Loddon,2024-4,0,0,0
+23940,Loddon,2025-1,1,1,0
+23940,Loddon,2025-2,3,3,0
+23940,Loddon,2025-3,2,2,0
+23940,Loddon,2025-4,2,2,0
+23940,Loddon,2026-1,0,0,0
+23940,Loddon,2026-2,0,0,0
+23940,Loddon,2026-3,0,0,0
+24130,Macedon Ranges,2023-3,5,5,0
+24130,Macedon Ranges,2023-4,6,6,0
+24130,Macedon Ranges,2024-1,10,10,0
+24130,Macedon Ranges,2024-2,7,7,0
+24130,Macedon Ranges,2024-3,4,4,0
+24130,Macedon Ranges,2024-4,6,6,0
+24130,Macedon Ranges,2025-1,3,3,0
+24130,Macedon Ranges,2025-2,5,5,0
+24130,Macedon Ranges,2025-3,10,10,0
+24130,Macedon Ranges,2025-4,6,6,0
+24130,Macedon Ranges,2026-1,13,13,0
+24130,Macedon Ranges,2026-2,10,10,0
+24130,Macedon Ranges,2026-3,6,6,0
+24210,Manningham,2023-3,56,56,0
+24210,Manningham,2023-4,65,65,0
+24210,Manningham,2024-1,68,68,0
+24210,Manningham,2024-2,66,66,0
+24210,Manningham,2024-3,45,45,0
+24210,Manningham,2024-4,68,68,0
+24210,Manningham,2025-1,57,57,0
+24210,Manningham,2025-2,69,69,0
+24210,Manningham,2025-3,73,73,0
+24210,Manningham,2025-4,77,77,0
+24210,Manningham,2026-1,64,64,0
+24210,Manningham,2026-2,51,51,0
+24210,Manningham,2026-3,60,60,0
+24250,Mansfield,2023-3,1,1,0
+24250,Mansfield,2023-4,0,0,0
+24250,Mansfield,2024-1,2,2,0
+24250,Mansfield,2024-2,1,1,0
+24250,Mansfield,2024-3,5,5,0
+24250,Mansfield,2024-4,2,2,0
+24250,Mansfield,2025-1,1,1,0
+24250,Mansfield,2025-2,2,2,0
+24250,Mansfield,2025-3,1,1,0
+24250,Mansfield,2025-4,1,1,0
+24250,Mansfield,2026-1,1,1,0
+24250,Mansfield,2026-2,3,3,0
+24250,Mansfield,2026-3,0,0,0
+24330,Maribyrnong,2023-3,27,27,0
+24330,Maribyrnong,2023-4,26,26,0
+24330,Maribyrnong,2024-1,33,33,0
+24330,Maribyrnong,2024-2,48,48,0
+24330,Maribyrnong,2024-3,33,33,0
+24330,Maribyrnong,2024-4,39,39,0
+24330,Maribyrnong,2025-1,30,30,0
+24330,Maribyrnong,2025-2,25,25,0
+24330,Maribyrnong,2025-3,38,38,0
+24330,Maribyrnong,2025-4,34,34,0
+24330,Maribyrnong,2026-1,31,31,0
+24330,Maribyrnong,2026-2,33,33,0
+24330,Maribyrnong,2026-3,34,34,0
+24410,Maroondah,2023-3,20,20,0
+24410,Maroondah,2023-4,25,25,0
+24410,Maroondah,2024-1,31,31,0
+24410,Maroondah,2024-2,43,35,8
+24410,Maroondah,2024-3,31,31,0
+24410,Maroondah,2024-4,35,35,0
+24410,Maroondah,2025-1,33,33,0
+24410,Maroondah,2025-2,29,27,2
+24410,Maroondah,2025-3,25,25,0
+24410,Maroondah,2025-4,30,30,0
+24410,Maroondah,2026-1,40,40,0
+24410,Maroondah,2026-2,38,38,0
+24410,Maroondah,2026-3,43,43,0
+24600,Melbourne,2023-3,1,1,0
+24600,Melbourne,2023-4,0,0,0
+24600,Melbourne,2024-1,2,2,0
+24600,Melbourne,2024-2,0,0,0
+24600,Melbourne,2024-3,3,3,0
+24600,Melbourne,2024-4,25,1,24
+24600,Melbourne,2025-1,197,1,196
+24600,Melbourne,2025-2,146,2,144
+24600,Melbourne,2025-3,1,1,0
+24600,Melbourne,2025-4,1,1,0
+24600,Melbourne,2026-1,0,0,0
+24600,Melbourne,2026-2,25,5,20
+24600,Melbourne,2026-3,3,1,2
+24650,Melton,2023-3,6,6,0
+24650,Melton,2023-4,5,5,0
+24650,Melton,2024-1,9,9,0
+24650,Melton,2024-2,8,8,0
+24650,Melton,2024-3,11,11,0
+24650,Melton,2024-4,10,10,0
+24650,Melton,2025-1,11,11,0
+24650,Melton,2025-2,13,13,0
+24650,Melton,2025-3,13,13,0
+24650,Melton,2025-4,11,11,0
+24650,Melton,2026-1,8,8,0
+24650,Melton,2026-2,16,16,0
+24650,Melton,2026-3,16,16,0
+24700,Merri-bek,2023-3,57,57,0
+24700,Merri-bek,2023-4,63,60,3
+24700,Merri-bek,2024-1,59,59,0
+24700,Merri-bek,2024-2,88,88,0
+24700,Merri-bek,2024-3,84,82,2
+24700,Merri-bek,2024-4,97,95,2
+24700,Merri-bek,2025-1,73,73,0
+24700,Merri-bek,2025-2,98,94,4
+24700,Merri-bek,2025-3,80,80,0
+24700,Merri-bek,2025-4,83,83,0
+24700,Merri-bek,2026-1,103,103,0
+24700,Merri-bek,2026-2,102,102,0
+24700,Merri-bek,2026-3,126,96,30
+24780,Mildura,2023-3,19,19,0
+24780,Mildura,2023-4,8,8,0
+24780,Mildura,2024-1,15,11,4
+24780,Mildura,2024-2,7,7,0
+24780,Mildura,2024-3,7,7,0
+24780,Mildura,2024-4,9,9,0
+24780,Mildura,2025-1,4,4,0
+24780,Mildura,2025-2,7,7,0
+24780,Mildura,2025-3,7,7,0
+24780,Mildura,2025-4,9,9,0
+24780,Mildura,2026-1,3,3,0
+24780,Mildura,2026-2,8,8,0
+24780,Mildura,2026-3,9,9,0
+24850,Mitchell,2023-3,5,5,0
+24850,Mitchell,2023-4,6,6,0
+24850,Mitchell,2024-1,5,5,0
+24850,Mitchell,2024-2,2,2,0
+24850,Mitchell,2024-3,10,8,2
+24850,Mitchell,2024-4,4,4,0
+24850,Mitchell,2025-1,12,12,0
+24850,Mitchell,2025-2,7,7,0
+24850,Mitchell,2025-3,5,5,0
+24850,Mitchell,2025-4,10,10,0
+24850,Mitchell,2026-1,8,8,0
+24850,Mitchell,2026-2,6,6,0
+24850,Mitchell,2026-3,1,1,0
+24900,Moira,2023-3,3,3,0
+24900,Moira,2023-4,5,5,0
+24900,Moira,2024-1,3,3,0
+24900,Moira,2024-2,6,6,0
+24900,Moira,2024-3,4,4,0
+24900,Moira,2024-4,6,6,0
+24900,Moira,2025-1,8,8,0
+24900,Moira,2025-2,4,4,0
+24900,Moira,2025-3,9,9,0
+24900,Moira,2025-4,8,8,0
+24900,Moira,2026-1,4,4,0
+24900,Moira,2026-2,5,5,0
+24900,Moira,2026-3,4,4,0
+24970,Monash,2023-3,113,113,0
+24970,Monash,2023-4,151,146,5
+24970,Monash,2024-1,168,166,2
+24970,Monash,2024-2,142,142,0
+24970,Monash,2024-3,151,149,2
+24970,Monash,2024-4,173,173,0
+24970,Monash,2025-1,139,139,0
+24970,Monash,2025-2,184,182,2
+24970,Monash,2025-3,198,198,0
+24970,Monash,2025-4,166,166,0
+24970,Monash,2026-1,160,160,0
+24970,Monash,2026-2,173,169,4
+24970,Monash,2026-3,163,163,0
+25060,Moonee Valley,2023-3,59,59,0
+25060,Moonee Valley,2023-4,77,75,2
+25060,Moonee Valley,2024-1,75,75,0
+25060,Moonee Valley,2024-2,74,74,0
+25060,Moonee Valley,2024-3,85,85,0
+25060,Moonee Valley,2024-4,71,71,0
+25060,Moonee Valley,2025-1,57,57,0
+25060,Moonee Valley,2025-2,440,80,360
+25060,Moonee Valley,2025-3,80,76,4
+25060,Moonee Valley,2025-4,100,100,0
+25060,Moonee Valley,2026-1,85,85,0
+25060,Moonee Valley,2026-2,108,108,0
+25060,Moonee Valley,2026-3,89,87,2
+25150,Moorabool,2023-3,3,3,0
+25150,Moorabool,2023-4,1,1,0
+25150,Moorabool,2024-1,2,2,0
+25150,Moorabool,2024-2,3,3,0
+25150,Moorabool,2024-3,5,5,0
+25150,Moorabool,2024-4,4,4,0
+25150,Moorabool,2025-1,2,2,0
+25150,Moorabool,2025-2,5,5,0
+25150,Moorabool,2025-3,3,3,0
+25150,Moorabool,2025-4,1,1,0
+25150,Moorabool,2026-1,4,4,0
+25150,Moorabool,2026-2,3,3,0
+25150,Moorabool,2026-3,1,1,0
+25340,Mornington Peninsula,2023-3,65,65,0
+25340,Mornington Peninsula,2023-4,79,79,0
+25340,Mornington Peninsula,2024-1,86,86,0
+25340,Mornington Peninsula,2024-2,78,73,5
+25340,Mornington Peninsula,2024-3,80,78,2
+25340,Mornington Peninsula,2024-4,66,66,0
+25340,Mornington Peninsula,2025-1,90,90,0
+25340,Mornington Peninsula,2025-2,78,78,0
+25340,Mornington Peninsula,2025-3,78,78,0
+25340,Mornington Peninsula,2025-4,70,70,0
+25340,Mornington Peninsula,2026-1,69,69,0
+25340,Mornington Peninsula,2026-2,61,61,0
+25340,Mornington Peninsula,2026-3,72,72,0
+25430,Mount Alexander,2023-3,6,6,0
+25430,Mount Alexander,2023-4,0,0,0
+25430,Mount Alexander,2024-1,1,1,0
+25430,Mount Alexander,2024-2,2,2,0
+25430,Mount Alexander,2024-3,0,0,0
+25430,Mount Alexander,2024-4,3,3,0
+25430,Mount Alexander,2025-1,1,1,0
+25430,Mount Alexander,2025-2,2,2,0
+25430,Mount Alexander,2025-3,2,2,0
+25430,Mount Alexander,2025-4,0,0,0
+25430,Mount Alexander,2026-1,2,2,0
+25430,Mount Alexander,2026-2,1,1,0
+25430,Mount Alexander,2026-3,2,2,0
+25490,Moyne,2023-3,5,5,0
+25490,Moyne,2023-4,1,1,0
+25490,Moyne,2024-1,4,4,0
+25490,Moyne,2024-2,2,2,0
+25490,Moyne,2024-3,7,7,0
+25490,Moyne,2024-4,0,0,0
+25490,Moyne,2025-1,1,1,0
+25490,Moyne,2025-2,1,1,0
+25490,Moyne,2025-3,2,2,0
+25490,Moyne,2025-4,4,4,0
+25490,Moyne,2026-1,0,0,0
+25490,Moyne,2026-2,5,5,0
+25490,Moyne,2026-3,2,2,0
+25620,Murrindindi,2023-3,3,3,0
+25620,Murrindindi,2023-4,0,0,0
+25620,Murrindindi,2024-1,4,4,0
+25620,Murrindindi,2024-2,0,0,0
+25620,Murrindindi,2024-3,2,2,0
+25620,Murrindindi,2024-4,1,1,0
+25620,Murrindindi,2025-1,0,0,0
+25620,Murrindindi,2025-2,2,2,0
+25620,Murrindindi,2025-3,0,0,0
+25620,Murrindindi,2025-4,1,1,0
+25620,Murrindindi,2026-1,1,1,0
+25620,Murrindindi,2026-2,2,2,0
+25620,Murrindindi,2026-3,0,0,0
+25710,Nillumbik,2023-3,11,11,0
+25710,Nillumbik,2023-4,6,6,0
+25710,Nillumbik,2024-1,7,7,0
+25710,Nillumbik,2024-2,5,5,0
+25710,Nillumbik,2024-3,7,7,0
+25710,Nillumbik,2024-4,11,11,0
+25710,Nillumbik,2025-1,4,4,0
+25710,Nillumbik,2025-2,9,9,0
+25710,Nillumbik,2025-3,4,4,0
+25710,Nillumbik,2025-4,7,7,0
+25710,Nillumbik,2026-1,3,3,0
+25710,Nillumbik,2026-2,5,5,0
+25710,Nillumbik,2026-3,3,3,0
+25810,Northern Grampians,2023-3,1,1,0
+25810,Northern Grampians,2023-4,1,1,0
+25810,Northern Grampians,2024-1,1,1,0
+25810,Northern Grampians,2024-2,2,2,0
+25810,Northern Grampians,2024-3,1,1,0
+25810,Northern Grampians,2024-4,2,2,0
+25810,Northern Grampians,2025-1,1,1,0
+25810,Northern Grampians,2025-2,1,1,0
+25810,Northern Grampians,2025-3,1,1,0
+25810,Northern Grampians,2025-4,0,0,0
+25810,Northern Grampians,2026-1,3,3,0
+25810,Northern Grampians,2026-2,1,1,0
+25810,Northern Grampians,2026-3,0,0,0
+25900,Port Phillip,2023-3,8,8,0
+25900,Port Phillip,2023-4,6,6,0
+25900,Port Phillip,2024-1,22,12,10
+25900,Port Phillip,2024-2,13,10,3
+25900,Port Phillip,2024-3,15,7,8
+25900,Port Phillip,2024-4,15,11,4
+25900,Port Phillip,2025-1,38,10,28
+25900,Port Phillip,2025-2,14,9,5
+25900,Port Phillip,2025-3,9,5,4
+25900,Port Phillip,2025-4,12,12,0
+25900,Port Phillip,2026-1,25,6,19
+25900,Port Phillip,2026-2,12,12,0
+25900,Port Phillip,2026-3,9,9,0
+25990,Pyrenees,2023-3,1,1,0
+25990,Pyrenees,2023-4,0,0,0
+25990,Pyrenees,2024-1,0,0,0
+25990,Pyrenees,2024-2,0,0,0
+25990,Pyrenees,2024-3,2,2,0
+25990,Pyrenees,2024-4,1,1,0
+25990,Pyrenees,2025-1,0,0,0
+25990,Pyrenees,2025-2,3,0,3
+25990,Pyrenees,2025-3,0,0,0
+25990,Pyrenees,2025-4,0,0,0
+25990,Pyrenees,2026-1,1,1,0
+25990,Pyrenees,2026-2,1,1,0
+25990,Pyrenees,2026-3,0,0,0
+26080,Queenscliffe,2023-3,3,3,0
+26080,Queenscliffe,2023-4,5,5,0
+26080,Queenscliffe,2024-1,1,1,0
+26080,Queenscliffe,2024-2,5,5,0
+26080,Queenscliffe,2024-3,4,4,0
+26080,Queenscliffe,2024-4,7,7,0
+26080,Queenscliffe,2025-1,5,5,0
+26080,Queenscliffe,2025-2,3,3,0
+26080,Queenscliffe,2025-3,2,2,0
+26080,Queenscliffe,2025-4,2,2,0
+26080,Queenscliffe,2026-1,0,0,0
+26080,Queenscliffe,2026-2,2,2,0
+26080,Queenscliffe,2026-3,0,0,0
+26170,South Gippsland,2023-3,3,3,0
+26170,South Gippsland,2023-4,6,6,0
+26170,South Gippsland,2024-1,3,3,0
+26170,South Gippsland,2024-2,6,6,0
+26170,South Gippsland,2024-3,4,4,0
+26170,South Gippsland,2024-4,7,7,0
+26170,South Gippsland,2025-1,9,9,0
+26170,South Gippsland,2025-2,5,5,0
+26170,South Gippsland,2025-3,6,6,0
+26170,South Gippsland,2025-4,5,5,0
+26170,South Gippsland,2026-1,2,2,0
+26170,South Gippsland,2026-2,5,5,0
+26170,South Gippsland,2026-3,6,6,0
+26260,Southern Grampians,2023-3,0,0,0
+26260,Southern Grampians,2023-4,2,2,0
+26260,Southern Grampians,2024-1,1,1,0
+26260,Southern Grampians,2024-2,2,2,0
+26260,Southern Grampians,2024-3,3,3,0
+26260,Southern Grampians,2024-4,1,1,0
+26260,Southern Grampians,2025-1,2,2,0
+26260,Southern Grampians,2025-2,4,4,0
+26260,Southern Grampians,2025-3,0,0,0
+26260,Southern Grampians,2025-4,2,2,0
+26260,Southern Grampians,2026-1,1,1,0
+26260,Southern Grampians,2026-2,4,4,0
+26260,Southern Grampians,2026-3,0,0,0
+26350,Stonnington,2023-3,22,20,2
+26350,Stonnington,2023-4,29,29,0
+26350,Stonnington,2024-1,23,23,0
+26350,Stonnington,2024-2,28,28,0
+26350,Stonnington,2024-3,34,34,0
+26350,Stonnington,2024-4,34,33,1
+26350,Stonnington,2025-1,25,23,2
+26350,Stonnington,2025-2,41,41,0
+26350,Stonnington,2025-3,37,26,11
+26350,Stonnington,2025-4,47,45,2
+26350,Stonnington,2026-1,58,20,38
+26350,Stonnington,2026-2,19,13,6
+26350,Stonnington,2026-3,51,43,8
+26430,Strathbogie,2023-3,1,1,0
+26430,Strathbogie,2023-4,4,4,0
+26430,Strathbogie,2024-1,4,4,0
+26430,Strathbogie,2024-2,1,1,0
+26430,Strathbogie,2024-3,1,1,0
+26430,Strathbogie,2024-4,3,3,0
+26430,Strathbogie,2025-1,3,3,0
+26430,Strathbogie,2025-2,2,2,0
+26430,Strathbogie,2025-3,6,6,0
+26430,Strathbogie,2025-4,1,1,0
+26430,Strathbogie,2026-1,5,5,0
+26430,Strathbogie,2026-2,4,4,0
+26430,Strathbogie,2026-3,2,2,0
+26490,Surf Coast,2023-3,14,14,0
+26490,Surf Coast,2023-4,14,14,0
+26490,Surf Coast,2024-1,19,19,0
+26490,Surf Coast,2024-2,17,17,0
+26490,Surf Coast,2024-3,18,18,0
+26490,Surf Coast,2024-4,11,11,0
+26490,Surf Coast,2025-1,15,15,0
+26490,Surf Coast,2025-2,15,15,0
+26490,Surf Coast,2025-3,10,10,0
+26490,Surf Coast,2025-4,11,11,0
+26490,Surf Coast,2026-1,13,13,0
+26490,Surf Coast,2026-2,14,14,0
+26490,Surf Coast,2026-3,16,16,0
+26610,Swan Hill,2023-3,3,3,0
+26610,Swan Hill,2023-4,1,1,0
+26610,Swan Hill,2024-1,1,1,0
+26610,Swan Hill,2024-2,1,1,0
+26610,Swan Hill,2024-3,5,5,0
+26610,Swan Hill,2024-4,3,3,0
+26610,Swan Hill,2025-1,2,2,0
+26610,Swan Hill,2025-2,2,2,0
+26610,Swan Hill,2025-3,3,3,0
+26610,Swan Hill,2025-4,6,6,0
+26610,Swan Hill,2026-1,3,3,0
+26610,Swan Hill,2026-2,5,5,0
+26610,Swan Hill,2026-3,7,7,0
+26670,Towong,2023-3,0,0,0
+26670,Towong,2023-4,0,0,0
+26670,Towong,2024-1,0,0,0
+26670,Towong,2024-2,2,2,0
+26670,Towong,2024-3,0,0,0
+26670,Towong,2024-4,0,0,0
+26670,Towong,2025-1,2,2,0
+26670,Towong,2025-2,0,0,0
+26670,Towong,2025-3,0,0,0
+26670,Towong,2025-4,0,0,0
+26670,Towong,2026-1,0,0,0
+26670,Towong,2026-2,0,0,0
+26670,Towong,2026-3,0,0,0
+26700,Wangaratta,2023-3,7,7,0
+26700,Wangaratta,2023-4,8,8,0
+26700,Wangaratta,2024-1,4,4,0
+26700,Wangaratta,2024-2,1,1,0
+26700,Wangaratta,2024-3,8,4,4
+26700,Wangaratta,2024-4,3,3,0
+26700,Wangaratta,2025-1,5,5,0
+26700,Wangaratta,2025-2,5,5,0
+26700,Wangaratta,2025-3,3,3,0
+26700,Wangaratta,2025-4,7,7,0
+26700,Wangaratta,2026-1,3,3,0
+26700,Wangaratta,2026-2,1,1,0
+26700,Wangaratta,2026-3,4,4,0
+26730,Warrnambool,2023-3,4,4,0
+26730,Warrnambool,2023-4,11,3,8
+26730,Warrnambool,2024-1,3,3,0
+26730,Warrnambool,2024-2,2,2,0
+26730,Warrnambool,2024-3,4,4,0
+26730,Warrnambool,2024-4,7,7,0
+26730,Warrnambool,2025-1,5,5,0
+26730,Warrnambool,2025-2,3,3,0
+26730,Warrnambool,2025-3,2,2,0
+26730,Warrnambool,2025-4,4,4,0
+26730,Warrnambool,2026-1,4,4,0
+26730,Warrnambool,2026-2,5,5,0
+26730,Warrnambool,2026-3,3,3,0
+26810,Wellington,2023-3,9,9,0
+26810,Wellington,2023-4,4,4,0
+26810,Wellington,2024-1,5,5,0
+26810,Wellington,2024-2,8,8,0
+26810,Wellington,2024-3,5,5,0
+26810,Wellington,2024-4,5,5,0
+26810,Wellington,2025-1,4,4,0
+26810,Wellington,2025-2,6,6,0
+26810,Wellington,2025-3,11,11,0
+26810,Wellington,2025-4,7,7,0
+26810,Wellington,2026-1,3,3,0
+26810,Wellington,2026-2,3,3,0
+26810,Wellington,2026-3,2,2,0
+26890,West Wimmera,2023-3,0,0,0
+26890,West Wimmera,2023-4,0,0,0
+26890,West Wimmera,2024-1,2,2,0
+26890,West Wimmera,2024-2,2,2,0
+26890,West Wimmera,2024-3,1,1,0
+26890,West Wimmera,2024-4,0,0,0
+26890,West Wimmera,2025-1,0,0,0
+26890,West Wimmera,2025-2,0,0,0
+26890,West Wimmera,2025-3,0,0,0
+26890,West Wimmera,2025-4,0,0,0
+26890,West Wimmera,2026-1,0,0,0
+26890,West Wimmera,2026-2,0,0,0
+26890,West Wimmera,2026-3,0,0,0
+26980,Whitehorse,2023-3,69,69,0
+26980,Whitehorse,2023-4,111,110,1
+26980,Whitehorse,2024-1,89,89,0
+26980,Whitehorse,2024-2,118,115,3
+26980,Whitehorse,2024-3,103,103,0
+26980,Whitehorse,2024-4,113,113,0
+26980,Whitehorse,2025-1,115,115,0
+26980,Whitehorse,2025-2,125,125,0
+26980,Whitehorse,2025-3,124,121,3
+26980,Whitehorse,2025-4,142,128,14
+26980,Whitehorse,2026-1,108,108,0
+26980,Whitehorse,2026-2,148,98,50
+26980,Whitehorse,2026-3,235,131,104
+27070,Whittlesea,2023-3,18,18,0
+27070,Whittlesea,2023-4,26,23,3
+27070,Whittlesea,2024-1,15,15,0
+27070,Whittlesea,2024-2,26,26,0
+27070,Whittlesea,2024-3,24,24,0
+27070,Whittlesea,2024-4,24,24,0
+27070,Whittlesea,2025-1,15,15,0
+27070,Whittlesea,2025-2,30,28,2
+27070,Whittlesea,2025-3,22,22,0
+27070,Whittlesea,2025-4,23,23,0
+27070,Whittlesea,2026-1,29,29,0
+27070,Whittlesea,2026-2,21,21,0
+27070,Whittlesea,2026-3,10,10,0
+27170,Wodonga,2023-3,4,4,0
+27170,Wodonga,2023-4,8,8,0
+27170,Wodonga,2024-1,3,3,0
+27170,Wodonga,2024-2,3,3,0
+27170,Wodonga,2024-3,10,10,0
+27170,Wodonga,2024-4,3,1,2
+27170,Wodonga,2025-1,2,2,0
+27170,Wodonga,2025-2,2,2,0
+27170,Wodonga,2025-3,5,5,0
+27170,Wodonga,2025-4,20,20,0
+27170,Wodonga,2026-1,4,4,0
+27170,Wodonga,2026-2,7,7,0
+27170,Wodonga,2026-3,3,3,0
+27260,Wyndham,2023-3,17,17,0
+27260,Wyndham,2023-4,17,17,0
+27260,Wyndham,2024-1,12,11,1
+27260,Wyndham,2024-2,17,17,0
+27260,Wyndham,2024-3,16,16,0
+27260,Wyndham,2024-4,8,8,0
+27260,Wyndham,2025-1,21,21,0
+27260,Wyndham,2025-2,17,17,0
+27260,Wyndham,2025-3,17,17,0
+27260,Wyndham,2025-4,15,15,0
+27260,Wyndham,2026-1,19,19,0
+27260,Wyndham,2026-2,20,20,0
+27260,Wyndham,2026-3,19,19,0
+27350,Yarra,2023-3,15,15,0
+27350,Yarra,2023-4,9,9,0
+27350,Yarra,2024-1,6,6,0
+27350,Yarra,2024-2,9,9,0
+27350,Yarra,2024-3,10,10,0
+27350,Yarra,2024-4,19,9,10
+27350,Yarra,2025-1,5,5,0
+27350,Yarra,2025-2,7,7,0
+27350,Yarra,2025-3,6,6,0
+27350,Yarra,2025-4,7,7,0
+27350,Yarra,2026-1,37,7,30
+27350,Yarra,2026-2,230,10,220
+27350,Yarra,2026-3,10,10,0
+27450,Yarra Ranges,2023-3,12,12,0
+27450,Yarra Ranges,2023-4,12,12,0
+27450,Yarra Ranges,2024-1,10,10,0
+27450,Yarra Ranges,2024-2,20,20,0
+27450,Yarra Ranges,2024-3,25,25,0
+27450,Yarra Ranges,2024-4,15,15,0
+27450,Yarra Ranges,2025-1,21,21,0
+27450,Yarra Ranges,2025-2,27,27,0
+27450,Yarra Ranges,2025-3,17,17,0
+27450,Yarra Ranges,2025-4,23,23,0
+27450,Yarra Ranges,2026-1,20,20,0
+27450,Yarra Ranges,2026-2,16,16,0
+27450,Yarra Ranges,2026-3,16,16,0
+27630,Yarriambiack,2023-3,1,1,0
+27630,Yarriambiack,2023-4,0,0,0
+27630,Yarriambiack,2024-1,4,4,0
+27630,Yarriambiack,2024-2,1,1,0
+27630,Yarriambiack,2024-3,2,2,0
+27630,Yarriambiack,2024-4,2,2,0
+27630,Yarriambiack,2025-1,2,2,0
+27630,Yarriambiack,2025-2,0,0,0
+27630,Yarriambiack,2025-3,1,1,0
+27630,Yarriambiack,2025-4,0,0,0
+27630,Yarriambiack,2026-1,0,0,0
+27630,Yarriambiack,2026-2,1,1,0
+27630,Yarriambiack,2026-3,0,0,0

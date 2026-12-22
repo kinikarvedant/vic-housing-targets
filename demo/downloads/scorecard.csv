@@ -1,0 +1,80 @@
+code,council,area,region,target,greenfield_target,established_target,needed_per_year,small_target,approved,demolition_approvals,net,needed_by_now,share_of_pace_pct,approved_last_12_months,demolition_approvals_last_12_months,catch_up_per_year,ways_ahead,label
+20110,Alpine,Ovens Murray,Regional Victoria,1250,,,44.6,1,152,23,129,145,88.9,35,7,45.3,4,Depends how you measure
+20260,Ararat,Central Highlands,Regional Victoria,1000,,,35.7,1,211,29,182,116,156.8,56,9,33.1,24,Ahead every way
+20570,Ballarat,Central Highlands,Regional Victoria,46900,18900,28000,1675.0,0,3449,195,3254,5444,59.8,1467,53,1763.5,0,Behind every way
+20660,Banyule,Middle Melbourne,Metropolitan Melbourne,45500,,45500,1625.0,0,2351,749,1602,5281,30.3,699,241,1773.7,0,Behind every way
+20740,Bass Coast,Gippsland,Regional Victoria,19250,,,687.5,0,1587,203,1384,2234,61.9,429,62,721.9,0,Behind every way
+20830,Baw Baw,Gippsland,Regional Victoria,25700,,,917.9,0,1716,89,1627,2983,54.5,646,29,972.6,0,Behind every way
+20910,Bayside,Middle Melbourne,Metropolitan Melbourne,30000,,30000,1071.4,0,2948,797,2151,3482,61.8,471,250,1125.2,0,Behind every way
+21010,Benalla,Ovens Murray,Regional Victoria,1700,,,60.7,0,465,35,430,197,217.9,234,7,51.3,24,Ahead every way
+21110,Boroondara,Middle Melbourne,Metropolitan Melbourne,65500,,65500,2339.3,0,2843,1523,1320,7603,17.4,716,449,2593.1,0,Behind every way
+21180,Brimbank,Outer Melbourne,Metropolitan Melbourne,59500,,59500,2125.0,0,1994,488,1506,6906,21.8,700,195,2343.2,0,Behind every way
+21270,Buloke,Mallee,Regional Victoria,150,,,5.4,1,51,11,40,17,229.7,16,1,4.4,24,Ahead every way
+21370,Campaspe,Loddon Campaspe,Regional Victoria,4500,,,160.7,0,590,91,499,522,95.5,278,25,161.7,18,Depends how you measure
+21450,Cardinia,Growth Municipalities,Metropolitan Melbourne,30000,21000,9000,1071.4,0,4176,126,4050,3482,116.3,1334,40,1048.5,24,Ahead every way
+21610,Casey,Growth Municipalities,Metropolitan Melbourne,87000,58500,28500,3107.1,0,12800,528,12272,10098,121.5,3363,174,3019.3,22,Depends how you measure
+21670,Central Goldfields,Loddon Campaspe,Regional Victoria,1700,,,60.7,0,156,8,148,197,75.0,37,0,62.7,0,Behind every way
+21750,Colac Otway,Barwon,Regional Victoria,3700,,,132.1,0,508,59,449,429,104.5,254,16,131.4,24,Ahead every way
+21830,Corangamite,Great South Coast,Regional Victoria,1400,,,50.0,0,168,42,126,162,77.5,56,10,51.5,10,Depends how you measure
+21890,Darebin,Middle Melbourne,Metropolitan Melbourne,69000,,69000,2464.3,0,3201,854,2347,8009,29.3,749,281,2693.1,0,Behind every way
+22110,East Gippsland,Gippsland,Regional Victoria,11000,,,392.9,0,1173,74,1099,1277,86.1,381,18,400.0,0,Behind every way
+22170,Frankston,Outer Melbourne,Metropolitan Melbourne,33000,,33000,1178.6,0,1498,306,1192,3830,31.1,724,85,1285.2,0,Behind every way
+22250,Gannawarra,Mallee,Regional Victoria,850,,,30.4,1,72,20,52,99,52.7,21,4,32.2,0,Behind every way
+22310,Glen Eira,Middle Melbourne,Metropolitan Melbourne,63500,,63500,2267.9,0,2688,962,1726,7371,23.4,617,314,2495.9,0,Behind every way
+22410,Glenelg,Great South Coast,Regional Victoria,1400,,,50.0,0,204,21,183,162,112.6,56,6,49.2,22,Depends how you measure
+22490,Golden Plains,Central Highlands,Regional Victoria,12500,,,446.4,0,548,21,527,1451,36.3,180,10,483.8,0,Behind every way
+22620,Greater Bendigo,Loddon Campaspe,Regional Victoria,37000,11000,26000,1321.4,0,2711,244,2467,4295,57.4,907,64,1395.3,0,Behind every way
+22670,Greater Dandenong,Outer Melbourne,Metropolitan Melbourne,52500,,52500,1875.0,0,1627,627,1000,6094,16.4,574,224,2080.8,0,Behind every way
+22750,Greater Geelong,Barwon,Regional Victoria,128600,51100,77500,4592.9,0,10171,858,9313,14927,62.4,3494,255,4819.7,0,Behind every way
+22830,Greater Shepparton,Goulburn,Regional Victoria,15250,,,544.6,0,1689,149,1540,1770,87.0,693,32,553.9,10,Depends how you measure
+22910,Hepburn,Central Highlands,Regional Victoria,3150,,,112.5,0,393,20,373,366,102.0,113,5,112.2,18,Depends how you measure
+22980,Hindmarsh,Wimmera Southern Mallee,Regional Victoria,250,,,8.9,1,37,7,30,29,103.4,8,0,8.9,16,Depends how you measure
+23110,Hobsons Bay,Middle Melbourne,Metropolitan Melbourne,22500,,22500,803.6,0,2349,669,1680,2612,64.3,1048,218,841.2,5,Depends how you measure
+23190,Horsham,Wimmera Southern Mallee,Regional Victoria,3300,,,117.9,0,230,55,175,383,45.7,100,25,126.3,0,Behind every way
+23270,Hume,Growth Municipalities,Metropolitan Melbourne,79000,53500,25500,2821.4,0,11001,356,10645,9170,116.1,3119,104,2761.8,24,Ahead every way
+23350,Indigo,Ovens Murray,Regional Victoria,3100,,,110.7,0,280,23,257,360,71.4,126,10,114.9,7,Depends how you measure
+23430,Kingston,Middle Melbourne,Metropolitan Melbourne,51500,,51500,1839.3,0,2011,771,1240,5978,20.7,466,226,2030.7,0,Behind every way
+23670,Knox,Outer Melbourne,Metropolitan Melbourne,43000,,43000,1535.7,0,2240,653,1587,4991,31.8,584,225,1673.3,0,Behind every way
+23810,Latrobe,Gippsland,Regional Victoria,13000,,,464.3,0,1292,138,1154,1509,76.5,546,62,478.6,7,Depends how you measure
+23940,Loddon,Loddon Campaspe,Regional Victoria,550,,,19.6,1,78,13,65,64,101.8,26,2,19.6,24,Ahead every way
+24130,Macedon Ranges,Loddon Campaspe,Regional Victoria,13200,,,471.4,0,1044,91,953,1532,62.2,346,35,494.8,0,Behind every way
+24210,Manningham,Middle Melbourne,Metropolitan Melbourne,28500,,28500,1017.9,0,1760,819,941,3308,28.4,508,252,1113.5,0,Behind every way
+24250,Mansfield,Ovens Murray,Regional Victoria,3900,,,139.3,0,266,20,246,453,54.3,83,5,147.6,0,Behind every way
+24330,Maribyrnong,Middle Melbourne,Metropolitan Melbourne,48000,,48000,1714.3,0,3044,431,2613,5571,46.9,651,132,1833.8,0,Behind every way
+24410,Maroondah,Outer Melbourne,Metropolitan Melbourne,39500,,39500,1410.7,0,1239,423,816,4585,17.8,322,151,1563.0,0,Behind every way
+24600,Melbourne,Inner Melbourne,Metropolitan Melbourne,119500,,119500,4267.9,0,10571,404,10167,13871,73.3,4118,29,4417.5,0,Behind every way
+24650,Melton,Growth Municipalities,Metropolitan Melbourne,109000,104000,5000,3892.9,0,14808,137,14671,12652,116.0,4629,51,3811.3,24,Ahead every way
+24700,Merri-bek,Middle Melbourne,Metropolitan Melbourne,69000,,69000,2464.3,0,4152,1113,3039,8009,37.9,1415,414,2665.1,0,Behind every way
+24780,Mildura,Mallee,Regional Victoria,8500,,,303.6,0,1056,112,944,987,95.7,418,29,305.3,18,Depends how you measure
+24850,Mitchell,Growth Municipalities,Metropolitan Melbourne,66000,56000,10000,2357.1,0,3308,81,3227,7661,42.1,1139,25,2536.3,0,Behind every way
+24900,Moira,Goulburn,Regional Victoria,4500,,,160.7,0,1037,69,968,522,185.3,323,21,142.7,24,Ahead every way
+24970,Monash,Middle Melbourne,Metropolitan Melbourne,69500,,69500,2482.1,0,3564,2081,1483,8067,18.4,1233,662,2748.2,0,Behind every way
+25060,Moonee Valley,Middle Melbourne,Metropolitan Melbourne,47500,,47500,1696.4,0,2489,1400,1089,5513,19.8,704,382,1875.2,0,Behind every way
+25150,Moorabool,Central Highlands,Regional Victoria,20000,,,714.3,0,1016,37,979,2321,42.2,346,9,768.5,0,Behind every way
+25340,Mornington Peninsula,Outer Melbourne,Metropolitan Melbourne,24000,,24000,857.1,0,2362,972,1390,2786,49.9,751,272,913.5,0,Behind every way
+25430,Mount Alexander,Loddon Campaspe,Regional Victoria,4500,,,160.7,0,353,22,331,522,63.4,98,5,168.4,0,Behind every way
+25490,Moyne,Great South Coast,Regional Victoria,2900,,,103.6,0,208,34,174,337,51.7,64,11,110.1,0,Behind every way
+25620,Murrindindi,Goulburn,Regional Victoria,3350,,,119.6,0,230,16,214,389,55.0,84,4,126.7,0,Behind every way
+25710,Nillumbik,Outer Melbourne,Metropolitan Melbourne,6500,,6500,232.1,0,345,82,263,754,34.9,82,18,252.0,0,Behind every way
+25810,Northern Grampians,Wimmera Southern Mallee,Regional Victoria,750,,,26.8,1,96,15,81,87,93.0,27,4,27.0,12,Depends how you measure
+25900,Port Phillip,Inner Melbourne,Metropolitan Melbourne,55000,,55000,1964.3,0,4274,198,4076,6384,63.8,906,58,2057.5,0,Behind every way
+25990,Pyrenees,Central Highlands,Regional Victoria,1300,,,46.4,1,112,9,103,151,68.3,42,2,48.4,0,Behind every way
+26080,Queenscliffe,Barwon,Regional Victoria,400,,,14.3,1,61,39,22,46,47.4,10,4,15.3,8,Depends how you measure
+26170,South Gippsland,Gippsland,Regional Victoria,8000,,,285.7,0,458,67,391,929,42.1,166,18,307.4,0,Behind every way
+26260,Southern Grampians,Great South Coast,Regional Victoria,1250,,,44.6,1,137,22,115,145,79.3,46,7,45.9,2,Depends how you measure
+26350,Stonnington,Inner Melbourne,Metropolitan Melbourne,50000,,50000,1785.7,0,2927,448,2479,5804,42.7,794,175,1920.0,0,Behind every way
+26430,Strathbogie,Goulburn,Regional Victoria,2400,,,85.7,0,256,37,219,279,78.6,79,12,88.1,0,Behind every way
+26490,Surf Coast,Barwon,Regional Victoria,8000,,,285.7,0,722,187,535,929,57.6,312,54,301.6,4,Depends how you measure
+26610,Swan Hill,Mallee,Regional Victoria,2100,,,75.0,0,237,42,195,244,80.0,90,21,77.0,6,Depends how you measure
+26670,Towong,Ovens Murray,Regional Victoria,550,,,19.6,1,60,4,56,64,87.7,21,0,20.0,8,Depends how you measure
+26700,Wangaratta,Ovens Murray,Regional Victoria,6000,,,214.3,0,547,59,488,696,70.1,237,15,222.7,5,Depends how you measure
+26730,Warrnambool,Great South Coast,Regional Victoria,7200,,,257.1,0,890,57,833,836,99.7,391,16,257.3,20,Depends how you measure
+26810,Wellington,Gippsland,Regional Victoria,8000,,,285.7,0,614,72,542,929,58.4,214,15,301.3,0,Behind every way
+26890,West Wimmera,Wimmera Southern Mallee,Regional Victoria,200,,,7.1,1,20,5,15,23,64.6,5,0,7.5,0,Behind every way
+26980,Whitehorse,Middle Melbourne,Metropolitan Melbourne,76500,,76500,2732.1,0,2588,1600,988,8879,11.1,865,633,3051.0,0,Behind every way
+27070,Whittlesea,Growth Municipalities,Metropolitan Melbourne,72000,43000,29000,2571.4,0,9790,283,9507,8357,113.8,2608,83,2525.0,19,Depends how you measure
+27170,Wodonga,Ovens Murray,Regional Victoria,15200,,,542.9,0,1287,74,1213,1764,68.8,426,34,565.1,0,Behind every way
+27260,Wyndham,Growth Municipalities,Metropolitan Melbourne,99000,74000,25000,3535.7,0,13921,215,13706,11491,119.3,4006,73,3446.2,24,Ahead every way
+27350,Yarra,Inner Melbourne,Metropolitan Melbourne,44000,,44000,1571.4,0,3249,370,2879,5107,56.4,1219,284,1661.5,0,Behind every way
+27450,Yarra Ranges,Outer Melbourne,Metropolitan Melbourne,25000,,25000,892.9,0,1869,234,1635,2902,56.3,399,75,944.0,0,Behind every way
+27630,Yarriambiack,Wimmera Southern Mallee,Regional Victoria,300,,,10.7,1,57,14,43,35,123.5,17,1,10.4,24,Ahead every way

@@ -1,12 +1,13 @@
-"""Download the two sources and keep a dated copy.
+"""Download the three sources and keep a dated copy.
 
 1. Monthly dwelling approvals for every Victorian council, from the ABS Data API.
-2. The 2051 housing targets, from clause 16.01-1S of the Victoria Planning Provisions.
+2. Quarterly demolition approvals for every council, from the files the ABS publishes with each monthly issue.
+3. The 2051 housing targets, from clause 16.01-1S of the Victoria Planning Provisions.
 
     python fetch.py
 
-A new folder in data/raw/ is written only when the ABS figures have changed since the last one, so old releases are
-never overwritten. data/targets.csv is written once. After that the clause is read again on every run, and the script
+A new folder in data/raw/ is written only when the approvals have changed since the last one, so old releases are
+never overwritten. Demolition files are kept side by side, because each one covers only this financial year and the last. data/targets.csv is written once. After that the clause is read again on every run, and the script
 stops if any target has changed, because a changed target needs a person to look at it.
 """
 import csv
@@ -27,8 +28,11 @@ import pypdf
 
 ROOT = Path(__file__).parent
 RAW, TARGETS = ROOT / "data/raw", ROOT / "data/targets.csv"
+DEMOLITIONS = RAW / "demolitions"
 API = "https://data.api.abs.gov.au/rest"
 CLAUSE = "https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01"
+ISSUES = "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia"
+OLDER_ISSUES = ["2026-01", "2026-06"]  # together these reach back to July 2022
 FIRST_YEAR = 2018  # the ABS has one dataset per financial year: BA_LGA2018 is July 2018 to June 2019
 STATE = "2"
 # Not councils, but part of the state total: unincorporated Victoria, no usual address, offshore and shipping.
@@ -124,6 +128,24 @@ def fetch_approvals(today):
         return {y: d for y, d in zip(years, pool.map(one, years)) if d}
 
 
+def fetch_demolitions(issue):
+    """The council demolition file from one monthly issue of Building Approvals, such as '2026-10'."""
+    path = DEMOLITIONS / f"demolitions_lga_at_{issue.replace('-', '')}.zip"
+    if path.exists():
+        return
+    month = datetime.date.fromisoformat(f"{issue}-01")
+    try:
+        data = get(f"{ISSUES}/{month:%b}-{month:%Y}/{path.name}".lower())
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        print(f"demolitions: no council file in the {issue} issue")  # results stay at the last quarter we have
+        return
+    DEMOLITIONS.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    print(f"demolitions: saved {path.name}")
+
+
 def rows_of(data):
     return sorted(data.decode("utf-8-sig").split("\n"))
 
@@ -132,7 +154,10 @@ def main():
     today = datetime.datetime.now(ZoneInfo("Australia/Melbourne")).date().isoformat()
     check_targets(today)
     files = fetch_approvals(today)
-    last = max(RAW.glob("*/"), default=None)
+    latest = max(m for d in files.values() for m in re.findall(r",(\d{4}-\d\d),", d.decode("utf-8")))
+    for issue in [*OLDER_ISSUES, latest]:
+        fetch_demolitions(issue)
+    last = max(RAW.glob("2*/"), default=None)
     if last and all((p := last / f"BA_LGA{y}.csv.gz").exists() and rows_of(gzip.decompress(p.read_bytes())) == rows_of(d) for y, d in files.items()):
         print(f"approvals: nothing new since {last.name}")
         return
