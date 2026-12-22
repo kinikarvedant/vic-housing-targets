@@ -106,3 +106,129 @@ A safety check stopped our first run. Merri-bek and Moreland are both listed in 
 | **Try every fair combination and count** | Anyone can follow "ahead in 24 of 24" | The 24 aren't independent, so 18 of 24 is not a 75% chance of anything |
 
 **Why everything stops at a full quarter.** Demolitions come out by quarter. If approvals ran a month further than demolitions, the newest month would look better than it was. So results stop at the last quarter that has both, and newer months only appear in the charts.
+
+## Step 6. Join everything, and stop if it doesn't add up
+
+**What we did.** `load.py` reads the saved files and checks them. `build.py` does the sums and writes the results as CSV files in `results/`. `test_build.py` tests both.
+
+**Why it matters.** This runs every month with nobody watching. A half-finished download would still produce a map, and the map would look fine. So the build stops, and the last good version stays online, if any of these happen:
+
+- there aren't exactly 79 councils, or a council has a missing or repeated month
+- the council rows don't add up to the ABS figure for Victoria, in any month or quarter
+- the targets don't add up to 2,239,700, or any target has changed
+- there are fewer months than last time
+
+**One council by hand.** Warrnambool's target is 7,200 homes.
+
+1. Over 28 years, that is 7,200 ÷ 28 = 257.1 homes a year.
+2. From July 2023 to September 2026 is 39 months, or 3.25 years. So 257.1 × 3.25 = 836 homes were needed by then.
+3. In that time 890 homes were approved, and 57 were approved for demolition. 890 − 57 = 833.
+4. 833 is three short of 836. On the main measure Warrnambool is **behind**, at 99.7% of the pace.
+5. Leave demolitions in and it is 890 against 836: **ahead**, at 106.5%.
+
+So the answer depends on how you measure. Across all 24 ways, Warrnambool is ahead in 20. A tracker with one method would have to call it ahead or behind, and either would be misleading.
+
+**What else we could have done.** We could have used a database. It would help with millions of rows or many people writing at once. We have about 9,000 rows and one writer. Plain CSV files open in Excel, and the project's history shows exactly which numbers changed each month. If this grew to every council in Australia with daily updates, a database would start to earn its place.
+
+**What happened.** We wrote the tests before running the real numbers. They use a made-up council with round figures, so the right answers could be worked out on paper. They also break the real data on purpose, one way at a time, and check that the build stops every time.
+
+**Check it yourself.** Run `python build.py`, then `python test_build.py`. To redo the Warrnambool sum, filter `results/approvals_monthly.csv` and `results/demolitions_quarterly.csv`.
+
+## Step 7. Read the results
+
+These are the results on 22 December 2026, measured to September 2026. The [live page](https://kinikarvedant.github.io/vic-housing-targets/) has the current ones.
+
+| Label | Councils |
+|---|---|
+| Ahead every way | 11 |
+| Depends how you measure | 21 |
+| Behind every way | 47 |
+
+**What we learned.**
+
+- **For 58 of the 79, the method doesn't matter.** They are ahead or behind whichever fair way you measure.
+- **For the other 21, it decides the answer.** Anyone who quotes a single figure for one of these should say how it was worked out.
+- **The time window matters most.** Swap "everything since July 2023" for "the last 12 months" and 12 councils change sides: nine to ahead and three to behind.
+- **Demolitions matter next.** Leave them in and seven more councils look ahead.
+- **Across Victoria,** 178,682 homes were approved and 24,232 were approved for demolition. The net 154,450 is 59% of the even pace.
+
+**What surprised us.** The catch-up pace changed nothing on its own. It turns out it can't. If an area has approved enough homes so far, it also needs fewer a year from now on, so the two paces always agree when you count everything since the start. That means four of our 24 ways repeat four others. We kept the 24, because the method was already fixed, and wrote the overlap down in [method.md](method.md). No label changes if you count only the 20 that can differ.
+
+**A mistake we caught late.** Our first draft asked which *councils were approving* enough homes. That is wrong. In Victoria a building permit can come from a private building surveyor, not only the council. We changed the wording everywhere to homes approved *in* a council area.
+
+**An extra check.** After the results were in, we found that Monash Council's own figures work out to 26 years, not 27 or 28. We tested a July 2025 start too. It would change one label: Hume would move out of "ahead every way". We report that, but didn't add it to the 24, because choosing methods after seeing the results is what step 5 was meant to prevent.
+
+**What the numbers don't say.** All four of the metropolitan councils that are ahead every way are growth areas on the edge of Melbourne. It is tempting to explain that. The data doesn't, so we don't.
+
+## Step 8. Build the page
+
+**What we did.** The site is one HTML file, `demo/index.html`. It reads two data files: the results, and the map shapes.
+
+**What else we could have done.**
+
+| Option | Good | Bad |
+|---|---|---|
+| A server with a database behind it | Can answer any question a visitor types | Has to be kept running, patched and paid for. Nothing here needs it |
+| A framework such as React | Tidier for a big app with many screens | Adds a build step and hundreds of packages to keep up to date, for one page |
+| **One static page** | Free to host, quick to load, and very little can break | Everything has to be worked out in advance, which it is |
+
+**Choosing the charts.**
+- **The map** is coloured by the three labels, not by percentage. A percentage scale would make 99% and 101% look the same, and that difference is the whole question.
+- **Blue and ochre, not green and red.** Red and green suggest pass and fail, and many people can't tell them apart. Shapes and stripes carry the same meaning, so colour is never the only clue.
+- **No map library.** The page needs 79 clickable shapes, not streets and zooming. We drew them as plain vector shapes from the ABS's own simplified boundaries.
+- **Monthly bars** show houses and other homes. The ABS doesn't split the "other" group any further for councils.
+- **The table holds everything the map does,** so nobody needs to use the map.
+
+**What happened.** Testing at phone width showed the page nearly twice as wide as the screen. Hidden labels for screen readers were sticking out past a scrolling table. We also found "100%" printed beside a "behind" marker, because 99.6% had been rounded up. The page now shows one decimal place when that happens.
+
+**Check it yourself.** Run `python -m http.server --directory demo` and open the address it prints. Try `?council=casey` on the end, and then `?council=nowhere`.
+
+## Step 9. Build the Excel workbook
+
+**What we did.** `workbook.py` writes a workbook where you pick a council, change the method, and watch the answer change. The sums are ordinary Excel formulas you can click on.
+
+**Why a workbook as well.** Many planners and reporters work in Excel and want to check a number, not trust a web page.
+
+**What else we could have done.** Export the results as plain values. That is easier, but then the workbook only repeats the answer and you can't see how it was reached.
+
+**What happened.** We planned to use a Python library called openpyxl. It saves formulas without their answers. Excel shows downloaded files in a protected mode that doesn't calculate, so every cell would have looked empty until the reader clicked Enable Editing. We switched to XlsxWriter, which saves the answer next to the formula.
+
+**How it was checked.** We opened it in Excel and recalculated all 763 formulas. There were no errors, and every answer matched the saved one. Then we ran the lookup through 263 combinations of council and method. All 263 matched `results/measures.csv`.
+
+## Step 10. Update it every month
+
+**What we did.** A scheduled job on GitHub (`.github/workflows/refresh.yml`) looks for new figures every day from the 8th to the 22nd of the month. If it finds any, it rebuilds everything, runs every test, saves the new data and publishes the page. If it doesn't, it stops.
+
+**Why those dates.** The ABS publishes council figures about a week after its main monthly release. For the next five issues that is 18 January, 10 February, 9 March, 12 April and 11 May 2027.
+
+**What else we could have done.**
+
+| Option | Good | Bad |
+|---|---|---|
+| Run it by hand | Someone looks at the figures each time | It gets forgotten, and the page quietly goes out of date |
+| A scheduled job on our own server | Full control | If the server is off, nothing updates, and nobody else can see why |
+| **GitHub Actions and GitHub Pages** | Free for public projects, and anyone can read the log of every run | Depends on GitHub |
+
+**What could still go wrong.** From January 2027 the ABS moves to new council boundaries, and it will reissue the figures from July 2026. If a council code changes, the build will stop and somebody will have to look. That is on purpose.
+
+## What was left out, and why
+
+- **Finished homes.** The ABS doesn't publish them for councils.
+- **State building permit records.** Victoria's building regulator publishes permit files that may show finished homes. Its site refuses automated downloads, so we left them.
+- **Townhouses and apartments separately.** The council figures only split houses from everything else.
+- **Suburb figures.** The targets are for councils. Splitting them by suburb would mean guessing.
+- **Forecasts and league tables of the "worst" councils.** The data can't support the first, and the second would treat a planning target as a score.
+- **Reasons.** Land prices, interest rates, zoning and builders all matter. Approval counts can't separate them.
+
+## Glossary
+
+- **ABS:** the Australian Bureau of Statistics, the national statistics agency.
+- **API:** a web address a program can ask for data, and get back rows instead of a page.
+- **Approval (building approval):** permission to start building. In Victoria this is usually a building permit. It comes after any planning permit.
+- **Catch-up pace:** homes still needed, divided by the years left.
+- **CSV:** a plain text table that any spreadsheet can open.
+- **Established area:** a part of the city that is already built up.
+- **Even pace:** the whole target divided by the whole number of years.
+- **Greenfield:** land on the edge of a city or town that hasn't been built on.
+- **Net approvals:** homes approved minus homes approved for demolition. This is our name for it, not an official measure.
+- **Static site:** a page made of finished files, with no program running behind it.

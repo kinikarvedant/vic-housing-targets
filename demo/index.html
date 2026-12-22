@@ -225,7 +225,7 @@
         </div>
         <p class="note" id="count" role="status" style="margin:0 0 10px"></p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="All councils"><table id="councils"></table></div>
-        <p class="note">Net homes are approvals minus demolition approvals since July 2023. * marks a target needing fewer than 50 homes a year, where one apartment building can change the result.</p>
+        <p class="note">Net approvals are homes approved since July 2023 minus homes approved for demolition. * marks a target needing fewer than 50 homes a year, where one apartment building can change the result.</p>
       </div>
     </section>
 
@@ -243,6 +243,7 @@
           <li>A council area is <b>ahead</b> when homes approved there each year are at least the homes needed each year. Otherwise it is <b>behind</b>.</li>
           <li>Four choices are open: when the clock starts, which approvals show the current pace, how the target is spread over the years, and whether demolitions come off. Every combination of the reasonable options is tested, which makes 24.</li>
           <li>The main measure counts everything approved since July 2023, minus demolition approvals, against an even pace over 28 years.</li>
+          <li>The ABS doesn't publish finished homes for councils, so net approvals are the closest current measure. They aren't an official count of new homes.</li>
           <li>The method was written down before any council was measured.</li>
         </ul></div>
         <div class="panel"><h3>What a target is</h3><ul>
@@ -342,7 +343,7 @@ function start([data, map]) {
   const words = {
     [AHEAD]: 'Enough homes approved under all 24 methods.', [MIXED]: 'Ahead under some methods and behind under others.', [BEHIND]: 'Fewer homes approved than needed under all 24 methods.' };
   $('stats').append(...[AHEAD, MIXED, BEHIND].map(l => make('div', { class: 'stat' }, make('div', { class: 'label' }, icon(l), l), make('div', { class: 'value' }, String(n[l]), make('small', {}, ' councils')), make('div', { class: 'sub' }, words[l]))));
-  $('meta').textContent = `Across the state, ${num(v.net)} net homes were approved from July 2023 to ${month(s.measured_to)}. An even pace needed ${num(v.needed_by_now)} by then, so that is ${Math.round(v.share_of_pace_pct)}% of the pace. ` +
+  $('meta').textContent = `Across the state, ${num(v.approved)} homes were approved from July 2023 to ${month(s.measured_to)} and ${num(v.demolition_approvals)} were approved for demolition, a net ${num(v.net)}. An even pace needed ${num(v.needed_by_now)} by then, so that is ${Math.round(v.share_of_pace_pct)}% of the pace. ` +
     `Approvals run to ${month(s.latest_month)}. Results stop at ${month(s.measured_to)}, the last quarter with demolition figures. Targets are from planning rules ${s.clause_version}.`;
   $('content').hidden = false;
 
@@ -385,7 +386,7 @@ function start([data, map]) {
       make('p', { style: 'margin-bottom:.4em' }, tag(c.label, `. Ahead in ${c.ways_ahead} of ${s.ways}.`)),
       make('p', { class: 'intro' }, `The target for ${c.council} is ${num(c.target)} more homes by 2051. From July 2023 to ${month(s.measured_to)}, ${num(c.approved)} homes were approved there and ${num(c.demolition_approvals)} were approved for demolition, a net ${num(c.net)}. An even pace needed ${num(c.needed_by_now)} by then, so ${c.council} is ${gap === 0 ? 'exactly on' : `${num(Math.abs(gap))} ${gap > 0 ? 'above' : 'below'}`} that pace.` +
         (c.small_target ? ' The target is small, so one apartment building can change the result.' : '')),
-      make('dl', { class: 'facts' }, fact('Target by 2051', num(c.target)), fact('Needed a year, even pace', num(c.needed_per_year)), fact('Net homes since July 2023', num(c.net)), fact('Share of even pace', c.share_of_pace_pct + '%'), fact('Needed a year from now, to catch up', num(c.catch_up_per_year))));
+      make('dl', { class: 'facts' }, fact('Target by 2051', num(c.target)), fact('Needed a year, even pace', num(c.needed_per_year)), fact('Net approvals since July 2023', num(c.net)), fact('Share of even pace', c.share_of_pace_pct + '%'), fact('Needed a year from now, to catch up', num(c.catch_up_per_year))));
     drawChart(c);
     drawYears(c);
     drawWays(c);
@@ -459,7 +460,7 @@ function start([data, map]) {
   // All councils
   const columns = [
     ['Council', c => c.council], ['Result', c => [AHEAD, MIXED, BEHIND].indexOf(c.label) * 100 - c.ways_ahead], [`Ahead, out of ${s.ways}`, c => c.ways_ahead], ['Target by 2051', c => c.target],
-    ['Needed a year', c => c.needed_per_year], ['Approved since July 2023', c => c.approved], ['Net homes', c => c.net], ['Share of even pace', c => c.share_of_pace_pct]];
+    ['Needed a year', c => c.needed_per_year], ['Approved since July 2023', c => c.approved], ['Net approvals', c => c.net], ['Share of even pace', c => c.share_of_pace_pct]];
   let sorted = 7, down = true;
   const thead = make('tr', {}, ...columns.map(([name], i) => make('th', { scope: 'col', class: i === 1 ? 'l' : null }, make('button', { class: 'sort', type: 'button', onclick: () => { down = sorted === i ? !down : i > 1; sorted = i; list(); } }, name))));
   const body = make('tbody');
@@ -490,6 +491,7 @@ function start([data, map]) {
   $('choices').append(...head(['Choice', 'Option', 'Councils ahead', 'Switch to ahead', 'Switch to behind'], 'Councils that change side when one choice changes'),
     make('tbody', {}, ...data.choices.map(o => { const tr = row(names[o.choice], [o.description + (o.main_measure ? ' (main measure)' : ''), ...[o.councils_ahead, o.main_measure ? '\u2013' : o.switch_to_ahead, o.main_measure ? '\u2013' : o.switch_to_behind].map(String)]); tr.children[1].className = 'l'; return tr; })));
   $('choices').querySelectorAll('thead th')[1].className = 'l';
+  $('choices-intro').textContent += ' The catch-up pace moves none by itself, because an area that has approved enough so far also needs fewer a year from now on. It only matters alongside the shorter windows.';
   const late = s.would_change_with_2025_start;
   $('late').textContent = `At least one council\u2019s published figures work out to 26 years, which means starting in 2025. We tested that after the results were in, so it changes nothing above. It would move ${late.length === 0 ? 'no council' : `${late.length} council${late.length === 1 ? '' : 's'} (${late.join(', ')})`} out of \u201cahead every way\u201d or \u201cbehind every way\u201d.`;
 

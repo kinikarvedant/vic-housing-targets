@@ -54,7 +54,8 @@ That makes 2 × 3 × 2 × 2 = 24 combinations. Every council is measured all 24 
 
 - An approval isn't a finished home. Some approved homes are never built, and those that are can take years.
 - A demolition approval isn't a demolition. Some don't go ahead, and homes lost to fire or flood, or demolished without approval, aren't counted.
-- The ABS revises its figures. It says revisions are generally confined to the last 12 to 18 months.
+- The ABS revises its figures. It says revisions are generally confined to the last 12 to 18 months. For the 16 months from July 2024, the first figures published for the 79 councils added up to 74,215 homes. The same months now add up to 76,080. One council's month can move much further: Moonee Valley's October 2024 figure was first 46 and is now 333.
+- Approvals minus demolition approvals isn't an official measure of new homes. The ABS works out real gains from homes finished minus homes removed, which it doesn't publish for councils. We call ours "net approvals". A demolition is usually approved some months before its replacement, so it only makes sense over long periods.
 - The start year is our reading. The clause doesn't give one.
 - A council can't control how many people apply to build. It doesn't issue every permit either: in Victoria a building permit can come from [a private building surveyor or the council's own](https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/plans-and-permits). "Ahead" and "behind" describe the area, not the council's performance.
 - Homes approved before July 2023 aren't counted, even if they were finished later and add to the area's homes.
@@ -65,5 +66,6 @@ That makes 2 × 3 × 2 × 2 = 24 combinations. Every council is measured all 24 
 **22 December 2026, after the results were calculated.** The 24 ways, the labels and the rules are unchanged, and so is every result. We:
 
 - changed "councils approving homes" to "homes approved in council areas", because private building surveyors issue permits too
-- added two limits: homes approved before July 2023, and homes in mainly commercial buildings
+- added four limits: homes approved before July 2023, homes in mainly commercial buildings, how far figures get revised, and what "net approvals" isn't
+- noticed that four of the 24 ways repeat four others. When everything since the start is counted, the even pace and the catch-up pace always agree: if enough has been approved so far, the yearly need from now on is lower too. So there are 20 ways that can differ. The labels are the same whether you count 20 or 24
 - added an extra check. Monash Council's [August 2025 figures](https://www.monash.vic.gov.au/About-Us/News/Responses-to-Media-Questions/Media-Responses-2025/Media-response-Planning-approvals) work out to 26 years, not 27 or 28. We tested a July 2025 start as well and list the areas whose "ahead every way" or "behind every way" label wouldn't survive it, in `results/summary.json`. It doesn't change any label, because it was added after we had seen the results.
