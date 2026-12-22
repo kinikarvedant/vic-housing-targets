@@ -2,15 +2,15 @@
 
 This guide follows the build in the order it happened. For each step it says what we did, why, what else we could have done, and what actually came out, including the wrong turns. If you know basic Python and Excel you should be able to follow it and run everything yourself.
 
-Words in *italics* are explained in the [glossary](#glossary) at the end.
+Terms are explained in the [glossary](#glossary) at the end.
 
 **The question.** Each of Victoria's 79 councils has a housing target for 2051. Are enough new homes being approved to be on pace for it? And does the answer hold if you measure it a different, equally fair way?
 
 ## Step 1. Find the official targets
 
-**What we did.** We found the full table of 79 targets in the law itself: clause 16.01-1S of the Victoria Planning Provisions, the state-wide rules that every council's planning scheme contains. `fetch.py` downloads the clause as a PDF, reads the two tables, and writes `data/targets.csv`.
+**What we did.** We found the full table of 79 targets in the planning rules themselves: clause 16.01-1S of the Victoria Planning Provisions, the state-wide rules that every council's planning scheme contains. `fetch.py` downloads the clause as a PDF, reads the two tables, and writes `data/targets.csv`.
 
-**Why it matters.** Every result divides by a target. If one target is wrong, or is an old draft, that council's result is wrong and nobody would notice. Draft targets from June 2024 are still easy to find online, and they differ: Boroondara's draft was 67,000 and its final target is 65,500.
+**Why it matters.** Every result divides by a target. If one target is wrong, or is an old draft, that council's result is wrong and nobody would notice. Draft targets were published for comment in 2024, and some changed a lot. Mornington Peninsula's draft was 31,000 and its final target is 24,000.
 
 **What else we could have done.**
 
@@ -18,7 +18,7 @@ Words in *italics* are explained in the [glossary](#glossary) at the end.
 |---|---|---|
 | Copy the table from the planning department's web page | Easy to read, and it is official | The page blocks scripts, so nothing could check it automatically |
 | Use another tracker's table | Already typed up | Second-hand. A mistake there becomes our mistake, with no way to tell |
-| **Read the clause from the planning scheme service** | It is the law, it carries a version number, and a script can read it again every month | It is a PDF, so the numbers have to be pulled out of text |
+| **Read the clause from the planning scheme service** | It is the planning rule itself, it carries a version number, and a script can read it again every month | It is a PDF, so the numbers have to be pulled out of text |
 
 **Why this one won.** The clause is what the targets legally are. It also solves a real problem. The state government changed after the November 2026 election, and targets set by the last government could change. The script reads the clause again on every run and stops if any number differs from ours. If the state published the table as open data, we would switch to that.
 
@@ -39,7 +39,8 @@ Words in *italics* are explained in the [glossary](#glossary) at the end.
 
 **What we found.**
 - **It is about planning, not building.** The clause tells councils to "accommodate housing targets" by making sure their zones allow enough homes. Councils don't build homes or decide when a builder starts. So being behind the pace isn't a council breaking a rule, and this project never says it is.
-- **The start year isn't written down.** The clause gives no start date. The Housing Statement says 2.24 million homes by 2051 is "around 80,000 a year". Divide one by the other and you get 28 years, which means starting in 2023. But at least two council papers from 2024 worked with 27 years.
+- **The clause gives no dates.** It doesn't mention a start, and it doesn't mention 2051 either. That year comes from the state's Housing Statement of September 2023, which says 2.24 million homes by 2051 is "around 80,000 a year". Divide one by the other and you get 28 years. The same page gives population growth "over the next 28 years". So the count starts in 2023. But Mornington Peninsula Shire's August 2024 paper used 27 years. We also assume the targets end in June 2051.
+- **The targets are newer than the clock.** They joined the planning rules in September 2025. Counting from July 2023 follows the state's own sums, but it includes about two years before councils had a final target. The page says so.
 
 **What else we could have done.** Pick 28 years and not mention it. Most readers would never ask. But a different start year changes every council's pace, so hiding the choice would hide some of the uncertainty.
 
@@ -59,9 +60,9 @@ Words in *italics* are explained in the [glossary](#glossary) at the end.
 | Completions | Counts real homes | The ABS publishes them for states, not councils |
 | Population growth | Easy to find | Measures people, not homes, and comes out once a year |
 
-**Why the API, and not the spreadsheets?** The ABS also publishes spreadsheets, but the council ones hold yearly totals, and a person has to download them. The API gives months, and a script can ask for exactly the rows it needs. Copying numbers off a web page was never a serious option: it breaks when the page changes.
+**Why the API, and not the spreadsheets?** The ABS also publishes council figures as files to download. The API lets a script ask for exactly the rows it needs, month by month, and every year arrives in the same layout. Copying numbers off a web page was never a serious option: it breaks when the page changes.
 
-**Why keep every download?** The ABS revises its figures. If we only kept the latest copy, we could never show what changed. Each new release gets its own folder and old ones are never overwritten. Compressed, one release is about 80 KB, so this costs almost nothing.
+**Why keep every download?** The ABS revises its figures. If we only kept the latest copy, we could never show what changed. Each new release gets its own folder and old ones are never overwritten. Compressed, one release is under 100 KB, so this costs almost nothing.
 
 **One dataset per year, and one council with two codes.** The ABS has a separate dataset for each financial year, because council boundaries can change on 1 July. We compared all nine lists of council codes. One thing changed: Moreland (25250) was renamed Merri-bek and became 24700 from 2023-24. The build joins the two. Without that, Merri-bek would seem to have approved nothing before July 2023.
 
@@ -75,7 +76,7 @@ Words in *italics* are explained in the [glossary](#glossary) at the end.
 
 **What happened.** We nearly missed this. Asking the ABS API for council demolitions returned nothing, and our first plan said there was no net figure for councils. Then the ABS method page mentioned small-area demolition files, published as ZIP files beside each monthly issue. They cover every council.
 
-Each file holds only two financial years, so we keep three: January 2026, June 2026 and the newest. Together they go back past July 2023.
+No single file covers the whole period with the latest figures. The January 2026 file goes back to July 2022, and the later ones hold two financial years each. So we keep three: January 2026, June 2026 and the newest. Where two files cover the same quarter, the newer one is used. Quarters are written like `2023-3`, which means July to September 2023.
 
 A safety check stopped our first run. Merri-bek and Moreland are both listed in every quarter, with zeros under whichever code isn't in use. The build now adds the two together, and still stops if both ever have figures in the same quarter.
 
@@ -91,7 +92,7 @@ A safety check stopped our first run. Merri-bek and Moreland are both listed in 
 
 ## Step 5. Fix the method before looking at the answer
 
-**What we did.** We wrote [method.md](method.md) and saved it in the project's history before any council's approvals were compared with its target. The first commit has the method and no results. You can check the order in the commit list.
+**What we did.** We saved [method.md](method.md) in the project's history first. The first commit has the method and no results, and you can check that in the commit list. That shows the order things were saved in. It can't prove more than that, so every later change to the method is listed at the bottom of the file.
 
 **Why it matters.** There are many fair ways to do this sum. If you see the results first, it is easy to drift towards the method that tells the best story, even without meaning to.
 
@@ -114,8 +115,8 @@ A safety check stopped our first run. Merri-bek and Moreland are both listed in 
 **Why it matters.** This runs every month with nobody watching. A half-finished download would still produce a map, and the map would look fine. So the build stops, and the last good version stays online, if any of these happen:
 
 - there aren't exactly 79 councils, or a council has a missing or repeated month
-- the council rows don't add up to the ABS figure for Victoria, in any month or quarter
-- the targets don't add up to 2,239,700, or any target has changed
+- the council rows, plus the few areas outside any council, don't add up to the ABS figure for Victoria, in any month or quarter
+- the targets don't add up to 2,239,700, or `fetch.py` finds that one has changed
 - there are fewer months than last time
 
 **One council by hand.** Warrnambool's target is 7,200 homes.
@@ -130,7 +131,7 @@ So the answer depends on how you measure. Across all 24 ways, Warrnambool is ahe
 
 **What else we could have done.** We could have used a database. It would help with millions of rows or many people writing at once. We have about 9,000 rows and one writer. Plain CSV files open in Excel, and the project's history shows exactly which numbers changed each month. If this grew to every council in Australia with daily updates, a database would start to earn its place.
 
-**What happened.** We wrote the tests before running the real numbers. They use a made-up council with round figures, so the right answers could be worked out on paper. They also break the real data on purpose, one way at a time, and check that the build stops every time.
+**What happened.** The tests use a made-up council with round figures, so the right answers can be worked out on paper. They also break the real data on purpose, one way at a time, and check that the build stops every time.
 
 **Check it yourself.** Run `python build.py`, then `python test_build.py`. To redo the Warrnambool sum, filter `results/approvals_monthly.csv` and `results/demolitions_quarterly.csv`.
 
@@ -140,19 +141,20 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 
 | Label | Councils |
 |---|---|
-| Ahead every way | 11 |
+| Ahead every way (all 24) | 11 |
 | Depends how you measure | 21 |
-| Behind every way | 47 |
+| Behind every way (all 24) | 47 |
 
 **What we learned.**
 
-- **For 58 of the 79, the method doesn't matter.** They are ahead or behind whichever fair way you measure.
+- **For 58 of the 79, all 24 methods agree.** That doesn't mean every method anyone could think of would agree. See the extra check below.
+- **Four of the 11 ahead have small targets:** Ararat, Buloke, Loddon and Yarriambiack. Loddon is one home ahead, with 65 against 64 needed. One building could change that.
 - **For the other 21, it decides the answer.** Anyone who quotes a single figure for one of these should say how it was worked out.
 - **The time window matters most.** Swap "everything since July 2023" for "the last 12 months" and 12 councils change sides: nine to ahead and three to behind.
 - **Demolitions matter next.** Leave them in and seven more councils look ahead.
 - **Across Victoria,** 178,682 homes were approved and 24,232 were approved for demolition. The net 154,450 is 59% of the even pace.
 
-**What surprised us.** The catch-up pace changed nothing on its own. It turns out it can't. If an area has approved enough homes so far, it also needs fewer a year from now on, so the two paces always agree when you count everything since the start. That means four of our 24 ways repeat four others. We kept the 24, because the method was already fixed, and wrote the overlap down in [method.md](method.md). No label changes if you count only the 20 that can differ.
+**What surprised us.** The catch-up pace changed nothing on its own. It turns out it can't. If an area is ahead so far, less is left to do, so the yearly need drops. If it is behind, the need rises. Either way it stays on the same side, as long as you count everything since the start. That means four of our 24 ways repeat four others. We kept the 24, because the method was already fixed, and wrote the overlap down in [method.md](method.md). No label changes if you count only the 20 that can differ.
 
 **A mistake we caught late.** Our first draft asked which *councils were approving* enough homes. That is wrong. In Victoria a building permit can come from a private building surveyor, not only the council. We changed the wording everywhere to homes approved *in* a council area.
 
@@ -181,7 +183,7 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 
 **What happened.** Testing at phone width showed the page nearly twice as wide as the screen. Hidden labels for screen readers were sticking out past a scrolling table. We also found "100%" printed beside a "behind" marker, because 99.6% had been rounded up. The page now shows one decimal place when that happens.
 
-**Check it yourself.** Run `python -m http.server --directory demo` and open the address it prints. Try `?council=casey` on the end, and then `?council=nowhere`.
+**Check it yourself.** Run `python -m http.server --directory demo` and open http://localhost:8000. Try `?council=casey` on the end, and then `?council=nowhere`.
 
 ## Step 9. Build the Excel workbook
 
@@ -193,7 +195,7 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 
 **What happened.** We planned to use a Python library called openpyxl. It saves formulas without their answers. Excel shows downloaded files in a protected mode that doesn't calculate, so every cell would have looked empty until the reader clicked Enable Editing. We switched to XlsxWriter, which saves the answer next to the formula.
 
-**How it was checked.** We opened it in Excel and recalculated all 763 formulas. There were no errors, and every answer matched the saved one. Then we ran the lookup through 263 combinations of council and method. All 263 matched `results/measures.csv`.
+**How it was checked.** We opened it in Excel and recalculated all 763 formulas. There were no errors, and every answer matched the saved one. Then we picked five councils in the lookup (Whitehorse, Wyndham, Greater Geelong, Buloke and Queenscliffe). Each gave the same figures as the site.
 
 ## Step 10. Update it every month
 
@@ -207,9 +209,9 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 |---|---|---|
 | Run it by hand | Someone looks at the figures each time | It gets forgotten, and the page quietly goes out of date |
 | A scheduled job on our own server | Full control | If the server is off, nothing updates, and nobody else can see why |
-| **GitHub Actions and GitHub Pages** | Free for public projects, and anyone can read the log of every run | Depends on GitHub |
+| **GitHub Actions and GitHub Pages** | Free for public projects, and the log of every run is public (GitHub asks you to sign in to read it) | Depends on GitHub |
 
-**What could still go wrong.** From January 2027 the ABS moves to new council boundaries, and it will reissue the figures from July 2026. If a council code changes, the build will stop and somebody will have to look. That is on purpose.
+**What could still go wrong.** The [ABS says](https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia) it will move to 2026 council boundaries with its January 2027 issue, which comes out in March 2027. Until then it is still using the 2025 ones. If a council code changes, the build will stop and somebody will have to look. That is on purpose.
 
 ## Step 11. Work it all out a second time
 
@@ -227,7 +229,7 @@ We also compared our figures with Delora, another tracker. All 79 targets match.
 
 ## What was left out, and why
 
-- **Finished homes.** The ABS doesn't publish them for councils.
+- **Finished homes.** The ABS doesn't publish current figures for councils.
 - **State building permit records.** Victoria's building regulator publishes permit files that may show finished homes. Its site refuses automated downloads, so we left them.
 - **Townhouses and apartments separately.** The council figures only split houses from everything else.
 - **Suburb figures.** The targets are for councils. Splitting them by suburb would mean guessing.
@@ -240,9 +242,12 @@ We also compared our figures with Delora, another tracker. All 79 targets match.
 - **API:** a web address a program can ask for data, and get back rows instead of a page.
 - **Approval (building approval):** permission to start building. In Victoria this is usually a building permit. It comes after any planning permit.
 - **Catch-up pace:** homes still needed, divided by the years left.
+- **Commit:** a saved step in the project's history, with a date and a note.
 - **CSV:** a plain text table that any spreadsheet can open.
 - **Established area:** a part of the city that is already built up.
 - **Even pace:** the whole target divided by the whole number of years.
 - **Greenfield:** land on the edge of a city or town that hasn't been built on.
 - **Net approvals:** homes approved minus homes approved for demolition. This is our name for it, not an official measure.
+- **Planning scheme:** the rule book for how land in a council area can be used and built on. Its zones and overlays are maps that say what is allowed where.
 - **Static site:** a page made of finished files, with no program running behind it.
+- **Unincorporated area:** land that no council looks after, such as an alpine resort.

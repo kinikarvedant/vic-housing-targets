@@ -7,7 +7,7 @@
     python fetch.py
 
 A new folder in data/raw/ is written only when the approvals have changed since the last one, so old releases are
-never overwritten. Demolition files are kept side by side, because each one covers only this financial year and the last.
+never overwritten. Demolition files are kept side by side, because no single one covers the whole period.
 data/targets.csv is written once. After that the clause is read again on every run, and the script stops if any target
 has changed, because a changed target needs a person to look at it.
 """

@@ -188,7 +188,7 @@
             <button class="btn" type="button" data-view="melbourne" aria-pressed="false">Melbourne</button>
           </div>
         </div>
-        <div class="map"><svg id="map" role="img" aria-label="Map of Victoria's 79 councils, coloured by result. The table below has the same information." preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="map"><svg id="map" role="img" aria-label="Map of Victoria's 79 council areas, coloured by result. The table below has the same information." preserveAspectRatio="xMidYMid meet"></svg></div>
         <ul class="legend" id="map-legend"></ul>
       </div>
     </section>
@@ -207,16 +207,16 @@
         </ul>
         <div class="chart"><svg id="chart" tabindex="0" role="group" aria-roledescription="chart" aria-labelledby="chart-h" aria-describedby="chart-help"></svg></div>
         <p id="readout" aria-live="polite"></p>
-        <p class="note" id="chart-help">Point at a month, or select the chart and use the left and right arrow keys. Bars show every approval. The dashed line starts in July 2023 and is the number needed after demolitions.</p>
+        <p class="note" id="chart-help">Point at a month, or select the chart and use the left and right arrow keys. Bars show every approval, before demolitions come off. The dashed line starts in July 2023 and is the number needed after demolitions. So where many homes are knocked down, the bars look better than the net figures above.</p>
         <div class="table-wrap" style="margin-top:20px" tabindex="0" role="region" aria-label="Approvals by financial year"><table id="years"></table></div>
         <h3 style="margin-top:28px">All 24 results</h3>
-        <p class="intro">Each figure is homes approved a year as a share of homes needed a year. At 100% or more the council is ahead.</p>
+        <p class="intro">Each figure is homes approved a year as a share of homes needed a year. At 100% or more the area is ahead.</p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="All 24 results"><table id="ways"></table></div>
       </div>
     </section>
 
     <section aria-labelledby="table-h">
-      <h2 id="table-h">All 79 councils</h2>
+      <h2 id="table-h">All 79 council areas</h2>
       <div class="panel">
         <div class="controls">
           <div class="field"><label for="search">Search</label><input id="search" type="search" autocomplete="off" placeholder="Council name"></div>
@@ -243,13 +243,14 @@
           <li>A council area is <b>ahead</b> when homes approved there each year are at least the homes needed each year. Otherwise it is <b>behind</b>.</li>
           <li>Four choices are open: when the clock starts, which approvals show the current pace, how the target is spread over the years, and whether demolitions come off. Every combination of the reasonable options is tested, which makes 24.</li>
           <li>The main measure counts everything approved since July 2023, minus demolition approvals, against an even pace over 28 years.</li>
-          <li>The ABS doesn't publish finished homes for councils, so net approvals are the closest current measure. They aren't an official count of new homes.</li>
-          <li>The method was written down before any council was measured.</li>
+          <li>The ABS doesn't publish current figures for finished homes in each council area, so we use approvals. Net approvals aren't an official count of new homes.</li>
+          <li>The method was saved in the project's public history before the results. Later changes to it are listed.</li>
         </ul></div>
         <div class="panel"><h3>What a target is</h3><ul>
-          <li>It is a planning target. State planning rules ask councils to make sure their zones leave room for enough homes by 2051.</li>
+          <li>It is a planning target. State planning rules ask councils to make sure their zones leave enough room for these homes.</li>
           <li>It isn't a yearly quota. Councils don't build the homes, and the <a href="https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/plans-and-permits">building permits</a> counted here can come from a private building surveyor or the council's own. So an area being behind the pace doesn't mean its council has broken a rule.</li>
-          <li>The rules don't give a start year. We use 2023 because the state's own figures work out to 28 years, and we test 2024 too.</li>
+          <li>The rules give no dates. The year 2051 comes from the state's 2023 Housing Statement, and we take it to mean June 2051. The statement's figures work out to 28 years, so we start in July 2023. We test July 2024 too.</li>
+          <li>The targets joined the planning rules in September 2025. These results include about two years before that.</li>
         </ul></div>
         <div class="panel"><h3>Limits</h3><ul>
           <li>An approval isn't a finished home. Some are never built. Homes approved before July 2023 aren't counted, even if they were finished later.</li>
@@ -339,11 +340,12 @@ function start([data, map]) {
   // The answer
   const n = s.labels, v = s.victoria;
   $('finding').replaceChildren(
-    make('strong', {}, `${n[AHEAD]} of Victoria\u2019s ${s.councils} council areas are ahead of the pace their target needs, however you measure it. ${n[BEHIND]} are behind however you measure it.`),
-    ` For the other ${n[MIXED]}, the answer depends on the method. This page tests ${s.ways} reasonable ways to measure and shows which results hold.`);
+    make('strong', {}, `${n[AHEAD]} of Victoria\u2019s ${s.councils} council areas are ahead of the pace their target needs under all ${s.ways} methods tested. ${n[BEHIND]} are behind under all of them.`),
+    ` For the other ${n[MIXED]}, the answer depends on the method.`);
   const words = {
-    [AHEAD]: 'Enough homes approved under all 24 methods.', [MIXED]: 'Ahead under some methods and behind under others.', [BEHIND]: 'Fewer homes approved than needed under all 24 methods.' };
-  $('stats').append(...[AHEAD, MIXED, BEHIND].map(l => make('div', { class: 'stat' }, make('div', { class: 'label' }, icon(l), l), make('div', { class: 'value' }, String(n[l]), make('small', {}, ' councils')), make('div', { class: 'sub' }, words[l]))));
+    [AHEAD]: 'Enough homes approved to keep the pace, under all 24 methods.', [MIXED]: 'Ahead under some methods and behind under others.', [BEHIND]: 'Fewer homes approved than the pace needs, under all 24 methods.' };
+  const small = l => { const k = councils.filter(c => c.label === l && c.small_target).length; return k ? ` ${k} ${k === 1 ? 'has a small target' : 'have small targets'}, where one apartment building can change the result.` : ''; };
+  $('stats').append(...[AHEAD, MIXED, BEHIND].map(l => make('div', { class: 'stat' }, make('div', { class: 'label' }, icon(l), l), make('div', { class: 'value' }, String(n[l]), make('small', {}, ' council areas')), make('div', { class: 'sub' }, words[l] + small(l)))));
   $('meta').textContent = `Across the state, ${num(v.approved)} homes were approved from July 2023 to ${month(s.measured_to)} and ${num(v.demolition_approvals)} were approved for demolition, a net ${num(v.net)}. An even pace needed ${num(v.needed_by_now)} by then, so that is ${Math.round(v.share_of_pace_pct)}% of the pace. ` +
     `Approvals run to ${month(s.latest_month)}. Results stop at ${month(s.measured_to)}, the last quarter with demolition figures. Targets are from planning rules ${s.clause_version}.`;
   $('content').hidden = false;
@@ -385,7 +387,7 @@ function start([data, map]) {
     $('detail').replaceChildren(
       make('h3', { style: 'font-size:1.6rem' }, c.council),
       make('p', { style: 'margin-bottom:.4em' }, tag(c.label, `. Ahead in ${c.ways_ahead} of ${s.ways}.`)),
-      make('p', { class: 'intro' }, `The target for ${c.council} is ${num(c.target)} more homes by 2051. From July 2023 to ${month(s.measured_to)}, ${num(c.approved)} homes were approved there and ${num(c.demolition_approvals)} were approved for demolition, a net ${num(c.net)}. An even pace needed ${num(c.needed_by_now)} by then, so ${c.council} is ${gap === 0 ? 'exactly on' : `${num(Math.abs(gap))} ${gap > 0 ? 'above' : 'below'}`} that pace.` +
+      make('p', { class: 'intro' }, `The target for ${c.council} is ${num(c.target)} more homes by 2051. From July 2023 to ${month(s.measured_to)}, ${num(c.approved)} homes were approved there and ${num(c.demolition_approvals)} were approved for demolition, a net ${num(c.net)}. An even pace needed ${num(c.needed_by_now)} by then, so the area is ${gap === 0 ? 'exactly on' : `${num(Math.abs(gap))} ${gap > 0 ? 'above' : 'below'}`} that pace.` +
         (c.small_target ? ' The target is small, so one apartment building can change the result.' : '')),
       make('dl', { class: 'facts' }, fact('Target by 2051', num(c.target)), fact('Needed a year, even pace', num(c.needed_per_year)), fact('Net approvals since July 2023', num(c.net)), fact('Share of even pace', c.share_of_pace_pct + '%'), fact('Needed a year from now, to catch up', num(c.catch_up_per_year))));
     drawChart(c);
@@ -480,7 +482,7 @@ function start([data, map]) {
       tr.children[1].replaceChildren(tag(c.label));
       return tr;
     }));
-    $('count').textContent = rows.length ? `Showing ${rows.length} of ${councils.length} councils.` : 'No council matches. Try a shorter name, or clear the filters.';
+    $('count').textContent = rows.length ? `Showing ${rows.length} of ${councils.length} council areas.` : 'No council matches. Try a shorter name, or clear the filters.';
   }
   ['search', 'by-label', 'by-region'].forEach(id => $(id).addEventListener('input', list));
   list();
@@ -488,8 +490,8 @@ function start([data, map]) {
   // The four choices
   const names = { start: 'When the clock starts', window: 'Which approvals count', pace: 'How the target is spread', count: 'Demolitions' };
   const biggest = data.choices.reduce((a, b) => b.switch_to_ahead + b.switch_to_behind > a.switch_to_ahead + a.switch_to_behind ? b : a);
-  $('choices-intro').textContent = `Start from the main measure, where ${s.ahead_on_main_measure} councils are ahead, and change one thing at a time. ${biggest.description} moves the most councils: ${biggest.switch_to_ahead + biggest.switch_to_behind} switch sides.`;
-  $('choices').append(...head(['Choice', 'Option', 'Councils ahead', 'Switch to ahead', 'Switch to behind'], 'Councils that change side when one choice changes'),
+  $('choices-intro').textContent = `Start from the main measure, where ${s.ahead_on_main_measure} council areas are ahead, and change one thing at a time. ${biggest.description} moves the most: ${biggest.switch_to_ahead + biggest.switch_to_behind} switch sides.`;
+  $('choices').append(...head(['Choice', 'Option', 'Council areas ahead', 'Switch to ahead', 'Switch to behind'], 'Council areas that change side when one choice changes'),
     make('tbody', {}, ...data.choices.map(o => { const tr = row(names[o.choice], [o.description + (o.main_measure ? ' (main measure)' : ''), ...[o.councils_ahead, o.main_measure ? '\u2013' : o.switch_to_ahead, o.main_measure ? '\u2013' : o.switch_to_behind].map(String)]); tr.children[1].className = 'l'; return tr; })));
   $('choices').querySelectorAll('thead th')[1].className = 'l';
   $('choices-intro').textContent += ' The catch-up pace moves none by itself, because an area that has approved enough so far also needs fewer a year from now on. It only matters alongside the shorter windows.';

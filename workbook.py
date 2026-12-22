@@ -120,9 +120,9 @@ def main():
     front.write(4, 2, "The clock starts in July 2023. See the method sheet.", text)
     for label, cell in (("first_month", "$B$5"), ("last_month", "$B$6"), ("years_measured", "$B$7")):
         book.define_name(label, f"=Summary!{cell}")
-    front.write_row(8, 0, ["Result", "Councils", "What it means"], head)
-    front.write(8, 1, "Councils", head_right)
-    for i, (label, meaning) in enumerate(zip(LABELS, ("Enough homes approved under all 24 methods", "Ahead under some methods and behind under others", "Fewer homes approved than needed under all 24 methods")), 9):
+    front.write_row(8, 0, ["Result", "Council areas", "What it means"], head)
+    front.write(8, 1, "Council areas", head_right)
+    for i, (label, meaning) in enumerate(zip(LABELS, ("Enough homes approved to keep the pace, under all 24 methods", "Ahead under some methods and behind under others", "Fewer homes approved than the pace needs, under all 24 methods")), 9):
         front.write(i, 0, label, text)
         front.write_formula(i, 1, f"=COUNTIF(results,A{i + 1})", big, s["labels"][label])
         front.write(i, 2, meaning, fmt(indent=1))
@@ -203,6 +203,7 @@ def main():
         "A council area is ahead when homes approved there each year are at least the homes needed each year. Otherwise it is behind.",
         "Four choices are open: when the clock starts, which approvals show the current pace, how the target is spread, and whether demolitions come off. Every combination is tested, which makes 24.",
         "The target is a planning target, not a yearly quota. Councils don't build the homes, and permits can come from a private building surveyor or the council's own. Behind describes the pace in the area. It doesn't mean a council has broken a rule.",
+        "The planning rules give no dates. The year 2051 comes from the state's 2023 Housing Statement, and June 2051 is assumed. The targets joined the rules in September 2025, so the results include about two years before that.",
         "An approval isn't a finished home, and a demolition approval isn't always used. The ABS revises its figures, mostly within 12 to 18 months. Nothing here is a forecast.",
         f"A small target needs fewer than {SMALL} homes a year. One apartment building can change the result there.",
         f"Targets: Victoria Planning Provisions, clause 16.01-1S, {s['clause_version']}, {s['clause_date']}.",
