@@ -211,6 +211,8 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 | A scheduled job on our own server | Full control | If the server is off, nothing updates, and nobody else can see why |
 | **GitHub Actions and GitHub Pages** | Free for public projects, and the log of every run is public (GitHub asks you to sign in to read it) | Depends on GitHub |
 
+**What happened.** We ran the job by hand on 22 December 2026. It found nothing new, ran every test, saved nothing and published the page again, which is what it should do. A month with new figures hasn't come yet. So we rehearsed one in a separate copy: we took October out of the saved data and ran the same steps. They saved a new dated folder beside the old one, rebuilt everything and passed every test. The first real one is due in January 2027.
+
 **What could still go wrong.** The [ABS says](https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia) it will move to 2026 council boundaries with its January 2027 issue, which comes out in March 2027. Until then it is still using the 2025 ones. If a council code changes, the build will stop and somebody will have to look. That is on purpose.
 
 ## Step 11. Work it all out a second time
