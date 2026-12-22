@@ -33,7 +33,7 @@ Four things about that comparison are open to choice: when the clock starts, whi
 
 ## Get the data
 
-Everything is in [`results/`](results) as CSV, and on the live page as an Excel workbook with working formulas.
+Everything is in [`results/`](results) as CSV, and on the live page as an Excel workbook with working formulas and a Power BI report.
 
 | File | What's in it |
 |---|---|
@@ -42,6 +42,10 @@ Everything is in [`results/`](results) as CSV, and on the live page as an Excel 
 | `approvals_monthly.csv` | Homes approved each month since July 2018 |
 | `demolitions_quarterly.csv` | Homes approved for demolition each quarter since July 2023 |
 | `choices.csv` | How many councils change sides when one choice changes |
+
+The [Power BI report](https://kinikarvedant.github.io/vic-housing-targets/downloads/vic-housing-targets.pbix) opens in Power BI Desktop, which is free and runs on Windows. It shows the figures from the day it was saved, 22 December 2026. Press Refresh to load the newest ones. Its model and pages are also in [`powerbi/`](powerbi) as text files.
+
+![The Power BI report's first page, with four headline figures, four pickers for the method, a table of councils and a bar chart of planning areas](docs/power-bi-overview.png)
 
 Quarters look like `2023-3`, which means July to September 2023.
 

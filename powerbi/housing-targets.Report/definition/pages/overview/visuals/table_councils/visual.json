@@ -1,0 +1,240 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "table_councils",
+  "position": {
+    "x": 24,
+    "y": 310,
+    "z": 1100,
+    "height": 398,
+    "width": 804,
+    "tabOrder": 1100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Councils"
+                    }
+                  },
+                  "Property": "Council"
+                }
+              },
+              "queryRef": "Councils.Council",
+              "nativeQueryRef": "Council"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Councils"
+                    }
+                  },
+                  "Property": "Target"
+                }
+              },
+              "queryRef": "Councils.Target",
+              "nativeQueryRef": "Target"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "Needed per year"
+                }
+              },
+              "queryRef": "Methods.Needed per year",
+              "nativeQueryRef": "Needed per year",
+              "displayName": "Needed a year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "Approved per year"
+                }
+              },
+              "queryRef": "Methods.Approved per year",
+              "nativeQueryRef": "Approved per year",
+              "displayName": "Approved a year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "Share of pace"
+                }
+              },
+              "queryRef": "Methods.Share of pace",
+              "nativeQueryRef": "Share of pace"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "On this method"
+                }
+              },
+              "queryRef": "Methods.On this method",
+              "nativeQueryRef": "On this method"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "Ways ahead"
+                }
+              },
+              "queryRef": "Methods.Ways ahead",
+              "nativeQueryRef": "Ways ahead",
+              "displayName": "Ways ahead"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Methods"
+                    }
+                  },
+                  "Property": "Result"
+                }
+              },
+              "queryRef": "Methods.Result",
+              "nativeQueryRef": "Result",
+              "displayName": "All 24 methods"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Methods"
+                  }
+                },
+                "Property": "Share of pace"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Every council area'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of the 79 council areas on the method picked: target, homes needed and approved a year, share of pace, ahead or behind, and the result across all 24 methods'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

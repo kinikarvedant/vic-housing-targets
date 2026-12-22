@@ -1,0 +1,44 @@
+/// One row for each day from the first approval month to the last.
+table Date
+	lineageTag: 7079be4d-af5a-4911-bf33-605fa9a95da2
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: d mmm yyyy
+		lineageTag: 4b620f93-4576-41a1-8da3-02d053a32d74
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First day of the month, used on the charts.
+	column 'Month start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 1ce5a744-783e-4e2b-ae97-84426cd3b3ee
+		summarizeBy: none
+		sourceColumn: Month start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Financial year'
+		dataType: string
+		lineageTag: 3886abfa-3fb8-47d5-a438-e5d619cd07c6
+		summarizeBy: none
+		sourceColumn: Financial year
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    First = List.Min(Approvals[Month]),
+				    Last = Date.EndOfMonth(List.Max(Approvals[Month])),
+				    Days = List.Dates(First, Duration.Days(Last - First) + 1, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    WithMonth = Table.AddColumn(AsTable, "Month start", each Date.StartOfMonth([Date]), type date),
+				    WithYear = Table.AddColumn(WithMonth, "Financial year", each let y = Date.Year(Date.AddMonths([Date], -6)) in Text.From(y) & "-" & Text.End(Text.From(y + 1), 2), type text)
+				in
+				    WithYear
+

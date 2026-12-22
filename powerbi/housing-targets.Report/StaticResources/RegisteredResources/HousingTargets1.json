@@ -1,0 +1,36 @@
+{
+  "name": "HousingTargets1.json",
+  "dataColors": [
+    "#1F6FB2",
+    "#008F7A",
+    "#8A5CC2",
+    "#B8690F",
+    "#5A5A5A",
+    "#F5C518"
+  ],
+  "foreground": "#111111",
+  "background": "#FFFFFF",
+  "tableAccent": "#111111",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#111111"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#111111"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#111111"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 10,
+      "color": "#111111"
+    }
+  }
+}

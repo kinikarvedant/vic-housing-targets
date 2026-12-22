@@ -1,0 +1,234 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "left",
+  "position": {
+    "x": 24,
+    "y": 66,
+    "z": 100,
+    "height": 640,
+    "width": 604,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The question",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Are enough homes being approved in each council area to be on pace for its 2051 housing target, and does the answer hold when you measure it another reasonable way?",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "6pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The four choices",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "When the clock starts: July 2023 (28 years) or July 2024 (27 years).",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Which approvals show the pace: everything since the start, the last 3 years or the last 12 months.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How the target is spread: evenly, or at a catch-up pace over the years left.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "What counts: approvals minus demolition approvals, or all approvals.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Together they make 24 methods. The main one uses the first option each time.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "6pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The results",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ahead every way: ahead under all 24. Behind every way: behind under all 24. Anything else depends on the method.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "6pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Where the figures come from",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "14pt",
+                      "color": "#111111"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Approvals and demolition approvals are based on Australian Bureau of Statistics data, CC BY 4.0. Targets are from the Victoria Planning Provisions, clause 16.01-1S. Neither the ABS nor the Victorian Government has checked or endorsed this report.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12.5pt",
+                      "color": "#5A5A5A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The question, the four choices that make 24 methods, what the results mean, and the sources'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

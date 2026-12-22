@@ -1,0 +1,53 @@
+/// Homes approved for demolition in each council area each quarter, from July 2023. A quarter's figure sits in its last month.
+table Demolitions
+	lineageTag: 0eaa9c25-d1b7-44c7-b9ac-7db84a501157
+
+	/// Homes approved to be fully demolished. Some don't go ahead.
+	measure 'Homes approved for demolition' = SUM ( Demolitions[Homes] )
+		formatString: #,0
+		lineageTag: f3d5fe8b-efe6-45a2-9c34-4ef38e0f134a
+
+	/// The last month with demolition figures. Every result stops here.
+	measure 'Measured to' = CALCULATE ( MAX ( Demolitions[Month] ), REMOVEFILTERS () )
+		formatString: mmmm yyyy
+		lineageTag: 00846125-1be3-435f-b7d9-e322b647af91
+
+	column Code
+		dataType: string
+		isHidden
+		lineageTag: cba3d768-ad06-4657-a066-0e146bcb3b1e
+		summarizeBy: none
+		sourceColumn: Code
+
+	/// First day of the quarter's last month.
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 95cdf8ca-d590-4437-b5ec-a7fdbeb34f0a
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Homes
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: d6e4c2e8-85e7-4d8b-9b2d-dd15d11c8455
+		summarizeBy: none
+		sourceColumn: Homes
+
+	partition Demolitions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(Address, [RelativePath = "demolitions_quarterly.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Chosen = Table.SelectColumns(Headers, {"code", "quarter", "homes"}),
+				    Named = Table.RenameColumns(Chosen, {{"code", "Code"}, {"quarter", "Month"}, {"homes", "Homes"}}),
+				    Dated = Table.TransformColumns(Named, {{"Month", each #date(Number.From(Text.Start(_, 4)), Number.From(Text.End(_, 1)) * 3, 1), type date}}),
+				    Typed = Table.TransformColumnTypes(Dated, {{"Code", type text}, {"Homes", Int64.Type}}, "en-AU")
+				in
+				    Typed
+

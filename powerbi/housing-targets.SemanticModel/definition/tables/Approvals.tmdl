@@ -1,0 +1,80 @@
+/// Homes approved in each council area each month. Australian Bureau of Statistics, Building Approvals.
+table Approvals
+	lineageTag: ba88c917-ef31-4167-bf17-6a0bad94c7a5
+
+	/// All homes approved: houses, townhouses, units and apartments.
+	measure 'Homes approved' = SUM ( Approvals[Homes] )
+		formatString: #,0
+		lineageTag: 1b25b4ba-299e-4070-8f90-2a8a45e946e2
+
+	/// Houses only.
+	measure 'Houses approved' = SUM ( Approvals[Houses] )
+		formatString: #,0
+		lineageTag: 79a9a2e6-54d5-4170-8310-96a37509c07f
+
+	/// Every home that isn't a house.
+	measure 'Townhouses, units and apartments approved' = SUM ( Approvals[Other dwellings] )
+		formatString: #,0
+		lineageTag: 4a70dfc8-c647-4857-964b-366287e19a00
+
+	/// The newest month of approvals in the data.
+	measure 'Latest approvals month' = CALCULATE ( MAX ( Approvals[Month] ), REMOVEFILTERS () )
+		formatString: mmmm yyyy
+		lineageTag: 7da5df46-b307-407e-ad20-666d39ab04bb
+
+	column Code
+		dataType: string
+		isHidden
+		lineageTag: 59284644-4c86-40ea-9f64-b34b1d8a560b
+		summarizeBy: none
+		sourceColumn: Code
+
+	/// First day of the month.
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 759df521-df22-4f59-b57e-5cc13af6188c
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Homes
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 6184a433-11fd-44fe-a497-4f46fcfb177c
+		summarizeBy: none
+		sourceColumn: Homes
+
+	column Houses
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 602b3267-6a4a-42ff-ace8-4c788861145a
+		summarizeBy: none
+		sourceColumn: Houses
+
+	column 'Other dwellings'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 00c29c88-4bf2-4622-8327-e85ef50fcd33
+		summarizeBy: none
+		sourceColumn: Other dwellings
+
+	partition Approvals = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(Address, [RelativePath = "approvals_monthly.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Named = Table.RenameColumns(Table.RemoveColumns(Headers, {"council"}), {{"code", "Code"}, {"month", "Month"}, {"homes", "Homes"}, {"houses", "Houses"}, {"other_dwellings", "Other dwellings"}}),
+				    Dated = Table.TransformColumns(Named, {{"Month", each Date.FromText(_ & "-01", [Format = "yyyy-MM-dd", Culture = "en-AU"]), type date}}),
+				    Typed = Table.TransformColumnTypes(Dated, {{"Code", type text}, {"Homes", Int64.Type}, {"Houses", Int64.Type}, {"Other dwellings", Int64.Type}}, "en-AU")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

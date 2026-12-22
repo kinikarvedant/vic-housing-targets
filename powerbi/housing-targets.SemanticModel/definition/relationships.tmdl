@@ -1,0 +1,16 @@
+relationship 'Approvals to Councils'
+	fromColumn: Approvals.Code
+	toColumn: Councils.Code
+
+relationship 'Approvals to Date'
+	fromColumn: Approvals.Month
+	toColumn: Date.Date
+
+relationship 'Demolitions to Councils'
+	fromColumn: Demolitions.Code
+	toColumn: Councils.Code
+
+relationship 'Demolitions to Date'
+	fromColumn: Demolitions.Month
+	toColumn: Date.Date
+

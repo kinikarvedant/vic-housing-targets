@@ -1,0 +1,89 @@
+/// One row for each council area, with its 2051 target.
+table Councils
+	lineageTag: 3cbdd5a0-3e2e-4e66-a560-b165809614c7
+
+	/// Homes the planning rules set as the target to 2051.
+	measure Target = SUM ( Councils[Target homes] )
+		formatString: #,0
+		lineageTag: 5818d6f5-9d30-4a23-a353-516059621e24
+
+	/// Council areas ahead of the pace under all 24 methods.
+	measure 'Councils ahead every way' = COUNTROWS ( FILTER ( Councils, [Ways ahead] = [Ways tested] ) ) + 0
+		formatString: #,0
+		displayFolder: Council counts
+		lineageTag: 91111fd1-c7bf-4aaf-8723-c99ec2992427
+
+	/// Council areas ahead under some methods and behind under others.
+	measure 'Councils that depend on the method' = COUNTROWS ( FILTER ( Councils, [Ways ahead] > 0 && [Ways ahead] < [Ways tested] ) ) + 0
+		formatString: #,0
+		displayFolder: Council counts
+		lineageTag: 7eabc4fe-9368-4c5e-8aab-d0baca7850d0
+
+	/// Council areas behind the pace under all 24 methods.
+	measure 'Councils behind every way' = COUNTROWS ( FILTER ( Councils, [Ways ahead] = 0 ) ) + 0
+		formatString: #,0
+		displayFolder: Council counts
+		lineageTag: 558d43cf-d19f-405f-993d-b24af8c5939b
+
+	/// Council areas ahead under the method picked in the slicers.
+	measure 'Councils ahead on this method' = SUMX ( Councils, [Ahead] )
+		formatString: #,0
+		displayFolder: Council counts
+		lineageTag: a277fbf3-ffe9-4369-a3e5-a07de4ce6f1a
+
+	/// ABS council code.
+	column Code
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: b840db55-7319-4bee-9227-7fd981b0ff77
+		summarizeBy: none
+		sourceColumn: Code
+
+	column Council
+		dataType: string
+		lineageTag: 40879ac8-20a7-4ad1-8d51-668141e338c7
+		summarizeBy: none
+		sourceColumn: Council
+
+	/// Planning area the council belongs to.
+	column Area
+		dataType: string
+		lineageTag: 17ff0b8b-b991-426d-9e82-1df5f86cfc07
+		summarizeBy: none
+		sourceColumn: Area
+
+	column Region
+		dataType: string
+		lineageTag: 999016a7-8889-4548-9dec-78aa35eb871f
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'Target homes'
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 51e90a19-0e27-4294-890e-4433ca55f1f3
+		summarizeBy: none
+		sourceColumn: Target homes
+
+	/// Yes if the even pace is under 50 homes a year, so one building can change the result.
+	column 'Small target'
+		dataType: string
+		lineageTag: 52cbf36d-5a03-4330-b307-4ca000b7a8d8
+		summarizeBy: none
+		sourceColumn: Small target
+
+	partition Councils = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(Address, [RelativePath = "scorecard.csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Chosen = Table.SelectColumns(Headers, {"code", "council", "area", "region", "target", "small_target"}),
+				    Named = Table.RenameColumns(Chosen, {{"code", "Code"}, {"council", "Council"}, {"area", "Area"}, {"region", "Region"}, {"target", "Target homes"}, {"small_target", "Small target"}}),
+				    Worded = Table.TransformColumns(Named, {{"Small target", each if _ = "1" then "Yes" else "No", type text}}),
+				    Typed = Table.TransformColumnTypes(Worded, {{"Code", type text}, {"Council", type text}, {"Area", type text}, {"Region", type text}, {"Target homes", Int64.Type}}, "en-AU")
+				in
+				    Typed
+

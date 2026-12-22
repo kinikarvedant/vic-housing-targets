@@ -1,0 +1,228 @@
+/// The 24 ways to measure. Each row is one combination of the four choices. With nothing picked, measures use the main method.
+table Methods
+	lineageTag: e4823ef4-92e2-41c5-baf3-7dfea309c7ca
+
+	/// First month counted: July 2023 or July 2024.
+	measure 'Clock start' = DATE ( SELECTEDVALUE ( Methods[Start year], 2023 ), 7, 1 )
+		formatString: mmmm yyyy
+		displayFolder: Building blocks
+		lineageTag: 2056ad18-0e33-43b6-a82b-47fd89129544
+
+	/// Months from the clock start to the last month measured.
+	measure 'Months since start' = DATEDIFF ( [Clock start], [Measured to], MONTH ) + 1
+		formatString: #,0
+		displayFolder: Building blocks
+		lineageTag: d24a3f02-9fcc-428c-836f-89fa1fb31f74
+
+	/// How many months of approvals the method uses to work out the pace.
+	measure 'Months in window' = SWITCH ( SELECTEDVALUE ( Methods[Approvals order], 1 ), 1, [Months since start], 2, 36, 3, 12 )
+		formatString: #,0
+		displayFolder: Building blocks
+		lineageTag: f2a99e92-0d2d-4125-b29c-143ee70d9cc6
+
+	/// Approvals since the clock started, minus demolition approvals if the method takes them off.
+	measure 'Homes counted since start' =
+			VAR LastMonth = [Measured to]
+			VAR FirstMonth = [Clock start]
+			RETURN
+			    CALCULATE (
+			        [Homes approved] - IF ( SELECTEDVALUE ( Methods[Counts order], 1 ) = 1, [Homes approved for demolition] ),
+			        REMOVEFILTERS ( 'Date' ),
+			        'Date'[Date] >= FirstMonth && 'Date'[Date] <= LastMonth
+			    )
+		formatString: #,0
+		displayFolder: Building blocks
+		lineageTag: cbbd4dc2-45c3-4566-92a1-28744951f9f5
+
+	/// The same count, over the months the method uses.
+	measure 'Homes counted in window' =
+			VAR LastMonth = [Measured to]
+			VAR FirstMonth = EDATE ( LastMonth, 1 - [Months in window] )
+			RETURN
+			    CALCULATE (
+			        [Homes approved] - IF ( SELECTEDVALUE ( Methods[Counts order], 1 ) = 1, [Homes approved for demolition] ),
+			        REMOVEFILTERS ( 'Date' ),
+			        'Date'[Date] >= FirstMonth && 'Date'[Date] <= LastMonth
+			    )
+		formatString: #,0
+		displayFolder: Building blocks
+		lineageTag: 430f0042-ea42-42c3-8a9a-1d3881532a9f
+
+	/// Homes counted in the window, turned into a yearly rate.
+	measure 'Approved per year' = DIVIDE ( [Homes counted in window] * 12, [Months in window] )
+		formatString: #,0
+		displayFolder: On the method picked
+		lineageTag: bccccf44-e46d-4f13-9235-5766e1616bcb
+
+	/// Homes a year the target needs. Even pace spreads the target over the whole period. Catch-up pace spreads what's left over the years left. Targets are taken to end in June 2051.
+	measure 'Needed per year' =
+			VAR YearsInPeriod = 2051 - YEAR ( [Clock start] )
+			VAR YearsGone = DIVIDE ( [Months since start], 12 )
+			RETURN
+			    IF (
+			        SELECTEDVALUE ( Methods[Pace order], 1 ) = 1,
+			        DIVIDE ( [Target], YearsInPeriod ),
+			        MAX ( 0, DIVIDE ( [Target] - [Homes counted since start], YearsInPeriod - YearsGone ) )
+			    )
+		formatString: #,0
+		displayFolder: On the method picked
+		lineageTag: 91045fb7-aeb6-41c8-a65b-a6cec931e5b8
+
+	/// Approved per year as a share of needed per year. Never rounded up to 100% when it falls short.
+	measure 'Share of pace' =
+			VAR Share = DIVIDE ( [Approved per year], [Needed per year] )
+			RETURN
+			    IF ( Share < 1 && ROUND ( Share, 3 ) = 1, 0.999, Share )
+		formatString: 0.0%
+		displayFolder: On the method picked
+		lineageTag: fc33e56d-9f81-46ec-b677-f3b58d9499df
+
+	/// 1 if approvals keep up with the pace needed, 0 if not. A tie counts as ahead.
+	measure Ahead = IF ( [Approved per year] >= [Needed per year], 1, 0 )
+		formatString: 0
+		displayFolder: On the method picked
+		lineageTag: ad13f4fa-14d9-4fa5-b535-69aefcf701c7
+
+	/// Ahead or behind, in words.
+	measure 'On this method' = IF ( [Ahead] = 1, "Ahead", "Behind" )
+		displayFolder: On the method picked
+		lineageTag: 2cd878b0-e502-453c-aba9-842598639a4e
+
+	/// The method the slicers have picked, in words.
+	measure 'Method picked' =
+			SELECTEDVALUE ( Methods[Clock starts], "July 2023 (28 years)" ) & ", "
+			    & LOWER ( SELECTEDVALUE ( Methods[Approvals used], "Everything since the start" ) ) & ", "
+			    & LOWER ( SELECTEDVALUE ( Methods[Pace], "Even pace" ) ) & ", "
+			    & LOWER ( SELECTEDVALUE ( Methods[What counts], "Approvals minus demolition approvals" ) )
+		displayFolder: On the method picked
+		lineageTag: a8190d2c-31e6-4091-9af4-70db32f5cf0d
+
+	/// How many of the 24 methods put the area ahead.
+	measure 'Ways ahead' = SUMX ( ALL ( Methods ), [Ahead] )
+		formatString: 0
+		displayFolder: All 24 methods
+		lineageTag: 61c15920-b75f-4da0-80f4-0ab04edea9a9
+
+	/// How many methods there are.
+	measure 'Ways tested' = COUNTROWS ( ALL ( Methods ) )
+		formatString: 0
+		displayFolder: All 24 methods
+		lineageTag: e38b4e06-f5dd-4ca6-8d9a-67b6d29baa81
+
+	/// What all 24 methods say together.
+	measure Result =
+			VAR Ahead = [Ways ahead]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( [Target] ), BLANK (),
+			        Ahead = [Ways tested], "Ahead every way",
+			        Ahead = 0, "Behind every way",
+			        "Depends how you measure"
+			    )
+		displayFolder: All 24 methods
+		lineageTag: 51e244fa-d336-4413-bde7-53067320479c
+
+	/// Homes approved minus homes approved for demolition, on the main method.
+	measure 'Net approvals since July 2023' = CALCULATE ( [Homes counted since start], REMOVEFILTERS ( Methods ) )
+		formatString: #,0
+		displayFolder: Main method
+		lineageTag: 32478788-05bf-42b8-9da3-463a22a60e99
+
+	/// What an even pace needed from July 2023 to the last month measured.
+	measure 'Needed by now' = CALCULATE ( DIVIDE ( [Needed per year] * [Months since start], 12 ), REMOVEFILTERS ( Methods ) )
+		formatString: #,0
+		displayFolder: Main method
+		lineageTag: 8d831600-b674-42d3-9acf-894587876b3f
+
+	/// Share of pace on the main method.
+	measure 'Share of even pace' = CALCULATE ( [Share of pace], REMOVEFILTERS ( Methods ) )
+		formatString: 0.0%
+		displayFolder: Main method
+		lineageTag: a73ac741-dacf-4351-bdb5-e282ac4ca738
+
+	/// Blue for ahead, amber for behind. The figure is always shown too.
+	measure 'Cell colour' = IF ( [Ahead] = 1, "#D3E4F2", "#F6E4D0" )
+		isHidden
+		displayFolder: Formatting
+		lineageTag: 68fe6060-c4a8-4884-b01f-3fa1c95ef48e
+
+	/// The dates behind the figures.
+	measure 'Dates shown' = "Results run to " & FORMAT ( [Measured to], "mmmm yyyy" ) & ", the last quarter with demolition figures. Approvals run to " & FORMAT ( [Latest approvals month], "mmmm yyyy" ) & "."
+		displayFolder: Formatting
+		lineageTag: fba4c247-fafe-45e8-8b5e-34ad20c5b87f
+
+	column 'Clock starts'
+		dataType: string
+		lineageTag: 283c30e1-73f9-469e-a591-138a0f67a07a
+		summarizeBy: none
+		sourceColumn: Clock starts
+		sortByColumn: 'Start year'
+
+	column 'Start year'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: be508f98-68be-4e58-9a12-fc735d663bc4
+		summarizeBy: none
+		sourceColumn: Start year
+
+	column 'Approvals used'
+		dataType: string
+		lineageTag: 8f2e3024-b54c-40c0-8f27-e58f5a0001d2
+		summarizeBy: none
+		sourceColumn: Approvals used
+		sortByColumn: 'Approvals order'
+
+	column 'Approvals order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ed0e8b62-ae89-4867-b73e-789f4ab87f91
+		summarizeBy: none
+		sourceColumn: Approvals order
+
+	column Pace
+		dataType: string
+		lineageTag: 743b1cd5-5acd-43d4-8789-f64aad37f7f0
+		summarizeBy: none
+		sourceColumn: Pace
+		sortByColumn: 'Pace order'
+
+	column 'Pace order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3ecfe12a-9606-4c08-95c0-f24da002cbfa
+		summarizeBy: none
+		sourceColumn: Pace order
+
+	column 'What counts'
+		dataType: string
+		lineageTag: 2db946c6-12c9-4faf-b9c3-7ce1387aee89
+		summarizeBy: none
+		sourceColumn: What counts
+		sortByColumn: 'Counts order'
+
+	column 'Counts order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7fe03c4c-2c49-4257-9968-98a8cf04fb48
+		summarizeBy: none
+		sourceColumn: Counts order
+
+	partition Methods = m
+		mode: import
+		source =
+				let
+				    Starts = #table(type table [#"Clock starts" = text, #"Start year" = Int64.Type], {{"July 2023 (28 years)", 2023}, {"July 2024 (27 years)", 2024}}),
+				    Used = #table(type table [#"Approvals used" = text, #"Approvals order" = Int64.Type], {{"Everything since the start", 1}, {"Last 3 years", 2}, {"Last 12 months", 3}}),
+				    Paces = #table(type table [Pace = text, #"Pace order" = Int64.Type], {{"Even pace", 1}, {"Catch-up pace", 2}}),
+				    Counts = #table(type table [#"What counts" = text, #"Counts order" = Int64.Type], {{"Approvals minus demolition approvals", 1}, {"All approvals", 2}}),
+				    Pair = (left as table, right as table) => Table.ExpandTableColumn(Table.AddColumn(left, "Other", each right), "Other", Table.ColumnNames(right)),
+				    All = Pair(Pair(Pair(Starts, Used), Paces), Counts),
+				    Typed = Table.TransformColumnTypes(All, {{"Clock starts", type text}, {"Start year", Int64.Type}, {"Approvals used", type text}, {"Approvals order", Int64.Type}, {"Pace", type text}, {"Pace order", Int64.Type}, {"What counts", type text}, {"Counts order", Int64.Type}})
+				in
+				    Typed
+

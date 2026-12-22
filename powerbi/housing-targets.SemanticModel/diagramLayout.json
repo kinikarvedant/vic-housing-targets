@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 350.86591752676344,
+            "y": -50
+          },
+          "nodeIndex": "Approvals",
+          "nodeLineageTag": "ba88c917-ef31-4167-bf17-6a0bad94c7a5",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 324.7291977869566
+          },
+          "nodeIndex": "Demolitions",
+          "nodeLineageTag": "0eaa9c25-d1b7-44c7-b9ac-7db84a501157",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 66.680653278446528,
+            "y": -25.466413710915958
+          },
+          "nodeIndex": "Councils",
+          "nodeLineageTag": "3cbdd5a0-3e2e-4e66-a560-b165809614c7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 350.87232194288111,
+            "y": 311.69078485152983
+          },
+          "nodeIndex": "Date",
+          "nodeLineageTag": "7079be4d-af5a-4911-bf33-605fa9a95da2",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 584.87232194288117,
+            "y": 137.36459889347833
+          },
+          "nodeIndex": "Methods",
+          "nodeLineageTag": "e4823ef4-92e2-41c5-baf3-7dfea309c7ca",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

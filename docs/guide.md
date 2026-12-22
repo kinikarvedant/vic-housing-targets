@@ -229,6 +229,39 @@ We also compared our figures with Delora, another tracker. All 79 targets match.
 
 **Check it yourself.** Pick a council and do the Warrnambool sum from step 6 with its numbers.
 
+## Step 12. Build the Power BI report
+
+**What we did.** We made a three-page report from the published CSV files: an overview, one council up close, and the method and sources. You choose how to measure, and the table and chart follow. It's on the [live page](https://kinikarvedant.github.io/vic-housing-targets/#data) as a `.pbix` file, and in [`powerbi/`](../powerbi) as text files, so every change to it can be seen.
+
+![The report's page for one council, showing Casey's target, monthly approvals and all 24 results](power-bi-council.png)
+
+**Why Power BI as well.** Many analysts work in it, and it lets them join these figures to their own.
+
+**How the data is set up.** It's a star schema: small tables that describe things, joined to long tables that count things. `Councils` and `Date` describe. `Approvals` (7,900 rows) and `Demolitions` (1,027 rows) count. A fifth table, `Methods`, has one row for each of the 24 methods and isn't joined to anything. It only tells the sums which method you picked.
+
+**What else we could have done.**
+
+| Choice | What we picked | The other way, and why not |
+|---|---|---|
+| Shape of the data | A star schema | One wide table. It's quicker to set up, but each council's target would repeat on every monthly row, and adding up the column would give the wrong answer |
+| Where the sums happen | 30 measures, written in DAX and worked out when you look at them | Calculated columns. They are worked out once, when the data loads, so they can't follow the method you pick |
+| Where the 24 results come from | Worked out again inside the report | Load the finished `measures.csv`. That's easier, but you couldn't open a result and see how it was reached |
+| How the data gets in | Import, which keeps a copy inside the file | A live connection. Power BI doesn't offer one for CSV files on a website. Import also means the file works offline |
+| How people get it | A file to download | Publish it to the web from Power BI. That needs a work or school account, and the live page already does that job |
+
+**What happened.**
+
+- **The pickers didn't work at first.** When the mouse is over a table, Power BI shows a small toolbar above it. Ours covered the pickers and took the clicks. It looked fine in a picture, and only showed up when we clicked. We moved the pickers further away, on two pages.
+- **Some text was cut off.** Card labels, the last row of a grid and one bar's label didn't fit, so we changed the sizes and tried again.
+- **Numbers follow your computer.** Melton's target of 109,000 shows as 1,09,000 on a computer set to India. The value is the same.
+- **It asks how to sign in.** The first time you press Refresh, Power BI may ask how to connect to the website. Choose Anonymous, because the files are public.
+
+**How it was checked.** We opened the saved file, refreshed it from the live page, and compared it with `results/`. All 1,920 results matched, and so did all 79 council rows, all 100 months and the state totals. We also changed the method and the council by hand and checked what appeared.
+
+**What it doesn't do.** The file doesn't update itself. The monthly job updates the CSV files, and the report picks them up when somebody presses Refresh.
+
+**Check it yourself.** On the second page, choose Warrnambool. The share of an even pace should match your sum from step 6.
+
 ## What was left out, and why
 
 - **Finished homes.** The ABS doesn't publish current figures for councils.
@@ -247,9 +280,12 @@ We also compared our figures with Delora, another tracker. All 79 targets match.
 - **Commit:** a saved step in the project's history, with a date and a note.
 - **CSV:** a plain text table that any spreadsheet can open.
 - **Established area:** a part of the city that is already built up.
+- **DAX:** the formula language in Power BI.
 - **Even pace:** the whole target divided by the whole number of years.
 - **Greenfield:** land on the edge of a city or town that hasn't been built on.
+- **Measure (in Power BI):** a sum that is worked out when you look at it, for whatever you have picked.
 - **Net approvals:** homes approved minus homes approved for demolition. This is our name for it, not an official measure.
 - **Planning scheme:** the rule book for how land in a council area can be used and built on. Its zones and overlays are maps that say what is allowed where.
+- **Star schema:** a way to set out data, with small tables that describe things joined to long tables that count things.
 - **Static site:** a page made of finished files, with no program running behind it.
 - **Unincorporated area:** land that no council looks after, such as an alpine resort.

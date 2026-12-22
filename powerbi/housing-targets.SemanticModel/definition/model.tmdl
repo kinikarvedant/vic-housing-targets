@@ -1,0 +1,23 @@
+model Model
+	culture: en-AU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Councils","Date","Approvals","Demolitions","Methods","Address"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Councils
+ref table Date
+ref table Approvals
+ref table Demolitions
+ref table Methods
+
+ref cultureInfo en-AU
+

@@ -1,0 +1,6 @@
+/// Where the tracker publishes its results. Every table is read from here.
+expression Address = "https://kinikarvedant.github.io/vic-housing-targets/downloads/" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: dc39b073-9461-4ab1-99fe-d52eb76b850f
+
+	annotation PBI_ResultType = Text
+

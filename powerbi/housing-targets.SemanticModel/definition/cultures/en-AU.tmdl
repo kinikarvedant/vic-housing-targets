@@ -1,0 +1,356 @@
+cultureInfo en-AU
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "councils.councils_ahead_every_way": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Councils",
+			          "ConceptualProperty": "Councils ahead every way"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Areas ahead under all 24 methods": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "councils.councils_that_depend_on_the_method": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Councils",
+			          "ConceptualProperty": "Councils that depend on the method"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Areas where it depends on the method": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "councils.councils_behind_every_way": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Councils",
+			          "ConceptualProperty": "Councils behind every way"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Areas behind under all 24 methods": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "councils.target": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Councils",
+			          "ConceptualProperty": "Target"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Target to 2051": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.dates_shown": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Dates shown"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dates": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.share_of_even_pace": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Share of even pace"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "All areas together, share of an even pace": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Share of an even pace": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.needed_per_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Needed per year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Needed a year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.approved_per_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Approved per year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Approved a year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.ways_ahead": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Ways ahead"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ways ahead": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Ways ahead, of 24": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.result": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Result"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "All 24 methods": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "All 24 methods together": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.net_approvals_since_july_2023": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Net approvals since July 2023"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Net approvals from July 2023": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "methods.needed_by_now": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Methods",
+			          "ConceptualProperty": "Needed by now"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Even pace needed by now": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "date.month_start": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date",
+			          "ConceptualProperty": "Month start"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Month": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "approvals.houses_approved": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Approvals",
+			          "ConceptualProperty": "Houses approved"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Houses": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "approvals.townhouses_units_and_apartments_approved": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Approvals",
+			          "ConceptualProperty": "Townhouses, units and apartments approved"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Townhouses, units and apartments": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "housing-targets"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "48a6b63a-3572-4f04-a2cd-6cb6404abd74"
+  }
+}
