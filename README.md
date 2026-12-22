@@ -63,7 +63,7 @@ The [guide](docs/guide.md) explains every step: what was done, what else was pos
 
 ## Related work
 
-- [Delora](https://delora.ai/housing-targets) tracks all 79 Victorian councils against their targets, with suburb estimates and comparisons between similar councils.
+- Delora tracks all 79 Victorian councils against their targets, with suburb estimates and comparisons between similar councils.
 - [Ontario Housing Targets](https://github.com/vyvjt/ontario-housing-targets) reports on 50 Ontario municipalities.
 - [BC Housing Indicators](https://github.com/emmabranch/bc-housing-indicators) covers British Columbia, and tests whether its ratings hold under different cut-offs.
 - [NSW Housing Targets](https://github.com/cjmuldoon/plotlay-nsw-housing-targets) compares ABS approvals with targets for 43 areas in New South Wales.

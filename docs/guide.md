@@ -211,6 +211,20 @@ These are the results on 22 December 2026, measured to September 2026. The [live
 
 **What could still go wrong.** From January 2027 the ABS moves to new council boundaries, and it will reissue the figures from July 2026. If a council code changes, the build will stop and somebody will have to look. That is on purpose.
 
+## Step 11. Work it all out a second time
+
+**What we did.** Everything was recalculated separately from the source data. A second set of scripts was written from `docs/method.md` and `docs/sources.md` alone, without using the first code or its results. The new scripts downloaded the targets, approvals and demolition approvals again and measured all 79 councils, and the state total, in all 24 ways.
+
+**Why it matters.** Tests catch the mistakes you thought of. A second build from the written method also catches a method that is written down badly, and code that doesn't do what the method says.
+
+**What else we could have done.** Check a few councils on a calculator. We did that too (step 6), but it can miss a problem that only affects one unusual council.
+
+**What happened.** All 1,920 results matched, and so did all 79 targets. The second build did have to guess in four places where the method wasn't clear, such as what a 3-year window means when the clock started 27 months ago. Those details are now in [method.md](method.md), under "Changes to this method".
+
+We also compared our figures with Delora, another tracker. All 79 targets match. Approvals over the last 12 months match for 73 councils and differ by one or two homes for the other six. We found the reason: Delora's figures match the ABS total that includes homes in mainly commercial buildings, and ours covers residential buildings only.
+
+**Check it yourself.** Pick a council and do the Warrnambool sum from step 6 with its numbers.
+
 ## What was left out, and why
 
 - **Finished homes.** The ABS doesn't publish them for councils.
