@@ -1,0 +1,80 @@
+code,council,area,target,greenfield,established,clause_version,clause_date,date_read,source
+20110,Alpine,Ovens Murray,1250,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20260,Ararat,Central Highlands,1000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20570,Ballarat,Central Highlands,46900,18900,28000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20660,Banyule,Middle Melbourne,45500,,45500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20740,Bass Coast,Gippsland,19250,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20830,Baw Baw,Gippsland,25700,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+20910,Bayside,Middle Melbourne,30000,,30000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21010,Benalla,Ovens Murray,1700,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21110,Boroondara,Middle Melbourne,65500,,65500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21180,Brimbank,Outer Melbourne,59500,,59500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21270,Buloke,Mallee,150,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21370,Campaspe,Loddon Campaspe,4500,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21450,Cardinia,Growth Municipalities,30000,21000,9000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21610,Casey,Growth Municipalities,87000,58500,28500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21670,Central Goldfields,Loddon Campaspe,1700,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21750,Colac Otway,Barwon,3700,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21830,Corangamite,Great South Coast,1400,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+21890,Darebin,Middle Melbourne,69000,,69000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22110,East Gippsland,Gippsland,11000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22170,Frankston,Outer Melbourne,33000,,33000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22250,Gannawarra,Mallee,850,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22310,Glen Eira,Middle Melbourne,63500,,63500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22410,Glenelg,Great South Coast,1400,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22490,Golden Plains,Central Highlands,12500,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22620,Greater Bendigo,Loddon Campaspe,37000,11000,26000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22670,Greater Dandenong,Outer Melbourne,52500,,52500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22750,Greater Geelong,Barwon,128600,51100,77500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22830,Greater Shepparton,Goulburn,15250,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22910,Hepburn,Central Highlands,3150,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+22980,Hindmarsh,Wimmera Southern Mallee,250,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23110,Hobsons Bay,Middle Melbourne,22500,,22500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23190,Horsham,Wimmera Southern Mallee,3300,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23270,Hume,Growth Municipalities,79000,53500,25500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23350,Indigo,Ovens Murray,3100,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23430,Kingston,Middle Melbourne,51500,,51500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23670,Knox,Outer Melbourne,43000,,43000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23810,Latrobe,Gippsland,13000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+23940,Loddon,Loddon Campaspe,550,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24130,Macedon Ranges,Loddon Campaspe,13200,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24210,Manningham,Middle Melbourne,28500,,28500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24250,Mansfield,Ovens Murray,3900,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24330,Maribyrnong,Middle Melbourne,48000,,48000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24410,Maroondah,Outer Melbourne,39500,,39500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24600,Melbourne,Inner Melbourne,119500,,119500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24650,Melton,Growth Municipalities,109000,104000,5000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24700,Merri-bek,Middle Melbourne,69000,,69000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24780,Mildura,Mallee,8500,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24850,Mitchell,Growth Municipalities,66000,56000,10000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24900,Moira,Goulburn,4500,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+24970,Monash,Middle Melbourne,69500,,69500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25060,Moonee Valley,Middle Melbourne,47500,,47500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25150,Moorabool,Central Highlands,20000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25340,Mornington Peninsula,Outer Melbourne,24000,,24000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25430,Mount Alexander,Loddon Campaspe,4500,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25490,Moyne,Great South Coast,2900,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25620,Murrindindi,Goulburn,3350,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25710,Nillumbik,Outer Melbourne,6500,,6500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25810,Northern Grampians,Wimmera Southern Mallee,750,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25900,Port Phillip,Inner Melbourne,55000,,55000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+25990,Pyrenees,Central Highlands,1300,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26080,Queenscliffe,Barwon,400,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26170,South Gippsland,Gippsland,8000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26260,Southern Grampians,Great South Coast,1250,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26350,Stonnington,Inner Melbourne,50000,,50000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26430,Strathbogie,Goulburn,2400,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26490,Surf Coast,Barwon,8000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26610,Swan Hill,Mallee,2100,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26670,Towong,Ovens Murray,550,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26700,Wangaratta,Ovens Murray,6000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26730,Warrnambool,Great South Coast,7200,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26810,Wellington,Gippsland,8000,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26890,West Wimmera,Wimmera Southern Mallee,200,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+26980,Whitehorse,Middle Melbourne,76500,,76500,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27070,Whittlesea,Growth Municipalities,72000,43000,29000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27170,Wodonga,Ovens Murray,15200,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27260,Wyndham,Growth Municipalities,99000,74000,25000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27350,Yarra,Inner Melbourne,44000,,44000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27450,Yarra Ranges,Outer Melbourne,25000,,25000,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
+27630,Yarriambiack,Wimmera Southern Mallee,300,,,VC300,2026-04-16,2026-12-22,https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01
