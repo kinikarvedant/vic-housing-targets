@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%23111'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='%23f5c518' font-family='Arial'>VK</text></svg>">
+<title>Victorian Housing Target Tracker</title>
+<meta name="description" content="Are enough homes being approved for Victoria's 2051 housing targets? A monthly tracker of all 79 council areas that measures each one 24 reasonable ways and shows which answers hold.">
+<meta name="theme-color" content="#ffffff">
+<script>
+  // Relative links need the page to sit at a path ending in "/".
+  if (location.protocol.startsWith('http') && !/\/$|\.html?$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --bg: #fff; --ink: #111; --body: #5a5a5a; --card: #f2f2f2; --card-hover: #ebebeb; --line: #dedede;
+    --yellow: #f5c518; --ahead: #1f6fb2; --behind: #b8690f; 
+    --houses: #008f7a; --others: #8a5cc2;
+    --radius: 28px; --max: 1080px; --ease: cubic-bezier(.2, .7, .2, 1);
+    --sans: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --hand: "Caveat", "Segoe Print", cursive;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  body::before {
+    content: ""; position: absolute; z-index: -1; top: 0; left: 0; right: 0; height: 640px; pointer-events: none;
+    background:
+      radial-gradient(34% 55% at 66% 0%, rgba(255, 216, 77, .5), rgba(255, 216, 77, 0) 100%),
+      radial-gradient(60% 100% at 42% 0%, rgba(120, 190, 120, .34), rgba(120, 190, 120, 0) 100%);
+  }
+  h1, h2, h3 { margin: 0 0 .5em; font-weight: 500; letter-spacing: -.03em; line-height: 1.05; }
+  h1 { font-size: clamp(2.3rem, 6vw, 4.4rem); letter-spacing: -.05em; margin: 12px 0 22px; max-width: 17ch; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.035em; line-height: 1.1; margin-bottom: 14px; }
+  h3 { font-size: 1.2rem; margin-bottom: 10px; line-height: 1.2; }
+  p { margin: 0 0 1em; }
+  b, strong { font-weight: 600; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
+  [hidden] { display: none !important; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 64px; z-index: 100; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 999px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+  .nav { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 50; }
+  .nav ul { display: flex; align-items: center; gap: 2px; margin: 0; padding: 4px; list-style: none; background: #111; border-radius: 999px; box-shadow: 0 8px 30px -10px rgba(0, 0, 0, .45); }
+  .nav a { display: block; padding: 6px 13px; border-radius: 999px; color: #c8c8c8; text-decoration: none; font-size: .9rem; font-weight: 500; white-space: nowrap; }
+  .nav a:hover { color: #fff; }
+  .nav :focus-visible { outline-color: var(--yellow); outline-offset: 1px; border-radius: 999px; }
+  .nav a.on { color: #111; background: var(--yellow); }
+  .nav .mark { display: grid; place-items: center; width: 30px; height: 30px; padding: 0; margin-right: 2px; border-radius: 50%; background: #262626; color: #fff; font-size: .72rem; font-weight: 600; }
+  .topblur { position: fixed; inset: 0 0 auto; height: 88px; z-index: 40; pointer-events: none; backdrop-filter: blur(10px); mask-image: linear-gradient(to bottom, #000 30%, transparent); background: linear-gradient(to bottom, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0)); }
+
+  header.hero { padding: 112px 0 0; }
+  .eyebrow { display: inline-block; font-family: var(--hand); font-weight: 500; font-size: 1.6rem; line-height: 1.1; color: var(--body); transform: rotate(-3deg); transform-origin: left center; }
+  .lede { font-size: clamp(1.1rem, 2.2vw, 1.3rem); line-height: 1.45; letter-spacing: -.01em; max-width: 62ch; }
+  .meta { color: var(--body); font-size: .92rem; max-width: 76ch; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 28px 0 20px; }
+  .stat { background: var(--card); border-radius: var(--radius); padding: 24px 26px; }
+  .stat .label { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+  .stat .value { font-size: 3rem; font-weight: 500; letter-spacing: -.045em; line-height: 1.1; margin: 10px 0 6px; }
+  .stat .value small { font-size: 1rem; color: var(--body); font-weight: 400; letter-spacing: 0; }
+  .stat .sub { color: var(--body); font-size: .92rem; line-height: 1.45; }
+
+  section { padding: 64px 0 8px; }
+  .panel { background: var(--card); border-radius: var(--radius); padding: clamp(16px, 3vw, 28px); min-width: 0; margin-top: 16px; }
+  .intro { color: var(--body); max-width: 72ch; }
+  .note { color: var(--body); font-size: .92rem; margin: 12px 0 0; max-width: 82ch; }
+  .status { color: #a3341d; font-weight: 600; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin-bottom: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 200px; min-width: 0; }
+  .field label { font-size: .88rem; font-weight: 600; color: var(--body); }
+  select, input[type="search"], .btn { min-height: 44px; padding: 0 18px; font: inherit; font-size: .95rem; color: var(--ink); background: #fff; border: 1px solid #8d8d8d; border-radius: 999px; }
+  select, input[type="search"] { width: 100%; }
+  select, .btn { cursor: pointer; }
+  .btn[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .pair { display: flex; gap: 6px; }
+
+  .key { flex: none; width: 18px; height: 18px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 14px 0 0; padding: 0; list-style: none; color: var(--body); font-size: .92rem; }
+  .legend li, .tag { display: inline-flex; align-items: center; gap: 8px; }
+  .tag { white-space: nowrap; }
+  .bar { width: 14px; height: 14px; border-radius: 4px; }
+  .dash { width: 22px; border-top: 2px dashed #444; }
+
+  .map { background: #fff; border-radius: 18px; padding: 10px; }
+  .map svg { display: block; width: 100%; height: min(600px, 78vh); }
+  .map path { stroke: #fff; stroke-width: .9; vector-effect: non-scaling-stroke; cursor: pointer; }
+  .map path:hover, .map path.on { stroke: #111; stroke-width: 2.2; }
+  #tip { position: fixed; z-index: 60; max-width: 250px; padding: 10px 14px; background: #111; color: #fff; border-radius: 14px; font-size: .9rem; line-height: 1.4; pointer-events: none; }
+  #tip b { display: block; }
+
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0 0; }
+  .facts div { background: #fff; border-radius: 18px; padding: 14px 18px; }
+  .facts dt { color: var(--body); font-size: .88rem; line-height: 1.35; }
+  .facts dd { margin: 4px 0 0; font-size: 1.5rem; font-weight: 500; letter-spacing: -.03em; }
+  .chart { background: #fff; border-radius: 18px; padding: 12px; margin-top: 10px; }
+  .chart svg { display: block; width: 100%; touch-action: pan-y; }
+  .chart text { font: 12px var(--sans); fill: #5a5a5a; }
+  #readout { min-height: 1.6em; margin: 10px 0 0; font-variant-numeric: tabular-nums; }
+
+  .table-wrap { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; background: #fff; border-radius: 18px; padding: 6px 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: .93rem; font-variant-numeric: tabular-nums; }
+  caption { text-align: left; color: var(--body); font-size: .92rem; padding: 8px 0; }
+  caption span { display: inline-block; position: sticky; left: 0; max-width: min(74vw, 82ch); }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child, .l { text-align: left; }
+  thead th { color: var(--body); font-weight: 600; font-size: .85rem; vertical-align: bottom; white-space: normal; line-height: 1.25; }
+  tbody th { font-weight: 500; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  .sort { all: unset; cursor: pointer; }
+  .sort:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+  .sort::after { content: " \2195"; color: #757575; }
+  [aria-sort="ascending"] .sort::after { content: " \2191"; color: var(--ink); }
+  [aria-sort="descending"] .sort::after { content: " \2193"; color: var(--ink); }
+  #councils tbody tr:hover { background: #f7f7f7; }
+  .way { display: inline-flex; align-items: center; justify-content: flex-end; gap: 7px; }
+  .way svg { width: 13px; height: 13px; }
+
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 16px; }
+  .cols .panel { margin: 0; }
+  .cols ul { margin: 0; padding-left: 1.1em; color: var(--body); }
+  .cols li { margin-bottom: .5em; }
+  .files { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; list-style: none; margin: 16px 0; padding: 0; }
+  .files a { display: block; height: 100%; padding: 18px 22px; background: var(--card); border-radius: var(--radius); text-decoration: none; }
+  .files a:hover { background: var(--card-hover); }
+  .files b { display: block; text-decoration: underline; text-underline-offset: 3px; }
+  .files span { display: block; color: var(--body); font-size: .9rem; margin-top: 4px; }
+  .cite { border-left: 4px solid var(--yellow); padding: 14px 20px; background: var(--card); border-radius: 0 22px 22px 0; margin: 0 0 1em; overflow-wrap: anywhere; }
+  footer { color: var(--body); font-size: .9rem; padding: 40px 0 56px; }
+
+  @media (max-width: 600px) {
+    .table-wrap { padding: 6px 0; }
+    caption { padding-left: 14px; }
+    :is(th, td):first-child { padding-left: 14px; }
+    #councils :is(th, td):first-child { position: sticky; left: 0; background: #fff; }
+    body { font-size: 16px; }
+    .nav a { padding: 6px 10px; font-size: .85rem; }
+    .map svg { height: 62vh; }
+    .stat .value { font-size: 2.4rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  @media (forced-colors: active) { .map path, .key, .way svg, .bar, .chart svg { forced-color-adjust: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="5" height="5" fill="#e4e4e4"/><rect width="1.3" height="5" fill="#8a8a8a"/>
+    </pattern>
+  </defs>
+</svg>
+<div class="topblur" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <ul>
+    <li><a class="mark" href="https://vedantkinikar.duckdns.org/" aria-label="Vedant Kinikar's portfolio">VK</a></li>
+    <li><a href="#map-h">Map</a></li><li><a href="#council">Council</a></li><li><a href="#table-h">Table</a></li><li><a href="#method">Method</a></li>
+  </ul>
+</nav>
+<div class="wrap">
+  <main id="main">
+    <header class="hero">
+      <div class="eyebrow">Victoria's 2051 housing targets</div>
+      <h1>Are enough homes being approved?</h1>
+      <p class="lede" id="finding">Loading the figures&hellip;</p>
+      <p class="status" id="problem" role="alert" hidden></p>
+      <noscript><p class="status">This page needs JavaScript to draw the map and tables. The same figures are in <a href="downloads/scorecard.csv">scorecard.csv</a>.</p></noscript>
+      <div class="stats" id="stats"></div>
+      <p class="meta" id="meta"></p>
+    </header>
+
+    <div id="content" hidden>
+    <section aria-labelledby="map-h">
+      <h2 id="map-h">The map</h2>
+      <p class="intro">Every council area is measured 24 reasonable ways. The colour shows whether the answer stayed the same. Select an area to see its figures, or use the <a href="#table-h">table</a>, which has the same information.</p>
+      <div class="panel">
+        <div class="controls">
+          <div class="pair" role="group" aria-label="Map area">
+            <button class="btn" type="button" data-view="victoria" aria-pressed="true">Victoria</button>
+            <button class="btn" type="button" data-view="melbourne" aria-pressed="false">Melbourne</button>
+          </div>
+        </div>
+        <div class="map"><svg id="map" role="img" aria-label="Map of Victoria's 79 councils, coloured by result. The table below has the same information." preserveAspectRatio="xMidYMid meet"></svg></div>
+        <ul class="legend" id="map-legend"></ul>
+      </div>
+    </section>
+
+    <section id="council" aria-labelledby="council-h">
+      <h2 id="council-h" tabindex="-1">One council up close</h2>
+      <div class="panel">
+        <div class="controls"><div class="field"><label for="pick">Choose a council</label><select id="pick"></select></div></div>
+        <p class="status" id="unknown" role="alert" hidden></p>
+        <div id="detail" aria-live="polite"></div>
+        <h3 id="chart-h" style="margin-top:28px">Homes approved each month</h3>
+        <ul class="legend">
+          <li><span class="bar" style="background:var(--houses)"></span>Houses</li>
+          <li><span class="bar" style="background:var(--others)"></span>Townhouses, units and apartments</li>
+          <li><span class="dash"></span><span id="line-label"></span></li>
+        </ul>
+        <div class="chart"><svg id="chart" tabindex="0" role="group" aria-roledescription="chart" aria-labelledby="chart-h" aria-describedby="chart-help"></svg></div>
+        <p id="readout" aria-live="polite"></p>
+        <p class="note" id="chart-help">Point at a month, or select the chart and use the left and right arrow keys. Bars show every approval. The dashed line starts in July 2023 and is the number needed after demolitions.</p>
+        <div class="table-wrap" style="margin-top:20px" tabindex="0" role="region" aria-label="Approvals by financial year"><table id="years"></table></div>
+        <h3 style="margin-top:28px">All 24 results</h3>
+        <p class="intro">Each figure is homes approved a year as a share of homes needed a year. At 100% or more the council is ahead.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="All 24 results"><table id="ways"></table></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="table-h">
+      <h2 id="table-h">All 79 councils</h2>
+      <div class="panel">
+        <div class="controls">
+          <div class="field"><label for="search">Search</label><input id="search" type="search" autocomplete="off" placeholder="Council name"></div>
+          <div class="field"><label for="by-label">Result</label><select id="by-label"><option value="">All results</option></select></div>
+          <div class="field"><label for="by-region">Region</label><select id="by-region"><option value="">All of Victoria</option><option>Metropolitan Melbourne</option><option>Regional Victoria</option></select></div>
+        </div>
+        <p class="note" id="count" role="status" style="margin:0 0 10px"></p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="All councils"><table id="councils"></table></div>
+        <p class="note">Net homes are approvals minus demolition approvals since July 2023. * marks a target needing fewer than 50 homes a year, where one apartment building can change the result.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="choices-h">
+      <h2 id="choices-h">Which choice matters most?</h2>
+      <p class="intro" id="choices-intro"></p>
+      <div class="panel"><div class="table-wrap" tabindex="0" role="region" aria-label="Effect of each choice"><table id="choices"></table></div>
+      <p class="note" id="late"></p></div>
+    </section>
+
+    <section id="method" aria-labelledby="method-h">
+      <h2 id="method-h">How it works, and what it can't tell you</h2>
+      <div class="cols">
+        <div class="panel"><h3>The measurement</h3><ul>
+          <li>A council area is <b>ahead</b> when homes approved there each year are at least the homes needed each year. Otherwise it is <b>behind</b>.</li>
+          <li>Four choices are open: when the clock starts, which approvals show the current pace, how the target is spread over the years, and whether demolitions come off. Every combination of the reasonable options is tested, which makes 24.</li>
+          <li>The main measure counts everything approved since July 2023, minus demolition approvals, against an even pace over 28 years.</li>
+          <li>The method was written down before any council was measured.</li>
+        </ul></div>
+        <div class="panel"><h3>What a target is</h3><ul>
+          <li>It is a planning target. State planning rules ask councils to make sure their zones leave room for enough homes by 2051.</li>
+          <li>It isn't a yearly quota. Councils don't build the homes, and the <a href="https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/plans-and-permits">building permits</a> counted here can come from a private building surveyor or the council's own. So an area being behind the pace doesn't mean its council has broken a rule.</li>
+          <li>The rules don't give a start year. We use 2023 because the state's own figures work out to 28 years, and we test 2024 too.</li>
+        </ul></div>
+        <div class="panel"><h3>Limits</h3><ul>
+          <li>An approval isn't a finished home. Some are never built. Homes approved before July 2023 aren't counted, even if they were finished later.</li>
+          <li>A demolition approval isn't always used, and homes lost to fire or flood aren't counted.</li>
+          <li>The Australian Bureau of Statistics (ABS) revises its figures, mostly within 12 to 18 months.</li>
+          <li>The figures show how many homes were approved. They don't show why, and nothing here is a forecast.</li>
+        </ul></div>
+      </div>
+      <p class="note">Read the <a href="https://github.com/kinikarvedant/vic-housing-targets/blob/main/docs/method.md">full method</a>, the <a href="https://github.com/kinikarvedant/vic-housing-targets/blob/main/docs/guide.md">step-by-step guide</a> to how this was built, or the <a href="https://github.com/kinikarvedant/vic-housing-targets">source code</a>. <a href="https://delora.ai/housing-targets">Delora</a> also tracks all 79 councils, with suburb estimates and similar-council comparisons.</p>
+    </section>
+
+    <section id="data" aria-labelledby="data-h">
+      <h2 id="data-h">Use the data</h2>
+      <ul class="files">
+        <li><a data-file href="downloads/vic-housing-targets.xlsx"><b>Excel workbook</b><span>Look up any council, with the formulas showing</span></a></li>
+        <li><a data-file href="downloads/scorecard.csv"><b>scorecard.csv</b><span>One row per council: target, approvals, result</span></a></li>
+        <li><a data-file href="downloads/measures.csv"><b>measures.csv</b><span>All 24 results for every council</span></a></li>
+        <li><a data-file href="downloads/approvals_monthly.csv"><b>approvals_monthly.csv</b><span>Homes approved each month since July 2018</span></a></li>
+        <li><a data-file href="downloads/demolitions_quarterly.csv"><b>demolitions_quarterly.csv</b><span>Demolition approvals each quarter since July 2023</span></a></li>
+        <li><a data-file href="data.json"><b>data.json</b><span>Everything on this page in one file</span></a></li>
+      </ul>
+      <h3>How to cite this</h3>
+      <p class="cite" id="cite"></p>
+      <p class="note">Approvals, demolition approvals and boundaries: based on <a href="https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia">Australian Bureau of Statistics</a> data, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Targets: <a href="https://api.app.planning.vic.gov.au/planning/v2/generate/vpp/ordinanceNumber/16.01">Victoria Planning Provisions, clause 16.01-1S</a>. Neither the ABS nor the Victorian Government has checked or endorsed this page.</p>
+    </section>
+    </div>
+  </main>
+  <footer>Made by <a href="https://vedantkinikar.duckdns.org/">Vedant Kinikar</a> in Melbourne. Found a mistake? <a href="https://github.com/kinikarvedant/vic-housing-targets/issues">Open an issue</a>.</footer>
+</div>
+<div id="tip" hidden></div>
+<script>
+'use strict';
+const HOME = 'https://kinikarvedant.github.io/vic-housing-targets/';  // updated every month
+const $ = id => document.getElementById(id);
+const SVG = 'http://www.w3.org/2000/svg';
+const AHEAD = 'Ahead every way', MIXED = 'Depends how you measure', BEHIND = 'Behind every way';
+const FILL = { [AHEAD]: 'var(--ahead)', [MIXED]: 'url(#hatch)', [BEHIND]: 'var(--behind)' };
+const num = n => Math.round(n).toLocaleString('en-AU');
+const month = (m, style = 'long') => new Date(m + '-01T00:00:00Z').toLocaleDateString('en-AU', { month: style, year: 'numeric', timeZone: 'UTC' });
+const share = p => (p >= 99.5 && p < 100 ? Math.floor(p * 10) / 10 : Math.round(p)) + '%';  // never round up to 100% when it's behind
+const slug = name => name.toLowerCase().replace(/[^a-z]+/g, '-');
+
+// Text always goes in as text, never as HTML, so nothing from the data or the address bar can run.
+function make(tag, attrs = {}, ...kids) {
+  const node = tag.startsWith('svg:') ? document.createElementNS(SVG, tag.slice(4)) : document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k.startsWith('on') ? node.addEventListener(k.slice(2), v) : v != null && node.setAttribute(k, v);
+  node.append(...kids.filter(k => k != null));
+  return node;
+}
+const icon = (label, cls = 'key') => {  // shape as well as colour: up triangle, square, down triangle
+  const d = label === AHEAD ? 'M9 2L17 16H1Z' : label === BEHIND ? 'M9 16L1 2H17Z' : 'M2 2H16V16H2Z';
+  return make('svg:svg', { class: cls, viewBox: '0 0 18 18', 'aria-hidden': 'true' }, make('svg:path', { d, fill: FILL[label], stroke: label === MIXED ? '#6d6d6d' : 'none' }));
+};
+const tag = (label, more = '') => make('span', { class: 'tag' }, icon(label), label + more);
+
+async function json(url) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(8000) });
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  return r.json();
+}
+async function load() {  // elsewhere, ask the monthly copy first and fall back to the one published with the page
+  const away = location.protocol === 'https:' && !HOME.startsWith(location.origin);
+  if (away) {
+    try {
+      const data = await json(HOME + 'data.json');
+      document.querySelectorAll('[data-file]').forEach(a => { a.href = HOME + a.getAttribute('href'); });
+      return data;
+    } catch (e) { console.info('Using the copy published with this page.'); }
+  }
+  return json('data.json');
+}
+
+Promise.all([load(), json('map.json')]).then(start).catch(() => {
+  $('finding').textContent = 'The figures didn\u2019t load.';
+  $('problem').textContent = 'Check your connection and reload the page. The same figures are in the project\u2019s results folder on GitHub.';
+  $('problem').hidden = false;
+});
+
+function start([data, map]) {
+  const { summary: s, councils, ways, months, quarters } = data;
+  const since = months.indexOf('2023-07');
+  const bySlug = new Map(councils.map(c => [slug(c.council), c]));
+  const byCode = new Map(councils.map(c => [c.code, c]));
+  let current = null;
+
+  // The answer
+  const n = s.labels, v = s.victoria;
+  $('finding').replaceChildren(
+    make('strong', {}, `${n[AHEAD]} of Victoria\u2019s ${s.councils} council areas are ahead of the pace their target needs, however you measure it. ${n[BEHIND]} are behind however you measure it.`),
+    ` For the other ${n[MIXED]}, the answer depends on the method. This page tests ${s.ways} reasonable ways to measure and shows which results hold.`);
+  const words = {
+    [AHEAD]: 'Enough homes approved under all 24 methods.', [MIXED]: 'Ahead under some methods and behind under others.', [BEHIND]: 'Fewer homes approved than needed under all 24 methods.' };
+  $('stats').append(...[AHEAD, MIXED, BEHIND].map(l => make('div', { class: 'stat' }, make('div', { class: 'label' }, icon(l), l), make('div', { class: 'value' }, String(n[l]), make('small', {}, ' councils')), make('div', { class: 'sub' }, words[l]))));
+  $('meta').textContent = `Across the state, ${num(v.net)} net homes were approved from July 2023 to ${month(s.measured_to)}. An even pace needed ${num(v.needed_by_now)} by then, so that is ${Math.round(v.share_of_pace_pct)}% of the pace. ` +
+    `Approvals run to ${month(s.latest_month)}. Results stop at ${month(s.measured_to)}, the last quarter with demolition figures. Targets are from planning rules ${s.clause_version}.`;
+  $('content').hidden = false;
+
+  // Map
+  const svg = $('map'), tip = $('tip');
+  const shapes = new Map(councils.map(c => {
+    const p = make('svg:path', { d: map.paths[c.code], fill: FILL[c.label], onclick: () => show(c, true) });
+    p.addEventListener('pointermove', e => {
+      tip.replaceChildren(make('b', {}, c.council), `${c.label}. Ahead in ${c.ways_ahead} of ${s.ways}.`);
+      tip.hidden = false;
+      tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px';
+      tip.style.top = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8) + 'px';
+    });
+    p.addEventListener('pointerleave', () => { tip.hidden = true; });
+    svg.append(p);
+    return [c.code, p];
+  }));
+  svg.setAttribute('viewBox', map.victoria);
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => {
+    svg.setAttribute('viewBox', map[b.dataset.view]);
+    document.querySelectorAll('[data-view]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  }));
+  $('map-legend').append(...[AHEAD, MIXED, BEHIND].map(l => make('li', {}, icon(l), l)));
+
+  // One council
+  $('pick').append(...councils.map(c => make('option', { value: slug(c.council) }, c.council)));
+  $('pick').addEventListener('change', () => show(bySlug.get($('pick').value)));
+
+  function show(c, jump = false, remember = true) {
+    current = c;
+    $('unknown').hidden = true;
+    $('pick').value = slug(c.council);
+    if (remember) history.replaceState(null, '', '?council=' + slug(c.council) + (jump ? '#council' : location.hash));
+    shapes.forEach((p, code) => p.classList.toggle('on', code === c.code));
+    svg.append(shapes.get(c.code));  // draw its outline on top
+    const fact = (dt, dd) => make('div', {}, make('dt', {}, dt), make('dd', {}, dd));
+    const gap = c.net - c.needed_by_now;
+    $('detail').replaceChildren(
+      make('h3', { style: 'font-size:1.6rem' }, c.council),
+      make('p', { style: 'margin-bottom:.4em' }, tag(c.label, `. Ahead in ${c.ways_ahead} of ${s.ways}.`)),
+      make('p', { class: 'intro' }, `The target for ${c.council} is ${num(c.target)} more homes by 2051. From July 2023 to ${month(s.measured_to)}, ${num(c.approved)} homes were approved there and ${num(c.demolition_approvals)} were approved for demolition, a net ${num(c.net)}. An even pace needed ${num(c.needed_by_now)} by then, so ${c.council} is ${gap === 0 ? 'exactly on' : `${num(Math.abs(gap))} ${gap > 0 ? 'above' : 'below'}`} that pace.` +
+        (c.small_target ? ' The target is small, so one apartment building can change the result.' : '')),
+      make('dl', { class: 'facts' }, fact('Target by 2051', num(c.target)), fact('Needed a year, even pace', num(c.needed_per_year)), fact('Net homes since July 2023', num(c.net)), fact('Share of even pace', c.share_of_pace_pct + '%'), fact('Needed a year from now, to catch up', num(c.catch_up_per_year))));
+    drawChart(c);
+    drawYears(c);
+    drawWays(c);
+    if (jump) { $('council-h').focus({ preventScroll: true }); $('council').scrollIntoView(); }
+  }
+
+  function drawChart(c, at = null) {
+    const chart = $('chart'), W = Math.max(280, chart.clientWidth || 900), H = 270, L = 44, B = 26, T = 10;
+    const pace = c.needed_per_year / 12, top = Math.max(...c.homes, pace, 4);
+    const unit = 10 ** Math.floor(Math.log10(top / 4)), step = [1, 2, 5, 10].map(k => k * unit).find(k => top / k <= 5);
+    const max = Math.ceil(top / step) * step, y = value => T + (H - T - B) * (1 - value / max), slot = (W - L) / months.length, x = i => L + i * slot;
+    const parts = [];
+    for (let k = 0; k <= max; k += step) parts.push(make('svg:line', { x1: L, x2: W, y1: y(k), y2: y(k), stroke: k ? '#e4e4e4' : '#8d8d8d' }), make('svg:text', { x: L - 8, y: y(k) + 4, 'text-anchor': 'end' }, num(k)));
+    const every = W < 560 ? 24 : 12;
+    for (let i = 0; i < months.length; i += every) if (x(i) + 54 < W) parts.push(make('svg:text', { x: x(i), y: H - 6 }, month(months[i], 'short')));
+    const gapped = slot > 4 ? 1.5 : .5;
+    c.homes.forEach((homes, i) => {
+      const other = homes - c.houses[i];
+      if (c.houses[i]) parts.push(make('svg:rect', { x: x(i), width: slot - gapped, y: y(c.houses[i]), height: y(0) - y(c.houses[i]), fill: 'var(--houses)' }));
+      if (other) parts.push(make('svg:rect', { x: x(i), width: slot - gapped, y: y(homes), height: Math.max(1, y(c.houses[i]) - y(homes) - (c.houses[i] ? 1 : 0)), fill: 'var(--others)' }));
+    });
+    parts.push(make('svg:line', { x1: x(since), x2: W, y1: y(pace), y2: y(pace), stroke: '#222', 'stroke-width': 1.8, 'stroke-dasharray': '6 4' }));
+    const marker = make('svg:rect', { y: T, width: slot, height: H - T - B, fill: '#111', 'fill-opacity': .12, visibility: 'hidden' });
+    chart.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    chart.replaceChildren(...parts, marker);
+    $('line-label').textContent = `Even pace needed: ${pace < 10 ? pace.toFixed(1) : num(pace)} a month`;
+    const read = i => {
+      at = Math.max(0, Math.min(months.length - 1, i));
+      marker.setAttribute('x', x(at) - gapped / 2);
+      marker.setAttribute('visibility', 'visible');
+      $('readout').replaceChildren(make('b', {}, num(c.homes[at]) + (c.homes[at] === 1 ? ' home' : ' homes')), ` approved in ${month(months[at])}: ${num(c.houses[at])} house${c.houses[at] === 1 ? '' : 's'} and ${num(c.homes[at] - c.houses[at])} other.`);
+    };
+    chart.onpointermove = chart.onpointerdown = e => read(Math.floor(((e.clientX - chart.getBoundingClientRect().left) * W / chart.clientWidth - L) / slot));
+    chart.onkeydown = e => {
+      const move = { ArrowLeft: -1, ArrowRight: 1, PageUp: -12, PageDown: 12, Home: -1e4, End: 1e4 }[e.key];
+      if (move) { e.preventDefault(); read(at + move); }
+    };
+    read(at ?? months.length - 1);
+    chart.redraw = () => drawChart(c, at);
+  }
+  let width = 0;
+  new ResizeObserver(([entry]) => { if (Math.abs(entry.contentRect.width - width) > 2) { width = entry.contentRect.width; $('chart').redraw?.(); } }).observe($('chart').parentElement);
+
+  const head = (cells, caption) => [make('caption', {}, make('span', {}, caption)), make('thead', {}, make('tr', {}, ...cells.map(h => make('th', { scope: 'col' }, h))))];
+  const row = (first, cells) => make('tr', {}, make('th', { scope: 'row' }, first), ...cells.map(d => make('td', {}, d)));
+
+  function drawYears(c) {
+    const rows = [];
+    for (let i = 0; i < months.length; i += 12) {
+      const y0 = +months[i].slice(0, 4), sum = list => list.slice(i, i + 12).reduce((a, b) => a + b, 0), all = sum(c.homes), houses = sum(c.houses);
+      const lost = quarters.map((q, k) => [q, c.demolitions[k]]).filter(([q]) => q >= `${y0}-3` && q < `${y0 + 1}-3`);
+      const partial = months.length - i < 12;
+      rows.push(row(`${y0}-${String(y0 + 1).slice(2)}` + (partial ? ', part year' : ''), [num(houses), num(all - houses), num(all), lost.length ? num(lost.reduce((a, [, d]) => a + d, 0)) : 'not included']));
+    }
+    $('years').replaceChildren(...head(['Financial year', 'Houses', 'Other homes', 'All homes approved', 'Demolition approvals'],
+      `${c.council}, year to June. Approvals run to ${month(s.latest_month)} and demolition approvals to ${month(s.measured_to)}.`), make('tbody', {}, ...rows));
+  }
+
+  function drawWays(c) {
+    const result = way => c.results[ways.findIndex(w => w.join() === way.join())];
+    const window_ = { 'since start': 'Everything since the start', '3 years': 'Last 3 years', '12 months': 'Last 12 months' };
+    const columns = ['2023', '2024'].flatMap(a => ['net', 'gross'].map(b => [a, b]));
+    const rows = Object.keys(window_).flatMap(w => ['even', 'catch-up'].map(p => row(`${window_[w]}, ${p} pace`, columns.map(([start_, count]) => {
+      const [needed, approved, ahead] = result([start_, w, p, count]);
+      return make('span', { class: 'way' }, needed ? share(approved / needed * 100) : 'met', icon(ahead ? AHEAD : BEHIND, ''), make('span', { class: 'sr-only' }, ahead ? 'ahead' : 'behind'));
+    }))));
+    $('ways').replaceChildren(...head(['Approvals counted, and pace', ...columns.map(([a, b]) => `From July ${a}, ${b === 'net' ? 'minus demolitions' : 'all approvals'}`)],
+      `${c.council}: ahead in ${c.ways_ahead} of ${s.ways}. The first figure is the main measure.`), make('tbody', {}, ...rows));
+  }
+
+  // All councils
+  const columns = [
+    ['Council', c => c.council], ['Result', c => [AHEAD, MIXED, BEHIND].indexOf(c.label) * 100 - c.ways_ahead], [`Ahead, out of ${s.ways}`, c => c.ways_ahead], ['Target by 2051', c => c.target],
+    ['Needed a year', c => c.needed_per_year], ['Approved since July 2023', c => c.approved], ['Net homes', c => c.net], ['Share of even pace', c => c.share_of_pace_pct]];
+  let sorted = 7, down = true;
+  const thead = make('tr', {}, ...columns.map(([name], i) => make('th', { scope: 'col', class: i === 1 ? 'l' : null }, make('button', { class: 'sort', type: 'button', onclick: () => { down = sorted === i ? !down : i > 1; sorted = i; list(); } }, name))));
+  const body = make('tbody');
+  $('councils').append(make('caption', { class: 'sr-only' }, 'All councils. Use the buttons in the column headings to sort.'), make('thead', {}, thead), body);
+  $('by-label').append(...[AHEAD, MIXED, BEHIND].map(l => make('option', {}, l)));
+  function list() {
+    const q = $('search').value.trim().toLowerCase(), key = columns[sorted][1];
+    const rows = councils.filter(c => c.council.toLowerCase().includes(q) && (!$('by-label').value || c.label === $('by-label').value) && (!$('by-region').value || c.region === $('by-region').value))
+      .sort((a, b) => (key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * (down ? -1 : 1) || a.council.localeCompare(b.council));
+    [...thead.children].forEach((th, i) => i === sorted ? th.setAttribute('aria-sort', down ? 'descending' : 'ascending') : th.removeAttribute('aria-sort'));
+    body.replaceChildren(...rows.map(c => {
+      const link = make('a', { href: '?council=' + slug(c.council), onclick: e => { if (!e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); show(c, true); } } }, c.council);
+      const tr = row(link, ['', c.ways_ahead, num(c.target), num(c.needed_per_year), num(c.approved), num(c.net), c.share_of_pace_pct.toFixed(1) + '%'].map(String));
+      if (c.small_target) tr.firstChild.append('*');
+      tr.children[1].className = 'l';
+      tr.children[1].replaceChildren(tag(c.label));
+      return tr;
+    }));
+    $('count').textContent = rows.length ? `Showing ${rows.length} of ${councils.length} councils.` : 'No council matches. Try a shorter name, or clear the filters.';
+  }
+  ['search', 'by-label', 'by-region'].forEach(id => $(id).addEventListener('input', list));
+  list();
+
+  // The four choices
+  const names = { start: 'When the clock starts', window: 'Which approvals count', pace: 'How the target is spread', count: 'Demolitions' };
+  const biggest = data.choices.reduce((a, b) => b.switch_to_ahead + b.switch_to_behind > a.switch_to_ahead + a.switch_to_behind ? b : a);
+  $('choices-intro').textContent = `Start from the main measure, where ${s.ahead_on_main_measure} councils are ahead, and change one thing at a time. ${biggest.description} moves the most councils: ${biggest.switch_to_ahead + biggest.switch_to_behind} switch sides.`;
+  $('choices').append(...head(['Choice', 'Option', 'Councils ahead', 'Switch to ahead', 'Switch to behind'], 'Councils that change side when one choice changes'),
+    make('tbody', {}, ...data.choices.map(o => { const tr = row(names[o.choice], [o.description + (o.main_measure ? ' (main measure)' : ''), ...[o.councils_ahead, o.main_measure ? '\u2013' : o.switch_to_ahead, o.main_measure ? '\u2013' : o.switch_to_behind].map(String)]); tr.children[1].className = 'l'; return tr; })));
+  $('choices').querySelectorAll('thead th')[1].className = 'l';
+  const late = s.would_change_with_2025_start;
+  $('late').textContent = `At least one council\u2019s published figures work out to 26 years, which means starting in 2025. We tested that after the results were in, so it changes nothing above. It would move ${late.length === 0 ? 'no council' : `${late.length} council${late.length === 1 ? '' : 's'} (${late.join(', ')})`} out of \u201cahead every way\u201d or \u201cbehind every way\u201d.`;
+
+  $('cite').textContent = `Kinikar, V. (${s.release.slice(0, 4)}). Victorian Housing Target Tracker, approvals to ${month(s.latest_month)}. ${HOME} Based on Australian Bureau of Statistics data.`;
+
+  // Open the council in the address, if there is one
+  const asked = new URLSearchParams(location.search).get('council');
+  const wanted = asked && (bySlug.get(slug(asked)) || byCode.get(asked));
+  show(wanted || bySlug.get('melbourne'), false, false);
+  if (asked) requestAnimationFrame(() => $('council').scrollIntoView({ behavior: 'instant' }));
+  if (asked && !wanted) {
+    history.replaceState(null, '', location.pathname);
+    $('unknown').textContent = 'That link doesn\u2019t match a Victorian council, so this shows Melbourne. Choose a council from the list.';
+    $('unknown').hidden = false;
+  }
+}
+</script>
+</body>
+</html>

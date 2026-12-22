@@ -6,6 +6,7 @@ import csv
 import itertools
 import json
 import shutil
+import statistics
 from fractions import Fraction
 from pathlib import Path
 
@@ -132,12 +133,22 @@ def main():
                             "switch_to_ahead": sum(now[c] and not main_ahead[c] for c in now), "switch_to_behind": sum(main_ahead[c] and not now[c] for c in now)})
     write_csv(results / "choices.csv", choices)
 
+    # An extra check, added after the results were known, so it changes no label: what if July 2025 (26 years) were a third start?
+    late = [("2025", *w) for w in itertools.product(*list(CHOICES.values())[1:])]
+    changed = []
+    for r in card:
+        t = targets[r["code"]]["target"]
+        ahead = sum(measure(t, *series[r["code"]], months, w)["ahead"] for w in late)
+        if (r["ways_ahead"] == len(WAYS) and ahead < len(late)) or (r["ways_ahead"] == 0 and ahead > 0):
+            changed.append(r["council"])
+
     first = next(iter(targets.values()))
     summary = {
         "councils": len(targets), "target_total": vic["target"], "ways": len(WAYS), "release": folders[-1].name,
         "first_month": all_months[0], "latest_month": all_months[-1], "measured_to": measured_to,
         "labels": {x: sum(r["label"] == x for r in card) for x in LABELS}, "small_targets": sum(r["small_target"] for r in card),
-        "ahead_on_main_measure": sum(main_ahead.values()), "victoria": vic,
+        "ahead_on_main_measure": sum(main_ahead.values()), "median_share_of_pace_pct": statistics.median(r["share_of_pace_pct"] for r in card),
+        "would_change_with_2025_start": changed, "victoria": vic,
         "clause_version": first["clause_version"], "clause_date": first["clause_date"],
         "approval_figures": len(targets) * len(all_months),
     }

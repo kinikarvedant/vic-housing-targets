@@ -13,6 +13,10 @@
  },
  "small_targets": 13,
  "ahead_on_main_measure": 16,
+ "median_share_of_pace_pct": 62.4,
+ "would_change_with_2025_start": [
+  "Hume"
+ ],
  "victoria": {
   "code": "VIC",
   "council": "All 79 councils",

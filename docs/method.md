@@ -4,7 +4,7 @@ Written on 22 December 2026, before any council's figures were compared with its
 
 ## The question
 
-Which Victorian councils are approving enough homes to be on pace for their 2051 housing target, and which of those answers hold when the measurement is done another fair way?
+In which Victorian council areas are enough homes being approved to be on pace for the 2051 housing target, and which of those answers hold when the measurement is done another reasonable way?
 
 ## What goes in
 
@@ -18,7 +18,7 @@ Mitchell appears in both of the clause's tables and is counted once. Unincorpora
 
 ## What "on pace" means
 
-A council is **ahead** when the homes approved per year are at least the homes needed per year. Otherwise it is **behind**.
+A council area is **ahead** when the homes approved there per year are at least the homes needed per year. Otherwise it is **behind**.
 
 The target is a planning target. The clause asks councils to make sure their zones allow enough homes. It doesn't ask them to build homes or set a yearly quota. "Behind" describes the pace of approvals. It doesn't mean a council has broken a rule or done something wrong.
 
@@ -56,8 +56,14 @@ That makes 2 × 3 × 2 × 2 = 24 combinations. Every council is measured all 24 
 - A demolition approval isn't a demolition. Some don't go ahead, and homes lost to fire or flood, or demolished without approval, aren't counted.
 - The ABS revises its figures. It says revisions are generally confined to the last 12 to 18 months.
 - The start year is our reading. The clause doesn't give one.
-- A council can't control how many people apply to build.
+- A council can't control how many people apply to build. It doesn't issue every permit either: in Victoria a building permit can come from [a private building surveyor or the council's own](https://www.consumer.vic.gov.au/housing/building-and-renovating/plan-and-manage-your-building-project/plans-and-permits). "Ahead" and "behind" describe the area, not the council's performance.
+- Homes approved before July 2023 aren't counted, even if they were finished later and add to the area's homes.
+- A few homes are missed. The ABS council total we use covers residential buildings, so homes in mainly commercial buildings are left out. In 2025-26 that was 7 of Victoria's 55,803.
 
 ## Changes to this method
 
-None yet.
+**22 December 2026, after the results were calculated.** The 24 ways, the labels and the rules are unchanged, and so is every result. We:
+
+- changed "councils approving homes" to "homes approved in council areas", because private building surveyors issue permits too
+- added two limits: homes approved before July 2023, and homes in mainly commercial buildings
+- added an extra check. Monash Council's [August 2025 figures](https://www.monash.vic.gov.au/About-Us/News/Responses-to-Media-Questions/Media-Responses-2025/Media-response-Planning-approvals) work out to 26 years, not 27 or 28. We tested a July 2025 start as well and list the areas whose "ahead every way" or "behind every way" label wouldn't survive it, in `results/summary.json`. It doesn't change any label, because it was added after we had seen the results.
